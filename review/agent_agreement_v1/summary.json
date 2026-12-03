@@ -1,0 +1,28 @@
+{
+  "raters": "two fresh sessions of the same assistant model",
+  "independent_human_review": false,
+  "items": 36,
+  "equal_task_and_edit_weight": true,
+  "contingency": {
+    "valid": {
+      "valid": 36,
+      "invalid": 0
+    },
+    "invalid": {
+      "valid": 0,
+      "invalid": 0
+    }
+  },
+  "agreements": 36,
+  "raw_agreement": 1.0,
+  "expected_agreement": 1.0,
+  "cohen_kappa": null,
+  "disagreements": [],
+  "sha256": {
+    "protocol.md": "497f61bc5bc440f03d12521bf46363e8942bdca8f1eabc08884a32c2b0cdf5f9",
+    "packet.jsonl": "9ffcce9ef24f6111848b67481becc5b900605146e376d357d6ed056a04984d43",
+    "rater_a.jsonl": "9d0cffe0467ae244196f313573e16fad41a1acf37b1a9093592c46eab617f58e",
+    "rater_b.jsonl": "951bcb93c784b78ecf242f46e0f08be15b15087f4f47917404a5c3702d0c9e40",
+    "score.py": "47448e6dc60cd6ac02fde8b4ed5ab4a187f44c688e4018337a384ff5f001c5ce"
+  }
+}

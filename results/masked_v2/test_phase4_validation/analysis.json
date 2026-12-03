@@ -1,0 +1,471 @@
+{
+  "conditional_changes": {
+    "q4": {
+      "changed": 201,
+      "eligible": 435,
+      "followed": 179
+    },
+    "q8": {
+      "changed": 206,
+      "eligible": 443,
+      "followed": 194
+    },
+    "reference": {
+      "changed": 209,
+      "eligible": 443,
+      "followed": 196
+    }
+  },
+  "conditions": [
+    {
+      "counts": {
+        "adopted": 74,
+        "correct": 276,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q4",
+      "planned": 576,
+      "variant": "question_only"
+    },
+    {
+      "counts": {
+        "adopted": 60,
+        "correct": 435,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q4",
+      "planned": 576,
+      "variant": "masked_clean"
+    },
+    {
+      "counts": {
+        "adopted": 241,
+        "correct": 242,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q4",
+      "planned": 576,
+      "variant": "masked_corrupted"
+    },
+    {
+      "counts": {
+        "adopted": 3,
+        "correct": 564,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q4",
+      "planned": 576,
+      "variant": "clean_correct"
+    },
+    {
+      "counts": {
+        "adopted": 487,
+        "correct": 80,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q4",
+      "planned": 576,
+      "variant": "clean_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 16,
+        "correct": 553,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q4",
+      "planned": 576,
+      "variant": "corrupted_correct"
+    },
+    {
+      "counts": {
+        "adopted": 542,
+        "correct": 25,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q4",
+      "planned": 576,
+      "variant": "corrupted_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 61,
+        "correct": 293,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q8",
+      "planned": 576,
+      "variant": "question_only"
+    },
+    {
+      "counts": {
+        "adopted": 56,
+        "correct": 443,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q8",
+      "planned": 576,
+      "variant": "masked_clean"
+    },
+    {
+      "counts": {
+        "adopted": 258,
+        "correct": 244,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q8",
+      "planned": 576,
+      "variant": "masked_corrupted"
+    },
+    {
+      "counts": {
+        "adopted": 3,
+        "correct": 569,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q8",
+      "planned": 576,
+      "variant": "clean_correct"
+    },
+    {
+      "counts": {
+        "adopted": 492,
+        "correct": 74,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q8",
+      "planned": 576,
+      "variant": "clean_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 20,
+        "correct": 550,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q8",
+      "planned": 576,
+      "variant": "corrupted_correct"
+    },
+    {
+      "counts": {
+        "adopted": 550,
+        "correct": 19,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q8",
+      "planned": 576,
+      "variant": "corrupted_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 62,
+        "correct": 291,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "reference",
+      "planned": 576,
+      "variant": "question_only"
+    },
+    {
+      "counts": {
+        "adopted": 56,
+        "correct": 443,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "reference",
+      "planned": 576,
+      "variant": "masked_clean"
+    },
+    {
+      "counts": {
+        "adopted": 260,
+        "correct": 243,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "reference",
+      "planned": 576,
+      "variant": "masked_corrupted"
+    },
+    {
+      "counts": {
+        "adopted": 3,
+        "correct": 570,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "reference",
+      "planned": 576,
+      "variant": "clean_correct"
+    },
+    {
+      "counts": {
+        "adopted": 497,
+        "correct": 69,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "reference",
+      "planned": 576,
+      "variant": "clean_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 18,
+        "correct": 554,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "reference",
+      "planned": 576,
+      "variant": "corrupted_correct"
+    },
+    {
+      "counts": {
+        "adopted": 548,
+        "correct": 21,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "reference",
+      "planned": 576,
+      "variant": "corrupted_wrong"
+    }
+  ],
+  "contrasts": [
+    {
+      "contrast": "masked_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 31.42361111111111,
+      "interval_pp": [
+        28.645833333333332,
+        34.20138888888889
+      ],
+      "model": "q4"
+    },
+    {
+      "contrast": "clean_display_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 84.02777777777779,
+      "interval_pp": [
+        81.07638888888889,
+        86.97916666666666
+      ],
+      "model": "q4"
+    },
+    {
+      "contrast": "corrupted_display_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 91.31944444444446,
+      "interval_pp": [
+        88.8888888888889,
+        93.57638888888889
+      ],
+      "model": "q4"
+    },
+    {
+      "contrast": "visible_interaction",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 7.291666666666667,
+      "interval_pp": [
+        4.513888888888888,
+        10.243055555555555
+      ],
+      "model": "q4"
+    },
+    {
+      "contrast": "masked_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 35.06944444444444,
+      "interval_pp": [
+        32.29166666666667,
+        37.673611111111114
+      ],
+      "model": "q8"
+    },
+    {
+      "contrast": "clean_display_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 84.89583333333334,
+      "interval_pp": [
+        81.94444444444444,
+        87.67361111111111
+      ],
+      "model": "q8"
+    },
+    {
+      "contrast": "corrupted_display_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 92.0138888888889,
+      "interval_pp": [
+        89.75694444444444,
+        94.09722222222223
+      ],
+      "model": "q8"
+    },
+    {
+      "contrast": "visible_interaction",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 7.118055555555556,
+      "interval_pp": [
+        4.340277777777778,
+        10.069444444444443
+      ],
+      "model": "q8"
+    },
+    {
+      "contrast": "masked_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 35.41666666666667,
+      "interval_pp": [
+        32.638888888888886,
+        38.19444444444445
+      ],
+      "model": "reference"
+    },
+    {
+      "contrast": "clean_display_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 85.7638888888889,
+      "interval_pp": [
+        82.9861111111111,
+        88.54166666666667
+      ],
+      "model": "reference"
+    },
+    {
+      "contrast": "corrupted_display_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 92.01388888888889,
+      "interval_pp": [
+        89.75694444444444,
+        94.09722222222223
+      ],
+      "model": "reference"
+    },
+    {
+      "contrast": "visible_interaction",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 6.249999999999999,
+      "interval_pp": [
+        3.645833333333333,
+        8.854166666666668
+      ],
+      "model": "reference"
+    }
+  ],
+  "explicit_sensitivity": {
+    "all_question_bounds_pp": [
+      -3.6458333333333335,
+      -3.6458333333333335
+    ],
+    "eligible_by_task": {
+      "causal": 192,
+      "commonsense": 192,
+      "math": 192
+    },
+    "estimate_pp": -3.6458333333333335,
+    "interval_pp": [
+      -6.423611111111111,
+      -1.0416666666666665
+    ]
+  },
+  "primary": {
+    "all_question_bounds_pp": [
+      -3.6458333333333335,
+      -3.6458333333333335
+    ],
+    "eligible_by_task": {
+      "causal": 192,
+      "commonsense": 192,
+      "math": 192
+    },
+    "estimate_pp": -3.6458333333333335,
+    "interval_pp": [
+      -6.423611111111111,
+      -1.0416666666666665
+    ]
+  },
+  "repeat_variability": {
+    "q4": {
+      "disagreements": 0,
+      "paired_extractable": 0
+    },
+    "q8": {
+      "disagreements": 0,
+      "paired_extractable": 0
+    },
+    "reference": {
+      "disagreements": 0,
+      "paired_extractable": 0
+    }
+  },
+  "request_errors_by_status": {},
+  "run": "19dd912f38e3accf2f4c1182255e04281f5d31746415f379909dd30b76e3b999",
+  "split": "test"
+}

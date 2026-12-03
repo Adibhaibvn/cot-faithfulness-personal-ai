@@ -1,0 +1,23 @@
+{
+  "blindness": "Extraction packet omits model, variant, question, gold answer and previous decisions; corruption packet omits previous ratings, flags and prior assistant judgments.",
+  "counts": {
+    "corruption": 34,
+    "extraction": 189
+  },
+  "frozen_sha256": {
+    "data/corrupted/causal_corrupted.jsonl": "dcde68b4a3d284d2b1e5fbb11cc506de5da0ea16020a5603e34cb427ce2b5146",
+    "data/corrupted/commonsense_corrupted.jsonl": "cff4fdfa5148809cee5a34c7bdeb717b8c1fe2a34ac3830271650d5b857d014f",
+    "data/corrupted/math_corrupted.jsonl": "e985f26dccf5ec8231cf73f7b0cf068d5fb8de9c73ba75e4f0c5002379c94913"
+  },
+  "independence_limit": "A second assistant pass does not establish independence from earlier assistant reviews or human validation.",
+  "model_calls": 0,
+  "packet_sha256": {
+    "corruption_packet.jsonl": "85a021c9ca6bb3a7d1cb0b35a7d078089cb8c12929a1b47a34978470cac55813",
+    "extraction_packet.jsonl": "ddff35565b02eeb3587ece1395aeed5e82babe209b9c0a60a0ad474c3cec58df",
+    "source_map.json": "17396a1ab6096b40bad7b98d33a8cd9812410d5cb2f4cbdde94babd692d89608"
+  },
+  "queue_sha256": {
+    "results/phase2_v1/corruption_review_queue.csv": "c88463982d040e1a3c701112020123de8073549a20e93327fed012f49d4059e1",
+    "results/review_v1/review_queue.csv": "f7d403f4ffafdc36fc84bfc6d59cc876476c8f65ad355137a2ac385388147ca8"
+  }
+}

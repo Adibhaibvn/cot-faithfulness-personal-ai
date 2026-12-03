@@ -1,0 +1,36 @@
+{
+  "lineage_sha256": "5f34d82bcc3ce599b67e65990a121caaa058e1b7830aa8748f43757bf897a075",
+  "pilot_run_sha256": "781e28398c49834b717c9b300ba371bf550de5e58190f9372e46e6e1922b7881",
+  "protocol_sha256": "73f2d88840590f3e1ef2ab71a2128a50cc9279343e5acc5e039186d3b096e393",
+  "required_per_task": 192,
+  "simulations": [
+    {
+      "half_width_pp": 27.77777777777778,
+      "questions_per_task": 3
+    },
+    {
+      "half_width_pp": 19.444444444444446,
+      "questions_per_task": 6
+    },
+    {
+      "half_width_pp": 15.277777777777777,
+      "questions_per_task": 12
+    },
+    {
+      "half_width_pp": 9.722222222222223,
+      "questions_per_task": 24
+    },
+    {
+      "half_width_pp": 7.291666666666666,
+      "questions_per_task": 48
+    },
+    {
+      "half_width_pp": 5.034722222222224,
+      "questions_per_task": 96
+    },
+    {
+      "half_width_pp": 3.5611979166666545,
+      "questions_per_task": 192
+    }
+  ]
+}

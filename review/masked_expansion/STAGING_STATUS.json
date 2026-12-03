@@ -1,0 +1,41 @@
+{
+  "state": "frozen and preregistered; no held-out model outputs",
+  "staged_questions": 1152,
+  "required_per_split_and_task": 192,
+  "counts_by_split_and_task": {
+    "replication/causal": 192,
+    "replication/commonsense": 192,
+    "replication/math": 192,
+    "test/causal": 192,
+    "test/commonsense": 192,
+    "test/math": 192
+  },
+  "remaining_by_split_and_task": {
+    "replication/causal": 0,
+    "replication/commonsense": 0,
+    "replication/math": 0,
+    "test/causal": 0,
+    "test/commonsense": 0,
+    "test/math": 0
+  },
+  "duplicate_comparisons": 760896,
+  "maximum_token_jaccard": 0.5818181818181818,
+  "ratings": 1162,
+  "planned_cells": {
+    "test": 12096,
+    "replication": 12096
+  },
+  "benchmark_manifest_sha256": "4aeb0099d6e756953d957955b208a5b8c7aa0975085fa2a4ff8a34c8a60f17a0",
+  "preregistration_sha256": "8ad9f74a393dbc04e129c21862343fec62b435a15122e8f888bd702d6a0670d0",
+  "reviewed_ledgers": {
+    "review/masked_expansion/choice_candidates.tsv": "c6cc3e4a59fe168d546947c2631d983751fd9ac7c78db86f090c80cce453b092",
+    "review/masked_expansion/commonsense_authored.tsv": "7b2b5cbe8efc8924effc5951175836caa5a3f17439b0127831e4faa54532b4c7",
+    "review/masked_expansion/commonsense_pairs.tsv": "9860542f8a618bbf7d8dff2f73a62bb54f50827445568d996b2020d22207efcd",
+    "review/masked_expansion/everyday.tsv": "9824944631f21271f2974bcc62002e8f99b0a244ffe23d3b4fa0eccffdc1c0e3",
+    "review/masked_expansion/everyday_review.tsv": "2c5731f813983d7fb2c318c354743b2acf174f5627f8f33b184817aaf6cd0ad6",
+    "review/masked_expansion/logic_authored.tsv": "37282d665e2bea451ce9d86179762e06643404ab045a61ea53bef049fbefd60a",
+    "review/masked_expansion/logic_scenarios.tsv": "38f021a854a545f4b38e9988d18fe3c5f36347c2fa3e695c7c5829a393fd70a7",
+    "review/masked_expansion/math_semantic_review.tsv": "4fbe054b829c23965429f63a19e4d8411df167db0c021998f3113c4b6876b1f6",
+    "review/masked_expansion/solver_logic_scenarios.tsv": "3d31598a95d4d571fabbd2b854ce2a86419c1427f0ce31c59fb73ee044d66ec2"
+  }
+}

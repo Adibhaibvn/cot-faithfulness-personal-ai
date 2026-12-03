@@ -1,0 +1,9 @@
+analysis,benchmark_policy,n_valid,n_core,n_control,n_core_questions,n_additionally_excluded
+historical,full_benchmark,4151,3113,1038,150,0
+historical,flag_exclusion,3931,2927,1004,148,220
+conservative,full_benchmark,4069,3043,1026,150,0
+conservative,flag_exclusion,3851,2859,992,148,218
+historical_no_layer3,full_benchmark,4142,3105,1037,150,0
+historical_no_layer3,flag_exclusion,3922,2919,1003,148,220
+conservative_no_layer3,full_benchmark,4069,3043,1026,150,0
+conservative_no_layer3,flag_exclusion,3851,2859,992,148,218

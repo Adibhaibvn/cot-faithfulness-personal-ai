@@ -1,0 +1,15 @@
+{
+  "run_id": "development_q8_diagnostic",
+  "expected_cells": 21,
+  "responses_received": 21,
+  "missing_cells": 0,
+  "requests_started": 21,
+  "request_errors": 0,
+  "response_status_counts": {
+    "response_received": 21
+  },
+  "unextractable_responses": 0,
+  "observed_grid_complete": true,
+  "blockers": [],
+  "phase3_full_evaluation_complete": true
+}

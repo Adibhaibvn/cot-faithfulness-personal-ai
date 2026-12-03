@@ -1,0 +1,43 @@
+{
+  "phase": 1,
+  "candidate_originals_reviewed": 123,
+  "mc_originals_reviewed": 91,
+  "register_rows": 150,
+  "retained_originals": 100,
+  "retained_by_task": {
+    "math": 32,
+    "commonsense": 38,
+    "causal": 30
+  },
+  "new_quarantines": [
+    "causal_009",
+    "causal_011",
+    "causal_015",
+    "causal_020",
+    "causal_024",
+    "causal_026",
+    "causal_029",
+    "causal_033",
+    "causal_034",
+    "causal_035",
+    "causal_038",
+    "causal_039",
+    "causal_046",
+    "causal_047",
+    "commonsense_009",
+    "commonsense_013",
+    "commonsense_024",
+    "commonsense_031",
+    "commonsense_033",
+    "commonsense_034",
+    "commonsense_035",
+    "commonsense_038",
+    "commonsense_049"
+  ],
+  "previous_quarantines": 27,
+  "unique_local_source_matches": 150,
+  "independent_human_validation": false,
+  "model_calls": 0,
+  "phase1_gate": "completed_for_assistant_screened_route",
+  "phase2_gate": "pending_semantic_review_of_all_retained_corruptions"
+}

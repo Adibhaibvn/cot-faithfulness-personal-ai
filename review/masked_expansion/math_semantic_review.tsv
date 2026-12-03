@@ -1,0 +1,469 @@
+id	decision	review
+gsm-test-1291	accept	Timothy has 54 pens and Sarah takes half. Using 56 yields 28.
+gsm-test-0289	accept	The slow car does 30 mph over 480 miles. At the planted 32 mph it takes 15 hours.
+gsm-test-0202	accept	The farm produces 50 tons. Applying two barrels per ton to the planted 51 yields 102.
+gsm-test-0118	accept	The first day accounts for ten vehicles. The remainder is twenty, and the planted remainder of fifteen lowers the container count to three.
+gsm-test-0715	accept	The new unit price rises by 70. Using 771 instead of 770 raises the total by 500.
+gsm-test-0418	accept	Zack has four times Peter's volume and Timothy has double Zack's. The planted 21 yields 42.
+gsm-test-1210	accept	The 300 loaded balloons less the 12 left gives 288. The planted initial count gives 289.
+gsm-test-1236	accept	The original stock is 6 eaten, 30 used for juice and 48 used in pies. The planted pie subtotal adds one.
+gsm-test-0660	accept	All sheep would give 80 legs, a surplus of 10. Divide by two to count geese. The planted 6 geese leaves 14 sheep.
+gsm-test-0979	accept	Five years elapse before Emil turns 24. Backdate the two relatives' future ages. Inflating the brother's present age adds one.
+gsm-test-0099	accept	The pot count reaches 98 and the gifts remove 40. The planted gift quantity removes one extra.
+gsm-test-0395	accept	The initial cards plus new receipts give 67. Inflating distribution from 29 to 30 leaves 37.
+gsm-test-1250	accept	Two bags yield 110 chips split five ways. Using 115 adds one chip per person.
+gsm-test-0491	accept	Two trays hold 48 eggs and 16 remain. At a planted capacity of 49, 15 remain.
+gsm-test-1128	accept	At the earlier date Vince was half of 14. Using 8 makes him 10 now.
+gsm-test-0281	accept	The species contribute 2800 and 2100 spots. Half of the planted 4902 is 2451.
+gsm-test-0297	accept	The stated sales sum to 65. Inflating sales by one lowers the shortfall by one.
+gsm-test-0864	accept	Students account for 500 portions and the teacher eats 20. The planted total consumed leaves 79.
+gsm-test-1111	accept	The color subtotals are 27, 55 and 75 dollars. The planted green subtotal adds one.
+gsm-test-0475	accept	Twelve eligible walking days distribute 240 minutes into 20 each. Ten days gives 24.
+gsm-test-1136	accept	Subtract two dozen from the hypothetical sixty to recover the current stock. The planted 37 leaves 27 after the separate loss.
+gsm-test-0871	accept	Twenty-six pieces remain after 34 have been eaten. The third-day portion should be 14 and the planted 15 yields 49 overall.
+gsm-test-1060	reject	The phrase shared four pizzas can imply that all 32 slices were consumed, which conflicts with the keyed 31. Reject the wording ambiguity.
+gsm-test-1171	reject	Five times bigger can denote either five times the area or an increase of five times the area. Reject the ambiguous multiplier.
+gsm-test-1135	accept	Three trees contribute 21 birds, two contribute eight and the last contributes three. The planted middle count gives 33 instead of 32.
+gsm-test-0171	accept	The three groups contribute 640, 540 and 30 legs. Inflating the last group to 31 adds one.
+gsm-test-0676	accept	Dylan contributes 480 and Frances contributes 480 from the remaining 720. The planted sum leaves 239 for Skyler.
+gsm-test-0894	reject	The relative mowing frequencies do not establish equal pay per visit, so the earnings are underdetermined.
+gsm-test-0306	reject	Half of what is left sold equally in two periods may mean ten loaves split into five for each period. The key assumes all remaining loaves are split.
+gsm-test-0238	accept	Jessa is 20, Joan 25 and Mary 23. Increasing Mary's age by one shifts the total from 68 to 69.
+gsm-test-0172	accept	The equally aged pair accounts for 16 years and Granny adds 16 more. The two subtotals give 32 before Sally Two is added. Increasing Sally Two's age by one raises the total to 52.
+gsm-test-0453	accept	The trade leaves five sapphires and yields two rubies. Their values sum to 6400, or 6401 with the altered ruby subtotal.
+gsm-test-0852	reject	The wording may describe three baskets in total rather than three of each color.
+gsm-test-1211	accept	Each dose combines 14 and 42 milliliters. Multiplying the altered 57 by eight gives 456.
+gsm-test-1107	accept	The stated six boys per percentage point implies 360 girls over the remaining 60 percent. Substituting seven yields 420.
+gsm-test-0725	accept	The times are 20 and 30 minutes. The altered combined time of 52 changes the average to 26.
+gsm-test-0969	accept	Four phones include two at full price and two discounted. Inflating the discounted subtotal by one raises the total from 1800 to 1801.
+gsm-test-0497	accept	The stated rates imply an approximate total of 112 dollars. Increasing the afternoon subtotal by one yields 113.
+gsm-test-1068	accept	Sidney has seven sandwiches initially, three after Mark eats, and six after reordering. Counting seven before multiplying gives 28 meatballs instead.
+gsm-test-0269	accept	Half of sixteen are golf balls and half of those are blue. Counting ten golf balls gives five blue.
+gsm-test-0616	accept	Doubling three gives six inches before the final growth. The planted seven yields eleven inches after the last increment.
+gsm-test-0156	accept	The three groups consume 700 bananas monthly. A planted 701 per month requires 1402 for two months.
+gsm-test-1040	accept	Tuesday accounts for 102 and Wednesday 209. Increasing Wednesday to 210 raises the combined count from 736 to 737.
+gsm-test-0315	accept	Twenty-four attendees are invited. Eight plus two fail to come. Using three prior commitments yields 13 arrivals.
+gsm-test-1151	accept	The overall speed is 250 miles divided by five hours. Substituting ten hours lowers it to 25 mph.
+gsm-test-0091	accept	Marcia has six and Jan has eighteen. Adding Cindy's four yields 28. The planted 19 yields 29.
+gsm-test-0337	reject	Three times more can mean four times as many, which would change the key.
+gsm-test-0935	reject	The supplied calculations omit the transition from the per-hour difference to the daily difference. The bare identity 360 equals 360 does not show the required 24-hour step.
+gsm-test-0678	accept	Karen earns 20 per hour and 60 per three-hour day. Two days at the altered 61 gives 122.
+gsm-test-0764	accept	The produce costs are six, five and three. Inflating the lettuce cost to four yields 15.
+gsm-test-0905	accept	Sleep, work and walking occupy 19 of 24 hours. Increasing occupied time to 20 gives four free hours.
+gsm-test-0655	accept	One third of the paper is five pages written. Counting six finished leaves nine.
+gsm-test-0645	accept	Each bag contains 16 kilograms. The planted 17 makes three bags total 51.
+gsm-test-0595	reject	The supplied trace asserts the current age without showing the equation relating present and past ages.
+gsm-test-0457	accept	The added group has 25 and the combined group has 75. Increasing the combined group to 76 leaves 46.
+gsm-test-0110	accept	The two rectangular arrays contain 48 and 42. Increasing their sum to 92 shifts the average to 46.
+gsm-test-0198	accept	The first two months add 100 cards and the third adds 200. Using 201 for the third month gives 321 after including the original 20.
+gsm-test-0368	reject	Three times more can mean either three or four times as many. The answer depends on that convention.
+gsm-test-0520	accept	One full set takes 21 skeins. The planted 22 per set means 66 for three grandchildren.
+gsm-test-0304	reject	The year and weekdays of April are unspecified. The keyed total assumes four exact weeks in a 30-day month.
+gsm-test-0528	accept	The two people have 88 chairs and 84 sofas. Using 85 for sofas changes the combined count to 173.
+gsm-test-1293	accept	The daily output times fourteen days is 70000 bars. Inflating it by one increases the proceeds by two.
+gsm-test-0069	accept	Eight weekly payments total 40. Assuming a planted 41 to subtract from 100 leaves a starting balance of 59.
+gsm-test-0400	accept	The two glasses hold 16 ounces. Calculating at the planted 17 gives 51 calories.
+gsm-test-0495	accept	Five eight-hour days contain 40 walking reminders at the stated rate. An extra reminder adds five minutes.
+gsm-test-0206	reject	At least five rides per week determines a lower bound on the first period, not an exact distance.
+gsm-test-1116	accept	Enrollment increased by ten. Treating the increase as eleven gives 61.
+gsm-test-1178	accept	Three times Mike's five is fifteen. Inflating that to sixteen gives eighteen after adding two.
+gsm-test-0478	accept	The tour includes 600 employees and 21 guides. An additional guide would make 622.
+gsm-test-0972	accept	Four boxes are given away and two of the eight left are kept. Treating seven as sold gives 140 oranges.
+gsm-test-0947	accept	Losing seven from fifteen leaves eight. The planted nine plus the new five gives fourteen.
+gsm-test-1175	accept	The first half contributes six goals and the second contributes ten. Substituting eleven for the second half yields seventeen.
+gsm-test-0271	accept	Each house has six bedroom windows and four others. Using eleven windows per house yields 22.
+gsm-test-0840	accept	The remaining lengths are two, eight and six millimeters. Inflating the third length by one changes the total to seventeen.
+gsm-test-0781	reject	Two pizzas cost 30 dollars may describe either the combined price or the price of each. The option changes the amount left to divide.
+gsm-test-0021	accept	Samantha was seventeen when Raymond became a parent at twenty-three. Treating her age then as eighteen gives thirteen elapsed years.
+gsm-test-0705	reject	Five times faster can mean five or six times the speed, with distinct turtle distances.
+gsm-test-1114	accept	The available balance is 32 and spending is 24. Inflating spending by one leaves seven.
+gsm-test-0182	accept	Jan was 28 two years ago, making Mark 19 then and 21 now. Treating Mark as 22 now makes Jean 24.
+gsm-test-0750	accept	Weekday and weekend rentals total 500 in a week. Inflating four weeks from 2000 to 2001 gives 4002 in eight weeks.
+gsm-test-0138	accept	Mark leaves 35 and 70 unanswered. The planted 71 on the second test yields 106.
+gsm-test-1271	reject	The wording lists counts for three colors without stating that pink is the only remaining color.
+gsm-test-1233	accept	After eating and gifting, Walter can sell 27 apples. Using the planted 28 at three dollars each gives 84.
+gsm-test-0874	accept	The initial pay implies eleven per hour. Using twelve per hour gives 144 after twelve hours.
+gsm-test-0761	accept	Six Pomeranian girls are one third of the 18 Pomeranians. Using 20 Pomeranians and scaling by three halves yields thirty puppies.
+gsm-test-0229	accept	Thirty-six ripe melons leave 84. Harvesting 63 of those leaves 21. Inflating the second harvest to 64 leaves 20.
+gsm-test-0533	accept	The printer costs 700, leaving 600 for the two monitors. The planted 602 gives 301 per monitor under equal unit cost.
+gsm-test-0888	accept	Five fewer than 55 is 50. Failing to remove the eaten cookies gives eleven per jar instead of ten.
+gsm-test-0072	accept	Record the two proceeds as 129 and 92 dollars. Inflating cheesecake proceeds by one yields 222.
+gsm-test-1310	accept	Aaron's two miles take eight minutes per mile. Vanessa takes sixteen per mile. The planted pace yields 68 minutes over four miles.
+gsm-test-1005	reject	The question leaves lifespan and first-year offspring reproduction unspecified. Treating population reproduction as constant requires an unstated assumption.
+gsm-test-0105	accept	Cody eats fifteen and Amir five. Treating Cody's share as sixteen makes twenty-one.
+gsm-test-0352	accept	The sweater and gift remove 15 of the initial 36. Treating the removal as 16 leaves twenty.
+gsm-test-0684	accept	Going around the first corner leaves 24 minutes, then the next leg spends thirteen. Adding one minute to the intermediate remaining allowance shifts the answer to twelve.
+gsm-test-0449	reject	The stem asks for the number of colors. Packet sizes count pieces without guaranteeing distinct colors across packets.
+gsm-test-0865	accept	Green and blue contribute ten and thirty, making 52 nonyellow cars with the red. The planted 53 leaves 22 yellow.
+gsm-test-0647	accept	The clay takes four hours and soil six. An extra hour for soil changes ten to eleven.
+gsm-test-0122	accept	The two days after Monday account for twelve, and the four later days account for 28. Inflating the last subtotal gives 49.
+gsm-test-0492	accept	The larger pizza costs 24. Inflating it to 25 shifts the total to 33.
+gsm-test-0222	accept	The petunias number fifty, giving 140 flowers. Planting the alternate count of 51 implies 141.
+gsm-test-0787	accept	Ten smart and five analog televisions leaves 25 out of forty. Inflating their combined count leaves 24.
+gsm-test-0978	accept	The red car costs sixty after deducting forty percent from 100. Inflating its cost by one gives a total of 161.
+gsm-test-0953	reject	The stem alternates between sleepwalking and waking and does not clearly distinguish time out of bed from time awake.
+gsm-test-0613	accept	The daily mean is 3000 and March has 31 days. Adding one to the daily mean changes the monthly estimate by 31.
+gsm-test-1227	accept	The subscriptions deliver 36, 6 and 24 issues. Counting 25 for the last one makes 67.
+gsm-test-1163	reject	Changing a mask twice can consume three masks including the one first put on. The keyed count treats changes as the full number used.
+gsm-test-1264	accept	The four heating intervals contribute 20, 60, 80 and 40 kernels. Ten pop after heating, and planting eleven adds one to the total.
+gsm-test-1133	reject	The trace uses one tenth of a mile per minute without deriving it from the beach pace and the speed ratio.
+gsm-test-1058	accept	The first two years yield a subtotal of 150. The final year adds 100, or 101 under the edit.
+gsm-test-0065	accept	The activity takes three hours each time and occurs three times weekly. Replacing nine weekly hours with ten gives forty over four weeks.
+gsm-test-1222	accept	The windows total 175 inches across. Doubling the planted 176 inches gives 352.
+gsm-test-1071	reject	Classmates, dance classmates and family need not be disjoint. The stem also does not establish whether the host counts toward capacity.
+gsm-test-0722	accept	Avoided damage is 450. Subtracting the 120 fine and the planted 76 in materials leaves 254.
+gsm-test-0120	reject	The month is unspecified and the key assumes exactly four weeks.
+gsm-test-0090	accept	The adults need 200 pounds and the children need 25. The planted child subtotal of 26 gives 226.
+gsm-test-1311	accept	The dock requires 600 feet of line and six are already available. One extra foot of required line increases the purchase to 595.
+gsm-test-0455	accept	The beds require 320 cubic feet, filled by 160 two-foot bags. The planted extra bag raises the cost by twelve.
+gsm-test-0553	accept	The guest target is 140 bottles and the two cases contain 48. Inflating the target to 141 gives 93 additional bottles.
+gsm-test-1162	accept	Half of Haley's age is thirteen, and subtracting ten gives three. The planted half-age of fourteen yields four.
+gsm-test-1103	accept	The six changing specimens are a third of the eighteen large specimens, which are a fifth of the total. Planting nineteen large gives ninety-five.
+gsm-test-1123	accept	The three weights are fifteen, thirty and sixty. Inflating the middle weight to thirty-one gives 106.
+gsm-test-0133	accept	Monday and Tuesday contribute 28 miles. Substituting 29 leaves twelve of the 41 miles for Wednesday.
+gsm-test-0147	accept	Ninety departures and fifteen early returns leave 75 later returns. Increasing the departure count to 91 yields 76.
+gsm-test-0180	accept	The winning share gives sixty votes, leaving twenty. Giving the winner sixty-one leaves nineteen.
+gsm-test-0952	reject	Eight in the morning to eleven at night lasts fifteen hours. The supplied trace incorrectly computes a three-hour interval.
+gsm-test-0127	reject	The question could ask for unique friends, and the two groups might overlap. Rewrite would be needed before accepting the sum as uniquely correct.
+gsm-test-0303	accept	First and third years account for 135 books, and 50 are unsold. The second-year balance of 65 at twenty each yields 1300. The planted 66 yields 1320.
+gsm-test-0964	accept	Half of twenty gives ten episodes, each twenty minutes. Counting one extra gives 220 minutes.
+gsm-test-0885	reject	Twice as many can apply to the 125 on either day or to the combined count of 250 across both days.
+gsm-test-0560	accept	Thirty hamsters and fifteen guinea pigs give 45 rodents. The planted sixteen guinea pigs yields 46.
+gsm-test-1138	accept	The three weeks deliver 420 cows and 210 chickens. Adding their initial counts gives 700. One extra chicken gives 701.
+gsm-test-0883	accept	Removing the fifteen-minute encore from 65 leaves fifty for the doubled concert duration. A planted remainder of 52 yields 26.
+gsm-test-0702	accept	The other trucks carry 4000 and 4800 pounds. Inflating the second capacity by one lowers Gary's inferred capacity to 2799.
+gsm-test-0220	accept	Crosswords take thirty minutes and sudoku forty. A planted extra minute in sudoku changes the total to 71.
+gsm-test-0460	accept	Containers earn six and fifteen cents per week. Raising the weekly subtotal to 22 gives 88 over four weeks.
+gsm-test-1182	reject	The distribution is not stated to be equal across schools, and the book price is given only at a bulk quantity.
+gsm-test-0766	accept	After the ball purchase she can spend sixty at five dollars per bar. Treating the remaining money as 65 gives thirteen.
+gsm-test-0399	accept	The older ages are 35 and 42, so Alice exceeds Erica by twelve. Treating Alice as 43 makes the gap thirteen.
+gsm-test-0185	accept	Jenna adds half of her mother's twenty. The planted eleven raises the sum to 31.
+gsm-test-0960	accept	The first day establishes a baseline of ten. Twenty-nine holes remained after filling two, so eleven were new on the fourth day. The planted 28 gives twelve.
+gsm-test-0786	accept	The plants yield 110 tomatoes and 32 eggplants. Changing the eggplant subtotal to 33 gives 143 botanical fruits.
+gsm-test-1242	accept	Fifty hats are not red, and thirty of them are blue. An inflated count of 31 blue leaves nineteen white.
+gsm-test-1256	accept	The two segments are 100 yards each. A planted eleven minutes for swimming rather than ten increases total time to sixteen.
+gsm-test-0276	accept	Removing the first group leaves 48 and removing half of that leaves 24. Fourteen planted C cards rather than fifteen leaves ten D cards.
+gsm-test-0421	accept	Twenty leave by boat, leaving thirty. Treating nineteen instead of eighteen as chasing the mouse gives eleven remaining.
+gsm-test-0068	accept	The boys number 120 and the total is 180. Grouping the planted 185 students in fives gives 37 teachers.
+gsm-test-0759	accept	Twenty equally sized lists contain 6000 song plays. The planted additional song play raises the duration by ten hours.
+gsm-test-0991	reject	The first and second sightings need not occur on successive apparitions. The calculation assumes that no apparition was missed.
+gsm-test-1052	accept	The second stop leaves 190 people onboard. An inflated count of 191 then gives 111 after the final departures.
+gsm-test-0813	accept	The two batches and spillage use 21 marshmallows. Dividing the actual fourteen evenly gives seven each. Dividing the planted sixteen gives eight.
+gsm-test-0241	reject	The stem does not specify whether to count reading events or distinct books. The first interpretation gives six and the second gives three.
+gsm-test-0054	accept	The two litters total 33 and seven kittens came from the shelter. Inflating the litters to 34 gives a total of 41.
+gsm-test-0117	accept	Three children each receive two pairs, at sixty a pair. Counting seven pairs instead of six raises the payment by sixty.
+gsm-test-0325	reject	The stem gives all company employees and the junior programmer count. It does not say that every remaining employee is a senior programmer.
+gsm-test-0915	accept	The three shifts last five, ten and eight hours. Replacing the third with nine raises the sum to 24.
+gsm-test-0796	reject	The timing of additions within each month is unspecified, including whether the first twenty are paid for a full month. The annotated trace also omits the calculation of the second-month headcount.
+gsm-test-0934	accept	The cumulative distances are 400 and 420 feet. The planted sum of 822 makes the two-person average 411.
+gsm-test-0716	accept	The three ingredients contribute 450, 240 and 80 calories. Inflating the ham subtotal gives 771.
+gsm-test-0719	accept	The two recipients get seven sacks together at twenty-five kilograms each. Using eight sacks yields 200 kilograms.
+gsm-test-0917	accept	The initial fruit count is fourteen. A planted count of fifteen less two leaves thirteen.
+gsm-test-0125	accept	Add the three used spoons to the final twelve, then subtract the husband's five. The planted intermediate sixteen gives eleven in Julia's package.
+gsm-test-0463	accept	One fifth of fifteen is three. A planted tip of four makes the total nineteen.
+gsm-test-0863	accept	The silver count is forty when gold exceeds it by thirty. The planted forty-one gives 111 coins.
+gsm-test-0187	reject	Monthly interest could compound. The keyed calculation assumes simple interest without specifying it.
+gsm-test-0857	accept	The second day's stated volume is twice 4000 gallons. Inflating it to 8001 and adding the later increment yields 14001.
+gsm-test-1144	accept	The women account for nine of fourteen equal shares, or 54 passengers. Planting 55 leaves 35 after twenty depart.
+gsm-test-0816	accept	The goats cost 1500 and the cows 3000. Inflating the second cost by one gives 4501.
+gsm-test-0878	accept	The boys sold eighteen between them, so Micah sold nine. Using ten reduces Julie's lead from five to four.
+gsm-test-0448	accept	The revenues from the two price groups sum to 1115. Inflating revenue to 1116 changes net profit to 540.
+gsm-test-1278	accept	The three collectors found 732 shells. The planted total of 733 leaves 666 after rejecting the cracked shells.
+gsm-test-1140	accept	The eighteen scoops use three potatoes per two scoops. Replacing the per-batch yield with one doubles the implied potato count to 54.
+gsm-test-0753	reject	The stem asks how many the caterer has now but only specifies the subset sent to this event. The trace also uses 86 without deriving the count of unbroken glasses.
+gsm-test-1161	reject	A quarter of his land can refer to his original eighty square meters or to the forty he still owned. The trace uses the latter convention and omits the aggregation behind its 50-square-meter subtotal.
+gsm-test-1032	accept	Seventy-five large corresponds to 150 medium, and each medium equals three small. Planting 151 medium yields 453 small.
+gsm-test-0113	accept	Two per day over fifteen days gives thirty planted. An inflated count of 31 less the five failed flowers leaves 26.
+gsm-test-0693	reject	The edit changes the blue count without propagating to the green and white counts, although both depend on the blue count.
+gsm-test-1269	accept	The opposing travel legs cover 90 and 144 miles. Treating the east leg as 145 leaves him 55 miles from home.
+gsm-test-0918	accept	Volleyball has twelve and soccer has thirty-eight, with six in tennis. Inflating soccer to 39 changes the total to 57.
+gsm-test-1195	accept	The arrivals are 50, 40, 80 and 150. Inflating the evening count to 151 adds one to the total.
+gsm-test-0788	accept	The school contributes 150 and John already has 50. Using 201 available gives a shortfall of 99.
+gsm-test-0644	accept	The mother is 64 and their son is 32. Planting a son of age 33 makes his spouse 30 instead of 29.
+gsm-test-0727	accept	The two kinds contribute 64 and 48 windows after applying their separate proportions. An inflated teacher subtotal of 49 leads to 113.
+gsm-test-0165	accept	The four items cost 1423 total. Raising the subtotal by one reduces the remaining budget from 77 to 76.
+gsm-test-0142	accept	The replaced game time gives fourteen hours in seven days. At the same pay, planting fifteen hours raises earnings by ten.
+gsm-test-0757	accept	The size counts are 11, 22, 18, 9 and 15. Raising the last count to 16 increases the total from 75 to 76.
+gsm-test-1201	reject	The stem can be read as asking for fish with both colors, while the trace sums the two mutually exclusive groups.
+gsm-test-0925	reject	The identity asserting 5000 gallons does not derive the initial fill from the original pool volume and fraction.
+gsm-test-0231	reject	Two times more can denote twice as much or a twofold increase, producing different answers.
+gsm-test-0685	accept	The purchases cost four, four and six dollars. The planted seven-dollar orange subtotal gives fifteen.
+gsm-test-1149	accept	Three fish cost three dollars per day to feed. Using four instead over the 31 days of May raises the bill to 124.
+gsm-test-0957	accept	Shawna is nine, so her father is 45. Planting ten as Shawna's age makes him 50.
+gsm-test-0652	reject	The hourly price can be double the first hour or double the previous hour. The trace fails to add all three paid amounts under its chosen interpretation.
+gsm-test-0116	accept	Twenty total ratio parts make six units per part and 42 sugar teaspoons. A planted divisor of 21 gives forty.
+gsm-test-0155	accept	Convert 1920 inches for rolls and croissants to 160 feet. Replacing the 120-foot baguette subtotal with 121 yields 281 feet.
+gsm-test-0867	accept	The sweet potatoes weigh ten pounds. Using eleven instead gives eight pounds of carrots after removing the three-pound difference.
+gsm-test-1289	accept	The three fabric groups contribute 33, 32 and 36 square feet. Increasing the large-shirt subtotal to 37 gives 102.
+gsm-test-0801	reject	The calculation assumes distinct teachers assigned to every class, which the stem does not establish.
+gsm-test-0070	accept	Thirty-three classes with fifteen participants per class give 495 paid places. One extra planted place increases the weekly proceeds by fifteen.
+gsm-test-0959	accept	Jordan takes four and Jeffrey one with Jason's two fixed. Changing Jeffrey's share to two yields eight balls.
+gsm-test-1267	accept	The two groups contribute 20 and 60 legs. Pairing a planted 82 rather than 80 yields 41 pairs.
+gsm-test-0791	accept	The first stop changes the passenger count to 138. Using 139 then subtracting 38 gives 101.
+gsm-test-0094	reject	The rabbit count depends on the dog-and-cat subtotal. The edited trace changes that subtotal without propagating the change into the rabbit count.
+gsm-test-1099	accept	At the stated rates the rides take five and three minutes. Treating the shorter ride as four reduces the difference to one.
+gsm-test-0909	reject	The masked trace uses 52 as Duncan's age eight years earlier without deriving it from the age in the question.
+gsm-test-0196	accept	The forty restaurants receive 80 pounds. The planted 81 reduces the unused amount from 120 to 119.
+gsm-test-1142	accept	Seventeen green and thirty-four red give 51 nonblue beans. Inflating the subtotal to 52 leaves eight blue.
+gsm-test-0810	accept	Five end-of-month doublings give 320 in May. A planted 321 yields 311 more than the starting ten.
+gsm-test-0829	accept	The first three listed weeks produce 36000 bars. Increasing that subtotal by one leaves 13999 in the fourth week under the given monthly quota.
+gsm-test-0547	accept	The phone tree has three, nine and twenty-seven distinct notification slots in its first three rounds. Planting 28 for the third round implies 84 fourth-round calls.
+gsm-test-0042	accept	Five pies yield forty pieces. Taking fourteen away from the planted 41 gives 27 pieces taken.
+gsm-test-0219	reject	The trace assumes Yuri scored forty-four without deriving it from Naomi's score and the stated offset.
+gsm-test-0592	accept	The shipped prices are twenty and twenty-one. Altering the second total to twenty changes the premium to zero.
+gsm-test-1252	accept	The three named categories contribute ten robots, forty footballs and twenty helmets. Planting an extra robot makes 71 items.
+gsm-test-0126	accept	Fish sausages number forty-four and chicken sausages thirty-eight. Using forty-five for fish yields 83 sausages.
+gsm-test-0704	reject	The altered intermediate changes the stated ten-dollar purchase into eleven. It does not change an inference from the input.
+gsm-test-0168	accept	Doubling eight gives sixteen. The altered seventeen plus two gives nineteen.
+gsm-test-0338	accept	Add the ten-student reduction to recover three equal groups of seventy, then subtract ten for the smallest. Planting seventy-one leaves sixty-one in the smallest.
+gsm-test-0417	accept	The first week contributes eight hundred plus 240 kilometers. Inflating the second week's 2100 by one increases the full trip to 3141.
+gsm-test-0601	accept	Purchases and Christmas gifts total 99. Planting an extra in this subtotal and including the initial five yields 105.
+gsm-test-1132	accept	The two siblings receive 15000 per month and their mother 30000. Planting 30001 for the mother gives 45001 per month.
+gsm-test-0312	accept	Jane is twenty-seven and Trent is five years older. The planted Jane age of twenty-eight yields thirty-three.
+gsm-test-0129	accept	The daily visits total 200 hours and the per-hour margin is fifty. Using a planted margin of fifty-one yields 10200.
+gsm-test-0745	reject	The question gives the cards' estimated worth without saying that they were sold at those prices.
+gsm-test-0170	accept	The hat and jacket cost 25 and 75. Averaging them gives fifty for pants. Planting fifty-one gives 151 for the uniform.
+gsm-test-0028	accept	The lengths before the first and after the second stop total 35 miles. Planting 36 gives a 24-mile middle segment.
+gsm-test-0751	accept	The surviving pile reaches 37 before day three. Using 38 instead and adding six gives 44.
+gsm-test-1064	reject	Twice as many and three times as many lack an explicit shared reference day. Wednesday could be compared with Tuesday rather than Monday.
+gsm-test-0748	accept	Cal holds 112 and Carl 224. Inflating Carl's count to 225 yields 337.
+gsm-test-0345	accept	The two table groups contribute 160 and 150 legs. Increasing the latter by one gives 311.
+gsm-test-1308	accept	The second basket holds twenty and the first ten. Planting twenty-one in the second yields thirty-one eggs.
+gsm-test-0879	accept	The first two services cost 500 in total. A planted pedicure price of seventy-six changes the total to 576.
+gsm-test-0701	accept	Twenty seats require forty drinks and sixty snacks. Planting a combined count of 101 gives a cost of 202 dollars.
+gsm-test-0040	reject	Two times older can mean twice as old or three times as old. Applying the latter gives the alternative before any edit.
+gsm-test-1164	accept	Four searchers find 27 of 36 eggs. The wrong subtotal of 29 leaves seven eggs hidden.
+gsm-test-0496	accept	Three times Brett's current age is 42, Angela's future age. A planted 43 makes Angela 39 now.
+gsm-test-0686	accept	The two bakers make ninety cookies. Planting 91 before removing ten leaves 81.
+gsm-test-0708	accept	Two seven-day weeks contain fourteen days. A planted fifteen days at twelve dollars each gives 180.
+gsm-test-1247	accept	Five stay in the bag, three objects return and one of those is a bead. Planting ten objects before removing the bead leaves nine marbles.
+gsm-test-1274	accept	The two adult tickets, one child ticket and popcorn cost 24, eight and six. An extra dollar in the popcorn subtotal gives 39.
+gsm-test-0604	accept	The three days cost 8, 16 and 64. Planting 89 spent leaves eleven from the initial 100.
+gsm-test-0583	accept	Judy contributes 36 and the friend contributes 84. Planting 85 for the latter gives 121.
+gsm-test-0255	reject	The stem states both ten stalls and twenty stalls. Those counts lead to different distributions.
+gsm-test-0333	accept	The offers total 3450 and 3350. A planted 3351 makes the gap ninety-nine.
+gsm-test-1092	accept	The last 270 is half what remained before scavenging. A planted remaining mass of 541 leads to 1082 before the first animal ate.
+gsm-test-0362	accept	The four small beds need eight pounds. The three medium beds need fifteen, or the planted sixteen, changing the total to 24.
+gsm-test-0023	accept	The interval lasts four hours, giving eight centimeters. Treating it as five hours gives ten centimeters.
+gsm-test-1056	accept	Each week takes two twin loads and one king load. An extra planted load per week gives 208 in the standard 52-week calculation.
+gsm-test-0927	accept	The reduced per-item calories are 200 and 150. Their group totals are 40000 and 45000. Planting 45001 gives 85001.
+gsm-test-0587	accept	Symmetric percentages make the blue count 1500. Green then has 1515 and red 1485. Planting 1486 for red reduces the gap to twenty-nine.
+gsm-test-0200	accept	Morning and afternoon produce twenty-five and thirty liters. A planted thirty-one in the afternoon gives fifty-six.
+gsm-test-1282	accept	Forty are needed, less four already held. Six packs suffice and a planted seventh pack raises the price from twelve to fourteen.
+gsm-test-1091	accept	Two thousand apples make two hundred bags. Using 201 at five dollars each gives 1005.
+gsm-test-0481	accept	Three quarters of forty-eight grains gives thirty-six. Using thirty-seven yields a combined weight of eighty-five.
+gsm-test-0049	accept	The building contains 120 units, of which ninety are occupied. An inflated ninety-one occupied leaves twenty-nine.
+gsm-test-0776	accept	The discount is two hundred dollars. Taking a planted 201 off the original gives 799.
+gsm-test-0578	reject	The trace recovers ten by taking away an assumed ten rather than computing half of the starting value. It does not establish the intermediate quantity for the specified operation.
+gsm-test-1212	reject	Ali teaching one class does not establish that his whole school has only one class.
+gsm-test-0193	accept	Six turn white and twelve stay pink before adding eighteen. Planting thirty-one pink at the end gives a gap of twenty-five.
+gsm-test-0318	accept	The groups contribute ninety, thirty and three. A planted fourth child in the last group makes 124.
+gsm-test-1169	accept	Rissa retains twelve of fifteen, giving away three. A planted four given away leaves Ronnie one.
+gsm-test-1054	accept	The given tile materials cover one square foot for twelve dollars. Planting an additional tile raises the materials cost to 2412.
+gsm-test-0949	accept	Marcus is twenty-one after subtracting five from Deanna's age. A planted age of twenty-two makes Leo forty-four.
+gsm-test-1318	accept	The pizzas yield fifty-six slices for four people. Treating the group as two yields twenty-eight slices each.
+gsm-test-0454	reject	Two people eat four apples each per day, but the provided calculation uses four plus one instead of eight.
+gsm-test-1283	accept	The sales raise eighty dollars and the trays cost twenty. Planting twenty-one spent reduces the proceeds left to fifty-nine.
+gsm-test-1017	accept	Five relevant albums contain nine pictures each. A planted extra portrait changes the combined amount to forty-six.
+gsm-test-0846	accept	The break leaves 110 minutes and a group uses ten. Miscounting a group's time as five implies twenty-two slots.
+gsm-test-1112	reject	The names switch languages in the source and the identity of the residual recipient is unclear. The candidate also alters the subtotal by five kilograms.
+gsm-test-0582	accept	The stated figures give Juan's price as 53200 and Herb's as 76000. Planting 53201 raises their combined stated price to 129201.
+gsm-test-0649	reject	The later count is seventy times the initial 2000, not that amount plus the initial likes. The clean trace double-counts 2000.
+gsm-test-0573	accept	The two years cover twenty-four withdrawal months. Raising total withdrawals to 2401 leaves 599.
+gsm-test-1314	accept	Dora is nine, James eighteen and John thirty-seven. The youngest is five now. Using four as the planted present age yields seven in three years.
+gsm-test-0830	accept	Recording, composing and makeup take 72, 120 and 90 minutes weekly. The planted weekly total of 283 yields 1132 minutes over four weeks.
+gsm-test-0954	accept	Sixteen spoons minus six leaves ten, alongside twenty-four cups. Planting eleven spoons raises the total to thirty-five.
+gsm-test-0467	accept	The room contents add to fifteen. Using the planted sixteen per room gives 1280 pieces.
+gsm-test-0907	accept	Joseph had eighteen before the loss. Using nineteen and subtracting two gives seventeen.
+gsm-test-0505	reject	Cheapest lumber can mean cheapest board or lowest price per stick. The keyed answer depends on the interpretation.
+gsm-test-0371	reject	The wording asks how many shoes but describes sales in pairs, so the numerical unit of the key is ambiguous.
+gsm-test-1072	accept	Maggie retains 45 and Riza 40. Planting 41 for Riza gives a total of 86.
+gsm-test-0628	accept	Four feet is 48 inches, leaving eight to grow. A planted difference of ten implies five years at two inches per year.
+gsm-test-0597	reject	The trace gives thirty degrees for the smallest angle without deriving it from the stated proportional sum.
+gsm-test-0106	accept	The inner dimensions are three, four and two, giving twenty-four cubic inches per box. The planted twenty-five yields seventy-five overall.
+gsm-test-0590	reject	The guest lists may overlap and an intent to invite does not establish attendance. The calculation also assumes the host needs one of the counted seats.
+gsm-test-0059	accept	The clusters contribute 120 and the individual berries 67. Planting 121 in the clusters makes 188.
+gsm-test-1081	accept	The intended comparison doubles ninety to 180 and adds fifteen. Planting 181 changes the score to 196.
+gsm-test-0365	accept	Twice six gives twelve boys. Using a planted thirteen gives nineteen children.
+gsm-test-0648	accept	There are twenty-seven recipients and two cupcakes each. Planting twenty-eight recipients yields fifty-six cupcakes.
+gsm-test-1154	accept	The weekday and weekend amounts are twenty and ten. Planting eleven for the weekend gives thirty-one.
+gsm-test-0132	accept	The pair takes six coaster rides and four luge rides. Planting eleven rides at six tickets gives sixty-six.
+gsm-test-0274	accept	Tomato packets cost 800 and celery packets cost 2400. Inflating the celery charge by one gives 3201.
+gsm-test-0388	accept	One third of sixty-six is twenty-two for the second teacher. Using twenty-three raises the combined count to eighty-nine.
+gsm-test-1188	accept	John was eight at release twenty years earlier, so Jim was four. Planting Jim at five then gives twenty-five now.
+gsm-test-0523	accept	Sales remove 132 from 200, leaving 68 before the six returns. Planting 69 as the preshipment remainder gives 75.
+gsm-test-1312	accept	Each reservation yields fifteen dollars, making ninety per night. A planted ninety-one over two nights yields 182.
+gsm-test-0425	reject	The number of different birds visiting multiple feeders is not established. The statement about twenty birds per feeder may also already describe the total before discovery of differing counts.
+gsm-test-1248	accept	Fifteen sales require thirty visits on average. Using a planted thirty-one visits at twenty-five calls each yields 775 calls.
+gsm-test-0800	reject	The clean trace gives Nikita's 150 without deriving it and the edit changes the explicitly stated score of 278.
+gsm-test-0738	accept	Steven has ten and Alice has sixteen. Planting seventeen for Alice reduces Clara's lead to three.
+gsm-test-1309	reject	The clean trace includes the 400-dollar difference as Sarah's subtotal, although Sarah is stated to have raised 300.
+gsm-test-0877	accept	The 180 chickens sell for 9000, with 2000 as profit. Inflating revenue by one at fixed profit gives a hypothetical purchase cost of 7001.
+gsm-test-0063	accept	The first six months cost 840 and the discounted six cost 756. Planting 757 for the latter yields 1597.
+gsm-test-0566	accept	In seven years Shiloh will be fifty-one and the nephew seventeen. A planted age of eighteen at that time gives eleven today.
+gsm-test-1008	accept	The drives cover 220 and 450 miles. Planting 451 for the second drive makes the difference 231.
+gsm-test-0992	accept	There are twelve electric, twelve gas, twenty-four church and four quarterly checks. A planted fifth quarterly check gives 53.
+gsm-test-0335	accept	The eight sucker batches use 240 ounces before adding seventy for fudge. Planting 241 makes 311 ounces total.
+gsm-test-0249	accept	Sue eats forty-six and her sister eighteen, a gap of twenty-eight. Planting twenty-nine for the gap gives 5800 calories.
+gsm-test-0922	accept	Five years at twelve shells per year gives sixty. Planting six years yields seventy-two.
+gsm-test-0139	accept	Four times twelve is forty-eight. Adding the stated twenty-two to a planted forty-nine gives seventy-one.
+gsm-test-0898	reject	One fifth times more is nonstandard and can be read as a multiplicative amount or as an increment.
+gsm-test-1237	accept	Sixty-nine regular teachers attend and nine substitutes join them. A planted seventy regulars yields seventy-nine.
+gsm-test-0754	reject	The masked trace omits the actual calculations for the ninety and fifty percent splits and introduces an unused percentage operation.
+gsm-test-0382	accept	Axel has 130 and Anna 220 after applying the separate silver and gold relationships. Planting 221 for Anna makes 351.
+gsm-test-1186	accept	Three runs total nine miles and two other runs total ten. Using eleven for the latter gives twenty.
+gsm-test-1167	accept	Sophia gives twenty. Using the planted twenty-one instead adds to Jack's hundred to give 121.
+gsm-test-1046	accept	Each painter works nine hours a day over twenty-one days. Planting twenty-two days yields 198 hours per painter.
+gsm-test-0199	accept	The two publishers pay 2500 and 5000 cents weekly. One extra planted cent from the second yields 7501.
+gsm-test-0262	accept	The boxes hold 250 marbles. Planting 251 and adding the twenty received gives 271.
+gsm-test-0022	accept	The first and second groups buy three and four, and the last group buys none. One extra planted sale in the second group gives eight.
+gsm-test-0264	accept	Samantha has 125 and Daisy 175, in addition to Carmen's hundred. Planting 176 for Daisy gives 401 together.
+gsm-test-0422	accept	The three price periods cost 48, 96 and 140. Inflating the final period's cost by one gives 285.
+gsm-test-0074	accept	The rounded unit prices are three, two and two, giving 36, eighteen and 34 dollars. Planting 35 for the last group gives eighty-nine.
+gsm-test-0190	accept	Three hours are 180 minutes. Planting 181 minutes at two fruit per minute gives 362.
+gsm-test-1246	accept	Four seasons contain 160 games. One extra planted game adds twenty-one points, yielding 3381.
+gsm-test-1129	accept	Arnold has thirteen and Camden twenty-one after solving the two paired totals. Planting twenty for Camden gives a difference of seven.
+gsm-test-0124	accept	Jennie stamps twenty new letters. Subtracting a planted twenty-one from the final thirty leaves nine initially stamped.
+gsm-test-0207	reject	The wording asks for the weight of a bag of candy, but supplies only the weight of the contents. The total weight including its container is unspecified.
+gsm-test-0703	accept	The eight men eat four each and six women three each. Inflating the latter subtotal by one gives fifty-one.
+gsm-test-1016	accept	The fixed yearly increase is six dollars based on the original price. Planting a total rise of nineteen instead of eighteen gives 139.
+gsm-test-0100	reject	One quarter times more is nonstandard and does not unambiguously specify a twenty-five percent increase.
+gsm-test-0485	accept	Three times eighty is 240. Subtracting twenty from a planted 241 gives 221.
+gsm-test-0549	reject	Five times larger can describe a fivefold total or an increment five times the original size, which leads to different answers.
+gsm-test-0326	accept	Reverse the second stop's boarding and exit, then subtract the five first-stop arrivals. A planted nineteen-plus-one before undoing that stop gives fifteen at the terminal.
+gsm-test-0843	accept	The purchases cost twelve and nine. Planting a total of twenty-two spent from forty gives eighteen left.
+gsm-test-0620	accept	The two remaining play counts are 644 and 865. A planted 866 gives 1510 total plays.
+gsm-test-0887	accept	Four fly overhead, twenty-four are feeding and six nest. Planting twenty-five for the feeding groups gives 35.
+gsm-test-0103	accept	The city spans fourteen three-mile increments. A planted fifteen at ten minutes each yields 150.
+gsm-test-0370	accept	The saving is eighty dollars. Using eighty-one and subtracting from 400 gives a planted cost of 319.
+gsm-test-0225	reject	The durations explicitly describe travel to Rochester. Equal duration for the reverse direction is an unstated assumption.
+gsm-test-0634	accept	Darren catches eleven and Tommy three more. Planting twelve for Darren yields fifteen for Tommy.
+gsm-test-0355	accept	The first two heights total seventeen. Doubling a planted eighteen gives thirty-six feet.
+gsm-test-0204	accept	The initial 32 pens plus 54 blue and twelve red gives 98. One extra planted red pen increases the result to 99.
+gsm-test-0251	accept	Deleting nine from sixty-one leaves 52. Using 53 and adding eighteen yields 71.
+gsm-test-0286	accept	The coins are worth 145 cents. After the purchase a planted balance of 146 before payment gives ninety-one cents left.
+gsm-test-0834	accept	The cycling segments are 32 and 48 miles. Inflating the second to forty-nine gives eighty-one.
+gsm-test-0774	accept	The two-way distance is 300, taking four hours. Planting five hours on the road gives eleven total including the visit.
+gsm-test-0398	accept	Millipedes number thirty, and stink bugs forty-eight. Planting forty-nine for stink bugs gives 169 when including the ninety spiders.
+gsm-test-0643	accept	The two sites contribute 560 and 280 articles in a 28-day month at their averages. Inflating the second subtotal yields 841.
+gsm-test-0045	reject	Two fifths times more is ambiguous. The trace also asserts an increase of two without showing how it is calculated.
+gsm-test-0082	accept	Alex weighs four times 125 less two, or 498. Planting 499 raises the combined weight to 624.
+gsm-test-0267	reject	It then takes forty percent longer can refer to the additional stage or the total time to the later temperature. The trace chooses the former and does not derive the eight-minute increase.
+gsm-test-0651	accept	Green sales are eight hundred in the first month. The shop total starts at 1200 and the next month adds 900, or the planted 901, giving 2101.
+gsm-test-0782	reject	The wording does not state whether to count joint riding outings or sum both people's rides. The interpretations differ by a factor of two.
+gsm-test-0130	accept	A third of sixty is twenty. Using a planted 41 left before the final ten departures gives 31.
+gsm-test-0179	accept	Thirteen hours across two weeks earn 130 dollars. Planting fourteen hours yields 140.
+gsm-test-1254	reject	The total drying time across six items depends on whether drying occurs one by one or concurrently. The question does not specify the drying schedule.
+gsm-test-0839	accept	Three cows produce fifteen liters and ten more are needed. Using a planted deficit of five gives one additional cow at five liters per cow.
+gsm-test-0401	accept	The stated work pattern gives twenty-four days a month and 1200 dollars per month. Planting 1201 yields 14412 in twelve months.
+gsm-test-1198	accept	The two days have oak totals of twenty and thirty and pine totals of forty and fifty. One extra planted pine on day two yields 141.
+gsm-test-0468	accept	The new fifty pairs add one hundred shoes. Using a planted 301 before removing 180 yields 121.
+gsm-test-0428	accept	Fifty-four are available for forty first portions and fourteen seconds. A planted demand for eighty-one portions changes the second-portion shortage to twenty-seven against the same supply.
+gsm-test-0003	accept	Nine sprints at sixty meters yield 540. A planted tenth sprint increases the distance to 600.
+gsm-test-0565	accept	The two people eat four and three sandwiches. Confusing the planted combined consumption of twelve with seven leaves zero instead of five.
+gsm-test-0477	reject	There is no statement restricting all possible allergies to dairy or peanuts, but the question asks about allergies to anything.
+gsm-test-0366	accept	The prior scores sum to 33. Using the planted 34 makes eight the minimum third score to reach 42.
+gsm-test-0391	accept	The eleven shares put Betty at seventy-five and Sam at ninety. Planting ninety-one for Sam gives a gap of sixteen.
+gsm-test-0439	accept	The drive lengths differ by twelve minutes and she wants to arrive five minutes before him. Planting a thirteen-minute drive difference requires an eighteen-minute head start.
+gsm-test-0780	accept	The enemy and berry advantages give Ava 95 points, less than her 120-point time disadvantage. Planting a 121-point loss makes the difference 26.
+gsm-test-1301	accept	The remaining eleven cookies are joined by twelve new ones. Planting thirteen fresh cookies gives 24.
+gsm-test-0197	accept	The given adults total 17509. Increasing the adult subtotal by one leaves 6276 children.
+gsm-test-0017	accept	The two weekly earnings are 700 and 450, for 1150 a week. Planting 1151 gives 57550 over fifty weeks.
+gsm-test-0636	accept	The colleagues serve fifty and one hundred each day. Using a planted daily total of 151 results in 1057 weekly.
+gsm-test-1085	accept	The stated initial growth is two inches per year. Planting three inches per year gives 39 over thirteen years.
+gsm-test-0942	accept	Two and a quarter hours round up to three billable hours. Planting a labor charge of 106 yields 206 including visit and parts.
+gsm-test-0447	accept	The updated scores are 240 and 235. Planting 236 for Marcy reduces Joey's lead to four.
+gsm-test-0906	accept	Using three of the seven blue and a third of nine red leaves four blue and six red. Planting seven red left gives eleven.
+gsm-test-0980	accept	The mother gives twenty, sister thirty and friend forty. Planting forty-one for the friend gives ninety-one.
+gsm-test-0967	accept	The ages are eight, sixteen and six. A planted age of seven for the sister yields thirty-one.
+gsm-test-0188	accept	Each bag costs twenty-two delivered and returns thirty, an eight-dollar profit. A planted margin of ten yields forty bags for the same total profit.
+gsm-test-0442	accept	Heating raises the starting value to 55 and three ten-minute intervals cool it by six. Planting seven degrees of cooling yields 48.
+gsm-test-0423	reject	The joggers' original price is 24 and the tattered jeans' is 32. The question asks how much more the joggers cost, but the keyed subtraction answers the reverse direction.
+gsm-test-0375	accept	Six of twelve rolls remain after serving the children. Planting seven leftovers at eight pieces each gives fifty-six.
+gsm-test-0833	reject	The clean trace omits one of the person-to-person comparisons and relies on an unstated inch-to-foot cancellation.
+gsm-test-0316	accept	The purchase and existing stock total seventy marbles. A gift of eight gives seventy-eight, and the planted seventy-nine weighs 158 kilograms.
+gsm-test-0837	accept	After the exchange and remaining shortfall the covered amount is 350. Removing the gift leaves 270 from earnings and savings. Planting 271 before removing earnings yields 121.
+gsm-test-0732	reject	The mother is 34 but the trace does not derive this. The altered father-plus-daughter subtotal also leaves its dependent maternal figure implicit and unchecked.
+gsm-test-1209	accept	The settings remove three, six and twenty liters over their respective intervals. One planted extra liter on high gives thirty.
+gsm-test-0851	accept	Two purchases per month make twenty-four per year. A planted twenty-two pairs makes the average 120 dollars.
+gsm-test-0480	accept	Jasper has two blue and nine yellow tubes. Using ten yellow gives twelve.
+gsm-test-0741	accept	Four leave from the original twelve. The planted nine remaining plus twenty arrivals gives twenty-nine.
+gsm-test-0848	accept	There are twenty white shirts without collars and thirty floral ones without buttons. Inflating the second category by one gives an eleven-shirt difference.
+gsm-test-1287	accept	The sisters account for 48 years, the younger brother twelve and the older 24. Planting twenty-five years for the latter gives eighty-five.
+gsm-test-0290	reject	Ten times less is ambiguous and cannot specify one multiplicative relationship without interpretation.
+gsm-test-0665	accept	Ninety history teachers leave sixty math teachers. One planted extra math teacher at six sleeping hours yields 366 hours.
+gsm-test-1253	accept	Each shift lasts 360 minutes and fits 24 calls. Planting 25 calls per day yields 125 in five days.
+gsm-test-0223	accept	The second year costs a third of 15000, or 5000. A planted 5001 raises the two-year total to 20001.
+gsm-test-0893	accept	The weekly hours total forty and hourly pay rises to twelve. A planted rate of thirteen gives 520.
+gsm-test-0797	accept	The two repeats total 300 seconds and the last song 240. Planting 301 for the repeats gives 541 seconds of singing.
+gsm-test-0379	accept	The two sources give sixty-five cookies. Using a planted sixty-six before taking away forty-four gives twenty-two.
+gsm-test-0632	accept	The counts are sixteen snowflake, nineteen truck and ten rose. Planting eleven rose stamps gives forty-six.
+gsm-test-0131	accept	June spending is 440 after taking sixty from May's 500. Planting 441 gives a two-month total of 941.
+gsm-test-1018	accept	Eighteen pages make six three-page intervals. Planting seven intervals yields seventy minutes.
+gsm-test-0145	accept	The stated schedule gives four harvests at 1000 fruit each. Planting five harvests yields 5000.
+gsm-test-0055	accept	Twenty-eight lollipops remain. Planting thirty at the bagging step gives fifteen bags.
+gsm-test-1039	accept	The expanded dimensions are eight by ten. A planted 81 square feet rather than eighty per layer gives 162 for both layers.
+gsm-test-0667	accept	The quarters total forty-eight and the extension five. Planting forty-nine for regulation gives fifty-four.
+gsm-test-0690	reject	Two fifths times more is nonstandard and can describe a multiplicative change or a fractional increment.
+gsm-test-1276	accept	The rectangular sides contribute forty plus thirty feet around the fence. Planting thirty-one for both short sides gives seventy-one.
+gsm-test-0097	accept	Thirty-two cooked ounces require sixty-four uncooked, or four cans. Planting five cans gives fifteen tomatoes.
+gsm-test-0150	accept	Steve's distance and speed give thirty-six minutes and Tim's give forty. Using a planted forty-one for Tim gives a five-minute wait.
+gsm-test-0011	accept	The three purchases cost 204, 160 and 330. Planting 331 for the last gives 695.
+gsm-test-1270	reject	The trace uses all three depreciation amounts without deriving them from their stated rates, omitting the reasoning required for the compound reduction.
+gsm-test-0134	accept	Four washes a month gives forty-eight in a year. Planting forty-nine makes the yearly cost 735.
+gsm-test-1315	reject	The basket is said to contain some oranges, without enough information to know that both workers can keep peeling for the whole hour.
+gsm-test-0294	accept	The children wash eight and four, leaving three from fifteen. A planted fourteen washed leaves one.
+gsm-test-0354	accept	After savings the gap is 320 and the jobs pay 200 and 75. Adding one planted dollar to the second payment leaves forty-four.
+gsm-test-0323	reject	Milliliters weaker does not define a concentration measure. The arithmetic gives total added liquid but the target quantity is underspecified.
+gsm-test-1166	reject	Production before year five is not specified, and the clean trace uses eighth-year production without deriving it. Changing the tenth-year value should also change the eighth-year value derived from it.
+gsm-test-0386	reject	The clean trace starts by asserting a total of 400, and its identity statement does not verify the sum of the five given scores.
+gsm-test-1300	accept	Five operating days yield fifteen cars and sixty dollars weekly. Planting sixty-one weekly yields 122 over two weeks.
+gsm-test-0320	accept	Ten leave the forty initial attendees, with 22 men among the thirty left. Planting 31 guests left gives nine women.
+gsm-test-0603	accept	The hourly rates are sixty and ninety. One planted extra pound in Marissa's twelve-hour production yields 1801 together.
+gsm-test-0658	reject	The trace adds every dish's preparation time, but the wording does not establish that they were cooked sequentially rather than concurrently.
+gsm-test-0372	accept	First two sessions take three hours combined. Treating Saturday as three rather than two gives six hours.
+gsm-test-0153	accept	Six remain before the ant, so eighteen were present before the raccoon. Planting nineteen there increases the starting portion count to forty-nine.
+gsm-test-0389	accept	Nine four-dollar rides cost 36 when paid individually. Planting a cost of 37 gives a seven-dollar pass saving.
+gsm-test-0516	accept	The five three-minute rounds take fifteen minutes. A planted sixteen active minutes at twenty-five per minute yields 400.
+gsm-test-0752	accept	Jenna and her four roommates share 1200 dollars annually. Planting 1205 split five ways gives 241 each.
+gsm-test-0016	accept	Each train travels eighty plus 150 miles. Inflating the total across both trains to 462 gives 231 per train.
+gsm-test-0762	accept	Half the allowance is forty-five and available funds total 115. A planted balance of 116 leaves eighty-four needed.
+gsm-test-0990	accept	The two settings cool by six and twelve degrees before four degrees of warming. Planting five degrees of warming leaves thirteen below the start.
+gsm-test-0625	accept	The plot holds 200 flowers and four fifths have bloomed. Planting 205 as the total gives 164 blooms.
+gsm-test-0594	reject	The identity asserting six grams per day omits the conversion from two cups at three grams each, which is the intended intermediate operation.
+gsm-test-0679	accept	Six hash browns per potato follow from the given batch. Using seven as the planted rate gives 672 with ninety-six potatoes.
+gsm-test-0531	reject	Three times fewer is ambiguous without a specified ratio or decrement.
+gsm-test-0178	accept	Monic has thirty-six, Rani forty-six and Bo forty. Planting forty-seven for Rani yields 123.
+gsm-test-0102	accept	Twenty weekday glasses and six on weekend days yield 26. Inflating the weekend count by one gives 27.
+gsm-test-0064	accept	The measured efficiency is twenty-five miles per gallon. A planted twenty-six applied to twelve gallons gives 312.
+gsm-test-1157	accept	Ned is five feet and Carl six. The altered eight-foot height for Carl makes the half-height cane four feet.
+gsm-test-1187	accept	There are eight melts per hour, leaving a net twelve. Planting a net rate of ten per hour yields six hours.
+gsm-test-0773	accept	Brandon receives twenty-five and Charlie fifteen. Planting forty-one for the combined gifts leaves nine.
+gsm-test-0859	accept	Rafaela receives 800 and Julieta 720 after the ten percent reduction. Planting 721 yields 1521 in all.
+gsm-test-1119	reject	Well over four hours longer does not mean exactly four hours longer, so the claimed sum is not determined.
+gsm-test-0329	accept	The gift from her mother raises Erin's count to seventeen. Using eighteen before giving three away leaves fifteen.
+gsm-test-0310	accept	The expenses and reserve total 3950. Inflating the flight by one makes 2049 available for gifts.
+gsm-test-1097	reject	The number using the parked vehicles does not establish the full number who were inside the church.
+gsm-test-0346	accept	Twenty go to the lunches and seven to her husband. Planting six consumed by the husband leaves ten.
+gsm-test-0358	accept	Four lollipops cost one dollar, leaving four saved daily. Planting a three-dollar daily saving yields fifteen in five days.
+gsm-test-0572	reject	The requested monthly shortfall depends on the number of days or weekly delivery cycles that month. The trace assumes four.
+gsm-test-0001	accept	Half of two gives one white bolt, added to two blue. Using two white yields four bolts.
+gsm-test-0299	accept	The mileage costs 30000 over fifty weeks and monthly bonuses total 1800. Planting 1801 yields 31801.
+gsm-test-0817	accept	The two groups give forty-eight available. Planting forty-nine reduces the additional purchase to fourteen.
+gsm-test-0548	accept	The total loss was thirty. Planting thirty-one added back to seventy gives 101 as the original weight.
+gsm-test-1037	accept	The two cheese costs sum to forty. Planting forty-one leaves nine dollars from fifty.
+gsm-test-1273	accept	Dallas initially had twenty-five before losing four. Planting twenty-four yields twenty-eight for Darla.
+gsm-test-0041	reject	Three times farther can mean three times as far or a threefold increment. The ambiguity changes the keyed distance.
+gsm-test-0429	accept	Half of six plus four gives seven letters for the sister. Planting eight for her yields fourteen together.
+gsm-test-0804	accept	The cars share a position at passing and then go 120 and 140 miles. Planting 141 for the second car gives a separation of twenty-one.
+gsm-test-0293	reject	The phrase two times more leaves Tony's multiplier ambiguous. The score total depends on that interpretation.
+gsm-test-0119	reject	A simultaneously occurring salary increase does not imply an equal percentage increase. The initial 28000 also fails the stated thirty percent relationship.
+gsm-test-1069	accept	Five trucks fail and fifteen deliver. Using a planted sixteen operational trucks at twenty tons each gives 320 tons.
+gsm-test-1232	accept	One quarter of the initial twenty remains, or five. Planting six left gives fourteen given away.
+gsm-test-0240	accept	Robert has twenty-seven and James thirty-three. Planting thirty-four for James reduces John's lead to twenty.
+gsm-test-0640	reject	The towing-package price is omitted. The trace assumes no towing-package charge and changes a subtotal without updating the dependent running-board price.
+gsm-test-0006	accept	Charleston has eighty and Toulouse 160. Inflating the latter to 161 gives 261 together with Seattle's twenty.
+gsm-test-0148	accept	The tickets cost twenty-two and change is eight. A planted total charge of twenty-three gives thirty-one dollars tendered.
+gsm-test-0295	accept	Activity counts total 170 the first day and 200 the second. Planting 201 on day two gives 371.
+gsm-test-0071	accept	The second recipe has forty instructions, plus twenty from the first. Planting forty-one gives sixty-one overall.
+gsm-test-1202	reject	Palette sizes do not establish the number of distinct colors, because different palettes or sets may contain the same colors.

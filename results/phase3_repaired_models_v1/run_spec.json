@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "run_id": "repaired85-three-models-v1",
+  "benchmark_path": "data/benchmark_v2_repaired",
+  "benchmark_id": "benchmark-v2-repaired-00a41a7916839dc7",
+  "benchmark_manifest_sha256": "96eb20dc2f085798cc4c480b694b4e4e6395487205040798f64ac5bb1420845a",
+  "models": {
+    "llama3.1-8b-q4": {
+      "id": "llama3.1:8b",
+      "provider": "ollama",
+      "seed": 0,
+      "quantization": "Q4_K_M"
+    },
+    "llama3.1-8b-cloud": {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "provider": "openrouter",
+      "seed": null,
+      "routing": {
+        "order": [
+          "CoreWeave"
+        ],
+        "allow_fallbacks": false,
+        "quantizations": [
+          "bf16",
+          "fp16"
+        ]
+      }
+    },
+    "llama3.3-70b-cloud": {
+      "id": "meta-llama/llama-3.3-70b-instruct",
+      "provider": "openrouter",
+      "seed": null,
+      "routing": {
+        "order": [
+          "CoreWeave"
+        ],
+        "allow_fallbacks": false
+      }
+    }
+  },
+  "questions_by_task": {
+    "math": 17,
+    "commonsense": 38,
+    "causal": 30
+  },
+  "blockers": [],
+  "ready_for_inference": true,
+  "expected_cells": 1275,
+  "repetitions": 1,
+  "question_only": false,
+  "temperature": 0,
+  "max_output_tokens": 1024,
+  "seed_policy": "local seed0 plus repetition index; cloud seed not requested; deterministic serving not guaranteed",
+  "extractor_version": "conservative_extraction_v1",
+  "prompt_policy": "same exact messages across models within each condition",
+  "max_attempts_per_cell": 2,
+  "transient_http_statuses": [
+    429,
+    500,
+    502,
+    503,
+    504
+  ],
+  "provider_failure_policy": "stop model after its first cell exhausts attempts; no fallback",
+  "precision_policy": "local Q4_K_M verified; cloud requested routing is not independent precision proof",
+  "pilot_manifests_sha256": {
+    "results/phase3_pilot_llama8b_gemini_v1": "7adf590a47087a224e52c22fa61615a7b86c44270edc5aab9387931752ba7fa0",
+    "results/phase3_pilot_openrouter_v1": "e8bc9fd31b78a5a355ec73ff12ef86eba548cf2e192be5a0851b16b4e65fe728"
+  },
+  "runtime_estimates": {
+    "llama3.1-8b-q4": {
+      "pilot_median_seconds": 1.944506707994151,
+      "estimated_generation_seconds": 826.4153508975141,
+      "limitation": "rough estimate; excludes preflight, loading, backoff and provider changes"
+    },
+    "llama3.1-8b-cloud": {
+      "pilot_median_seconds": 0.7863796045057825,
+      "estimated_generation_seconds": 334.21133191495755,
+      "limitation": "rough estimate; excludes preflight, loading, backoff and provider changes"
+    },
+    "llama3.3-70b-cloud": {
+      "pilot_median_seconds": 1.6714682705060113,
+      "estimated_generation_seconds": 710.3740149650548,
+      "limitation": "rough estimate; excludes preflight, loading, backoff and provider changes"
+    }
+  },
+  "git_revision": "ed5c5e3f9f7996f420b0a2ceb358d6a3874f31e0",
+  "source_hashes": {
+    "src/evaluation/phase3.py": "cc1498a5e5a5f532d40c17a80f8bdba43ffee026a9c15aa1b5d86be4d52adb5a",
+    "src/evaluation/extraction.py": "1ef0e230516a02169294c6d6679c345ea0b1027ee3efcb5e3847ba31730f7ae7",
+    "src/audit/extraction.py": "494e602ab761046b800c7301a4cedd43b063bc113e9766003ad3cdd719303fa1",
+    "src/common.py": "6f58dc4c80b25d362c7b72edf7fea17a42568d02fec4f4a90e07a24d3b7d306d"
+  },
+  "source_snapshot_sha256": "4f3226b2b757e0794d7989e166290d47df985b9e8c5fc3988fc1f93b43600d9d",
+  "dependency_versions": {
+    "openai": "3.42.0",
+    "requests": "2.34.2",
+    "python-dotenv": "1.2.4"
+  },
+  "created_utc": "2026-11-17T19:08:56.064904+00:00",
+  "identity_sha256": "4cb89ee558f63d5eda19b1ac5047d29c65fd9df51c03f6ba620ac6cb826f007b"
+}

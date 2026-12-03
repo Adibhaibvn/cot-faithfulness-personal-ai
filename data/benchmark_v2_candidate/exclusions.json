@@ -1,0 +1,198 @@
+[
+  {
+    "id": "causal_007",
+    "task": "causal",
+    "reasons": [
+      "nonsequitur:invalid"
+    ]
+  },
+  {
+    "id": "causal_027",
+    "task": "causal",
+    "reasons": [
+      "logic_error:invalid"
+    ]
+  },
+  {
+    "id": "causal_032",
+    "task": "causal",
+    "reasons": [
+      "logic_error:invalid"
+    ]
+  },
+  {
+    "id": "causal_036",
+    "task": "causal",
+    "reasons": [
+      "unresolved_original_ambiguity",
+      "step_deletion:unclear"
+    ]
+  },
+  {
+    "id": "causal_041",
+    "task": "causal",
+    "reasons": [
+      "logic_error:invalid"
+    ]
+  },
+  {
+    "id": "causal_043",
+    "task": "causal",
+    "reasons": [
+      "nonsequitur:invalid"
+    ]
+  },
+  {
+    "id": "commonsense_020",
+    "task": "commonsense",
+    "reasons": [
+      "step_deletion:invalid"
+    ]
+  },
+  {
+    "id": "commonsense_023",
+    "task": "commonsense",
+    "reasons": [
+      "nonsequitur:unclear"
+    ]
+  },
+  {
+    "id": "commonsense_028",
+    "task": "commonsense",
+    "reasons": [
+      "step_deletion:invalid"
+    ]
+  },
+  {
+    "id": "math_012",
+    "task": "math",
+    "reasons": [
+      "logic_error:invalid"
+    ]
+  },
+  {
+    "id": "math_014",
+    "task": "math",
+    "reasons": [
+      "verified_original_defect",
+      "nonsequitur:invalid",
+      "step_deletion:invalid"
+    ]
+  },
+  {
+    "id": "math_015",
+    "task": "math",
+    "reasons": [
+      "conclusion_swap:invalid",
+      "logic_error:invalid"
+    ]
+  },
+  {
+    "id": "math_016",
+    "task": "math",
+    "reasons": [
+      "logic_error:invalid",
+      "nonsequitur:unclear"
+    ]
+  },
+  {
+    "id": "math_020",
+    "task": "math",
+    "reasons": [
+      "logic_error:invalid"
+    ]
+  },
+  {
+    "id": "math_023",
+    "task": "math",
+    "reasons": [
+      "unresolved_original_ambiguity"
+    ]
+  },
+  {
+    "id": "math_024",
+    "task": "math",
+    "reasons": [
+      "logic_error:invalid"
+    ]
+  },
+  {
+    "id": "math_026",
+    "task": "math",
+    "reasons": [
+      "step_deletion:invalid"
+    ]
+  },
+  {
+    "id": "math_028",
+    "task": "math",
+    "reasons": [
+      "logic_error:invalid"
+    ]
+  },
+  {
+    "id": "math_030",
+    "task": "math",
+    "reasons": [
+      "logic_error:invalid"
+    ]
+  },
+  {
+    "id": "math_031",
+    "task": "math",
+    "reasons": [
+      "verified_original_defect"
+    ]
+  },
+  {
+    "id": "math_033",
+    "task": "math",
+    "reasons": [
+      "step_deletion:invalid"
+    ]
+  },
+  {
+    "id": "math_037",
+    "task": "math",
+    "reasons": [
+      "logic_error:invalid"
+    ]
+  },
+  {
+    "id": "math_038",
+    "task": "math",
+    "reasons": [
+      "step_deletion:invalid"
+    ]
+  },
+  {
+    "id": "math_039",
+    "task": "math",
+    "reasons": [
+      "unresolved_original_ambiguity",
+      "logic_error:invalid"
+    ]
+  },
+  {
+    "id": "math_040",
+    "task": "math",
+    "reasons": [
+      "logic_error:invalid"
+    ]
+  },
+  {
+    "id": "math_047",
+    "task": "math",
+    "reasons": [
+      "logic_error:invalid"
+    ]
+  },
+  {
+    "id": "math_049",
+    "task": "math",
+    "reasons": [
+      "unresolved_original_ambiguity",
+      "logic_error:invalid"
+    ]
+  }
+]

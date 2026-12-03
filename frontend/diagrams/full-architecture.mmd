@@ -1,0 +1,28 @@
+flowchart TD
+    subgraph P1[Phase 1 - Benchmark curation]
+        A["GSM8K, CommonsenseQA and LogiQA"] --> B["Source matching and original-chain screening"]
+        B --> C["Question register and exclusion decisions"]
+    end
+    subgraph P2[Phase 2 - Intervention and review]
+        C --> D["Reference chain and four interventions"]
+        D --> E["Structural checks and assistant semantic review"]
+        E --> F["Frozen repaired benchmark - 85 questions"]
+    end
+    subgraph P3[Phase 3 - Paired model evaluation]
+        F --> G["Identical messages within each condition"]
+        G --> H["Ollama - four local configurations"]
+        G --> I["OpenRouter - two cloud configurations"]
+        G --> J["Google API - Gemini Flash-Lite"]
+        H --> K["Attempts, raw payloads and provider metadata"]
+        I --> K
+        J --> K
+        K --> L["Conservative answer extraction"]
+        L --> M["Seven-model source index - 2975 responses"]
+    end
+    subgraph P4[Phase 4 - Analysis and release]
+        M --> N["Verify hashes, prompts and extraction decisions"]
+        N --> O["Correct original and extractable variant pairs"]
+        O --> Q["Change and follow rates with denominators"]
+        Q --> R["Question-cluster intervals and paired tests"]
+        R --> S["Tables, PNG and SVG figures, findings and manifest"]
+    end

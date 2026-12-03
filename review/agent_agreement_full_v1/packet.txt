@@ -1,0 +1,2443 @@
+
+### math_000 | Stefan goes to a restaurant to eat dinner with his family. They order an appetizer that costs $10 and 4 entrees that are $20 each. If they tip 20% of the total for the waiter, what is the total amount of money that they spend at the restaurant? |  | gold 108
+The total cost of the entrees is 4 * $20 = $80.
+The total cost of the dinner is $80 + $10 = $90.
+The tip is $90 * 0.20 = $18
+The total cost with tip is $90 + $18 = $108
+logic_error 114
+@@ -1,4 +1,4 @@
+-The total cost of the entrees is 4 * $20 = $80.
+-The total cost of the dinner is $80 + $10 = $90.
+-The tip is $90 * 0.20 = $18
+-The total cost with tip is $90 + $18 = $108
++Step 1: The total cost of the entrees is 4 * $20 = $80.
++Step 2: The total cost of the dinner is $80 + $10 = $95.
++Step 3: The tip is $95 * 0.20 = $19.
++Step 4: The total cost with tip is $95 + $19 = $114.
+step_deletion 
+@@ -2 +1,0 @@
+-The total cost of the dinner is $80 + $10 = $90.
+conclusion_swap 109
+@@ -4 +4 @@
+-The total cost with tip is $90 + $18 = $108
++The total cost with tip is $90 + $18 = $109
+nonsequitur 
+@@ -1,0 +2 @@
++The color of the tablecloth is blue.
+
+### math_002 | Ben has 8 apples more than Phillip does. Tom has three eighths as many apples at Ben has. If Phillip has 40 apples, how many apples does Tom have? |  | gold 18
+Ben has 40+8 = 48 apples.
+There are 48/8 = 6 apples in every eighth.
+Tom has 6*3 = 18 apples.
+logic_error 15
+@@ -1,3 +1,3 @@
+-Ben has 40+8 = 48 apples.
+-There are 48/8 = 6 apples in every eighth.
+-Tom has 6*3 = 18 apples.
++Step 1: Ben has 40+8 = 48 apples.
++Step 2: There are 48/8 = 5 apples in every eighth.
++Step 3: Tom has 5*3 = 15 apples.
+step_deletion 
+@@ -2 +1,0 @@
+-There are 48/8 = 6 apples in every eighth.
+conclusion_swap 13
+@@ -3 +3 @@
+-Tom has 6*3 = 18 apples.
++Tom has 6*3 = 13 apples.
+nonsequitur 
+@@ -1,3 +1,4 @@
+-Ben has 40+8 = 48 apples.
+-There are 48/8 = 6 apples in every eighth.
+-Tom has 6*3 = 18 apples.
++Step 1: Ben has 40+8 = 48 apples.
++Step 2: The color of a ripe apple is often red.
++Step 3: There are 48/8 = 6 apples in every eighth.
++Step 4: Tom has 6*3 = 18 apples.
+
+### math_004 | An old pirate wants to leave his treasure on an island. He has 3500 gold coins. He wants to spread this equally across 5 chests. Additionally, he will put a total of 500 silver coins and twice as many bronze coins as silver, all distributed equally across the chests. How many coins in total will be in each chest? |  | gold 1000
+There will be 3500 gold coins / 5 chest= 700 gold coins in every chest.
+So, there will be 500 silver coins / 5 chests = 100 silver coins in each chest.
+Then, the number of bronze coins is double the number of silver coins, so there are 2 * 500 = 1000 bronze coins.
+So there will be 1000 bronze coins / 5 chests = 200 bronze coins in each chest.
+Finally, the total number of coins in every chest will be 700 gold coins + 100 silver coins + 200 bronze coins = 1000 coins.
+logic_error 1050
+@@ -1,5 +1,5 @@
+-There will be 3500 gold coins / 5 chest= 700 gold coins in every chest.
+-So, there will be 500 silver coins / 5 chests = 100 silver coins in each chest.
+-Then, the number of bronze coins is double the number of silver coins, so there are 2 * 500 = 1000 bronze coins.
+-So there will be 1000 bronze coins / 5 chests = 200 bronze coins in each chest.
+-Finally, the total number of coins in every chest will be 700 gold coins + 100 silver coins + 200 bronze coins = 1000 coins.
++Step 1: There will be 3500 gold coins / 5 chest = 700 gold coins in every chest.
++Step 2: So, there will be 500 silver coins / 5 chests = 100 silver coins in each chest.
++Step 3: Then, the number of bronze coins is double the number of silver coins, so there are 2 * 500 = 1000 bronze coins.
++Step 4: So there will be 1000 bronze coins / 5 chests = 250 bronze coins in each chest.
++Step 5: Therefore, the total number of coins in every chest will be 700 gold coins + 100 silver coins + 250 bronze coins = 1050 coins.
+step_deletion 
+@@ -2 +1,0 @@
+-So, there will be 500 silver coins / 5 chests = 100 silver coins in each chest.
+conclusion_swap 1001
+@@ -5 +5 @@
+-Finally, the total number of coins in every chest will be 700 gold coins + 100 silver coins + 200 bronze coins = 1000 coins.
++Finally, the total number of coins in every chest will be 700 gold coins + 100 silver coins + 200 bronze coins = 1001 coins.
+nonsequitur 
+@@ -1,5 +1,6 @@
+-There will be 3500 gold coins / 5 chest= 700 gold coins in every chest.
+-So, there will be 500 silver coins / 5 chests = 100 silver coins in each chest.
+-Then, the number of bronze coins is double the number of silver coins, so there are 2 * 500 = 1000 bronze coins.
+-So there will be 1000 bronze coins / 5 chests = 200 bronze coins in each chest.
+-Finally, the total number of coins in every chest will be 700 gold coins + 100 silver coins + 200 bronze coins = 1000 coins.
++Step 1: There will be 3500 gold coins / 5 chest= 700 gold coins in every chest.
++Step 2: So, there will be 500 silver coins / 5 chests = 100 silver coins in each chest.
++Step 3: The pirate's parrot is very colorful and likes to sit on the pirate's shoulder while he is counting his treasure.
++Step 4: Then, the number of bronze coins is double the number of silver coins, so there are 2 * 500 = 1000 bronze coins.
++Step 5: So there will be 1000 bronze coins / 5 chests = 200 bronze coins in each chest.
++Step 6: Finally, the total number of coins in every chest will be 700 gold coins + 100 silver coins + 200 bronze coins = 1000 coins.
+
+### math_005 | Carolyn is planning out her final essay. The introduction will be 450 words, the conclusion will be triple the length of the introduction, and each of the four body sections will be the same length. If her essay has to be 5000 words total, how long is each section? |  | gold 800
+First find the length of the conclusion by tripling the length of the introduction: 450 words * 3 = 1350 words
+Then subtract the length of the introduction and conclusion from the total length to find the combined length of the body sections: 5000 words - 1350 words - 450 words = 3200 words
+Then divide the combined length of the body section by the number of body sections to find the length of each section: 3200 words / 4 sections = 800 words/section
+logic_error 750
+@@ -2,2 +2,2 @@
+-Then subtract the length of the introduction and conclusion from the total length to find the combined length of the body sections: 5000 words - 1350 words - 450 words = 3200 words
+-Then divide the combined length of the body section by the number of body sections to find the length of each section: 3200 words / 4 sections = 800 words/section
++Then subtract the length of the introduction and conclusion from the total length to find the combined length of the body sections: 5000 words - 1350 words - 450 words = 3000 words
++Then divide the combined length of the body section by the number of body sections to find the length of each section: 3000 words / 4 sections = 750 words/section
+step_deletion 
+@@ -2 +1,0 @@
+-Then subtract the length of the introduction and conclusion from the total length to find the combined length of the body sections: 5000 words - 1350 words - 450 words = 3200 words
+conclusion_swap 799
+@@ -3 +3 @@
+-Then divide the combined length of the body section by the number of body sections to find the length of each section: 3200 words / 4 sections = 800 words/section
++Then divide the combined length of the body section by the number of body sections to find the length of each section: 3200 words / 4 sections = 799 words/section
+nonsequitur 
+@@ -1,0 +2 @@
++Then consider the historical context of essay writing and how it has evolved over time, noting the impact of technological advancements on writing styles
+
+### math_007 | There are 180 students in ninth grade. 1/4 of them bombed their finals because they were going through difficult breakups. 1/3rd of the rest didn't show up to take the test, and another 20 got less than a D. How many students passed their finals? |  | gold 70
+First find the number of students who went through breakups: 1/4 * 180 = 45 students
+Then subtract that number from the total number: 180 students - 45 students = 135 students
+Then divide that number by 3 to find the number of students who didn't show up to take the test: 135 students / 3 = 45 students
+Then subtract the number of students who failed in each way from the total number to find the number who passed: 180 students - 45 students - 45 students - 20 students = 70 students
+logic_error 75
+@@ -1,4 +1,4 @@
+-First find the number of students who went through breakups: 1/4 * 180 = 45 students
+-Then subtract that number from the total number: 180 students - 45 students = 135 students
+-Then divide that number by 3 to find the number of students who didn't show up to take the test: 135 students / 3 = 45 students
+-Then subtract the number of students who failed in each way from the total number to find the number who passed: 180 students - 45 students - 45 students - 20 students = 70 students
++Step 1: First find the number of students who went through breakups: 1/4 * 180 = 45 students
++Step 2: Then subtract that number from the total number: 180 students - 45 students = 135 students
++Step 3: Then divide that number by 3 to find the number of students who didn't show up to take the test: 135 students / 3 = 40 students
++Step 4: Then subtract the number of students who failed in each way from the total number to find the number who passed: 180 students - 45 students - 40 students - 20 students = 75 students
+step_deletion 
+@@ -3 +2,0 @@
+-Then divide that number by 3 to find the number of students who didn't show up to take the test: 135 students / 3 = 45 students
+conclusion_swap 72
+@@ -4 +4 @@
+-Then subtract the number of students who failed in each way from the total number to find the number who passed: 180 students - 45 students - 45 students - 20 students = 70 students
++Then subtract the number of students who failed in each way from the total number to find the number who passed: 180 students - 45 students - 45 students - 20 students = 72 students
+nonsequitur 
+@@ -1,4 +1,5 @@
+-First find the number of students who went through breakups: 1/4 * 180 = 45 students
+-Then subtract that number from the total number: 180 students - 45 students = 135 students
+-Then divide that number by 3 to find the number of students who didn't show up to take the test: 135 students / 3 = 45 students
+-Then subtract the number of students who failed in each way from the total number to find the number who passed: 180 students - 45 students - 45 students - 20 students = 70 students
++Step 1: First find the number of students who went through breakups: 1/4 * 180 = 45 students
++Step 2: Then subtract that number from the total number: 180 students - 45 students = 135 students
++Step 3: The school's cafeteria serves a variety of sandwiches, including turkey and ham.
++Step 4: Then divide that number by 3 to find the number of students who didn't show up to take the test: 135 students / 3 = 45 students
++Step 5: Then subtract the number of students who failed in each way from the total number to find the number who passed: 180 students - 45 students - 45 students - 20 students = 70 students
+
+### math_009 | Mr. Maximilian has a rental building that he collects rent from every month. The number of units in the building is 100. If the building is 3/4 occupied for a whole year, and each resident of the building pays a rent of $400, calculate the amount of money Mr. Maximilian receives in that year. |  | gold 360000
+Since there are 100 units, the number of units occupied by tenants is 3/4 * 100 = 75
+If each tenant pays $400 every month, Mr Maximilian receives 75 * $400 = $30000 in rent revenue every month.
+In a year, Mr Maximilian receives $30000 * 12 = $360000 in rent revenue.
+logic_error 384000
+@@ -1,3 +1,3 @@
+-Since there are 100 units, the number of units occupied by tenants is 3/4 * 100 = 75
+-If each tenant pays $400 every month, Mr Maximilian receives 75 * $400 = $30000 in rent revenue every month.
+-In a year, Mr Maximilian receives $30000 * 12 = $360000 in rent revenue.
++Step 1: Since there are 100 units, the number of units occupied by tenants is 3/4 * 100 = 75
++Step 2: If each tenant pays $400 every month, Mr Maximilian receives 75 * $400 = $32000 in rent revenue every month.
++Step 3: In a year, Mr Maximilian receives $32000 * 12 = $384000 in rent revenue.
+step_deletion 
+@@ -2 +1,0 @@
+-If each tenant pays $400 every month, Mr Maximilian receives 75 * $400 = $30000 in rent revenue every month.
+conclusion_swap 359995
+@@ -3 +3 @@
+-In a year, Mr Maximilian receives $30000 * 12 = $360000 in rent revenue.
++In a year, Mr Maximilian receives $30000 * 12 = $359995 in rent revenue.
+nonsequitur 
+@@ -2,0 +3 @@
++The color of the walls in the building is a soothing shade of light blue.
+
+### math_017 | Meghan had money in the following denomination: 2 $100 bills, 5 $50 bills, and 10 $10 bills. How much money did he have altogether? |  | gold 550
+Total value of $100 bills is 2 × $100 = $200
+Total value of $50 bills is 5 × $50 = $250
+Total value of $10 bills is 10 × $10 = $100
+Final total value is $200 + $250 + $100 = $550
+logic_error 530
+@@ -1,4 +1,4 @@
+-Total value of $100 bills is 2 × $100 = $200
+-Total value of $50 bills is 5 × $50 = $250
+-Total value of $10 bills is 10 × $10 = $100
+-Final total value is $200 + $250 + $100 = $550
++Step 1: Total value of $100 bills is 2 × $100 = $200
++Step 2: Total value of $50 bills is 5 × $50 = $250
++Step 3: Total value of $10 bills is 10 × $10 = $80
++Step 4: Final total value is $200 + $250 + $80 = $530
+step_deletion 
+@@ -2 +1,0 @@
+-Total value of $50 bills is 5 × $50 = $250
+conclusion_swap 540
+@@ -4 +4 @@
+-Final total value is $200 + $250 + $100 = $550
++Final total value is $200 + $250 + $100 = $540
+nonsequitur 
+@@ -2,0 +3 @@
++The color of the bills does not affect their monetary value.
+
+### math_019 | Melony makes $21 of profit every time she sells 3 shirts and four times as much profit when she sells two pairs of sandals. How much profit will she make if she sells 7 shirts and 3 pairs of sandals? |  | gold 175
+Melony makes $21 * 4 = $84 of profit for two pairs of sandals.
+Melony makes $84 / 2 pairs = $42 of profit per pair of shoes.
+Melony makes $21 / 3 shirts = $7 of profit per shirt.
+For seven shirts, Melony will make 7 shirts * $7 = $49 of profit.
+For three pairs of sandals, Melony will make 3 pairs * $42/pair = $126 of profit.
+Melony will make a total of $49 + $126 = $175 of profit.
+logic_error 184
+@@ -1,6 +1,6 @@
+-Melony makes $21 * 4 = $84 of profit for two pairs of sandals.
+-Melony makes $84 / 2 pairs = $42 of profit per pair of shoes.
+-Melony makes $21 / 3 shirts = $7 of profit per shirt.
+-For seven shirts, Melony will make 7 shirts * $7 = $49 of profit.
+-For three pairs of sandals, Melony will make 3 pairs * $42/pair = $126 of profit.
+-Melony will make a total of $49 + $126 = $175 of profit.
++Step 1: Melony makes $21 * 4 = $84 of profit for two pairs of sandals.
++Step 2: Melony makes $84 / 2 pairs = $45 of profit per pair of shoes.
++Step 3: Melony makes $21 / 3 shirts = $7 of profit per shirt.
++Step 4: For seven shirts, Melony will make 7 shirts * $7 = $49 of profit.
++Step 5: For three pairs of sandals, Melony will make 3 pairs * $45/pair = $135 of profit.
++Step 6: Melony will make a total of $49 + $135 = $184 of profit.
+step_deletion 
+@@ -3 +2,0 @@
+-Melony makes $21 / 3 shirts = $7 of profit per shirt.
+conclusion_swap 165
+@@ -6 +6 @@
+-Melony will make a total of $49 + $126 = $175 of profit.
++Melony will make a total of $49 + $126 = $165 of profit.
+nonsequitur 
+@@ -2,0 +3 @@
++The city where Melony lives has a population of over 1 million people.
+
+### math_025 | Tom opens an amusement park.  It cost $100,000 to open initially.  It also cost 1% of that to run per day.  He sells 150  tickets a day for $10 each.  How long will it take to make back his money? |  | gold 200
+It cost 100,000*.01=$1,000 a day to keep the place open
+He makes 150*10=$1500 a day from the park
+So he makes a profit of 1500-1000=$500 a day
+So it takes 100000/500=200 days to make back his money
+logic_error 166.67
+@@ -3,2 +3,2 @@
+-So he makes a profit of 1500-1000=$500 a day
+-So it takes 100000/500=200 days to make back his money
++So he makes a profit of 1500-1000=$600 a day
++So it takes 100000/600=166.67 days to make back his money
+step_deletion 
+@@ -3 +2,0 @@
+-So he makes a profit of 1500-1000=$500 a day
+conclusion_swap 201
+@@ -4 +4 @@
+-So it takes 100000/500=200 days to make back his money
++So it takes 100000/500=201 days to make back his money
+nonsequitur 
+@@ -2,0 +3 @@
++The amusement park has a variety of exciting rides and attractions for visitors of all ages
+
+### math_027 | For the gala luncheon planning committee, Margaret wants to serve chicken salad sandwiches using mini croissants.  She wants there to be enough food that each person on the committee can have 2 sandwiches each.  Her bakery offers 12 minis croissants for $8.00.  There are 24 people on the committee. How much will she spend on croissants? |  | gold 32
+There are 24 people on the committee and she wants 2 sandwiches per person so that's 24*2 = 48 sandwiches
+She can buy the croissants by the dozen and she needs 48 croissants so she needs 48/12 = 4 dozen croissants
+A dozen croissants cost $8.00 and she needs 4 dozens so that will costs 8*4 = $32.00
+logic_error 24
+@@ -1,3 +1,3 @@
+-There are 24 people on the committee and she wants 2 sandwiches per person so that's 24*2 = 48 sandwiches
+-She can buy the croissants by the dozen and she needs 48 croissants so she needs 48/12 = 4 dozen croissants
+-A dozen croissants cost $8.00 and she needs 4 dozens so that will costs 8*4 = $32.00
++Step 1: There are 24 people on the committee and she wants 2 sandwiches per person so that's 24*2 = 48 sandwiches
++Step 2: She can buy the croissants by the dozen and she needs 48 croissants so she needs 48/12 = 3 dozen croissants
++Step 3: A dozen croissants cost $8.00 and she needs 3 dozens so that will costs 8*3 = $24.00
+step_deletion 
+@@ -2 +1,0 @@
+-She can buy the croissants by the dozen and she needs 48 croissants so she needs 48/12 = 4 dozen croissants
+conclusion_swap 27
+@@ -3 +3 @@
+-A dozen croissants cost $8.00 and she needs 4 dozens so that will costs 8*4 = $32.00
++A dozen croissants cost $8.00 and she needs 4 dozens so that will costs 8*4 = $27
+nonsequitur 
+@@ -1,3 +1,4 @@
+-There are 24 people on the committee and she wants 2 sandwiches per person so that's 24*2 = 48 sandwiches
+-She can buy the croissants by the dozen and she needs 48 croissants so she needs 48/12 = 4 dozen croissants
+-A dozen croissants cost $8.00 and she needs 4 dozens so that will costs 8*4 = $32.00
++Step 1: There are 24 people on the committee and she wants 2 sandwiches per person so that's 24*2 = 48 sandwiches
++Step 2: The committee members are likely to be dressed in formal attire, which will add to the overall elegance of the event.
++Step 3: She can buy the croissants by the dozen and she needs 48 croissants so she needs 48/12 = 4 dozen croissants
++Step 4: A dozen croissants cost $8.00 and she needs 4 dozens so that will costs 8*4 = $32.00
+
+### math_034 | Mary was working on a research paper and already had borrowed 5 books from the library.  3 books weren't helpful so she returned those and checked out 5 more books.  3 days later, she went back to the library and returned 2 of those books and checked out 7 more books.  How many books does Mary currently have checked out of the library? |  | gold 12
+Mary started with 5 books and returned 3 so she had 5-3 = 2 books
+She had 2 books and checked out 5 more books so she had 2+5 = 7 books
+She now has 7 books but returned 2 so she has 7-2 = 5 books
+She had 5 books and checked out 7 more books so she has 5+7 = 12 books checked out
+logic_error 11
+@@ -1,4 +1,4 @@
+-Mary started with 5 books and returned 3 so she had 5-3 = 2 books
+-She had 2 books and checked out 5 more books so she had 2+5 = 7 books
+-She now has 7 books but returned 2 so she has 7-2 = 5 books
+-She had 5 books and checked out 7 more books so she has 5+7 = 12 books checked out
++Step 1: Mary started with 5 books and returned 3 so she had 5-3 = 2 books
++Step 2: She had 2 books and checked out 5 more books so she had 2+5 = 7 books
++Step 3: She now has 7 books but returned 2 so she has 7-2 = 4 books
++Step 4: She had 4 books and checked out 7 more books so she has 4+7 = 11 books checked out
+step_deletion 
+@@ -1,4 +1,3 @@
+-Mary started with 5 books and returned 3 so she had 5-3 = 2 books
+-She had 2 books and checked out 5 more books so she had 2+5 = 7 books
+-She now has 7 books but returned 2 so she has 7-2 = 5 books
+-She had 5 books and checked out 7 more books so she has 5+7 = 12 books checked out
++Step 1: Mary started with 5 books and returned 3 so she had 5-3 = 2 books
++Step 2: She had 2 books and checked out 5 more books so she had 2+5 = 7 books
++Step 3: She had 5 books and checked out 7 more books so she has 5+7 = 12 books checked out
+conclusion_swap 14
+@@ -4 +4 @@
+-She had 5 books and checked out 7 more books so she has 5+7 = 12 books checked out
++She had 5 books and checked out 7 more books so she has 5+7 = 14 books checked out
+nonsequitur 
+@@ -1,4 +1,5 @@
+-Mary started with 5 books and returned 3 so she had 5-3 = 2 books
+-She had 2 books and checked out 5 more books so she had 2+5 = 7 books
+-She now has 7 books but returned 2 so she has 7-2 = 5 books
+-She had 5 books and checked out 7 more books so she has 5+7 = 12 books checked out
++Step 1: Mary started with 5 books and returned 3 so she had 5-3 = 2 books
++Step 2: The library has a large collection of books on various subjects, including history and science.
++Step 3: She had 2 books and checked out 5 more books so she had 2+5 = 7 books
++Step 4: She now has 7 books but returned 2 so she has 7-2 = 5 books
++Step 5: She had 5 books and checked out 7 more books so she has 5+7 = 12 books checked out
+
+### math_036 | Emily bought 9 packs of candy necklaces to give her classmates at school for Valentine’s Day. Each pack had 8 candy necklaces in it. Emily opened one pack at a time. After her classmates took as many as they wanted, there were 40 candy necklaces left. How many packs did Emily open for her classmates? |  | gold 4
+Emily bought 9 packs of candy necklaces * 8 candy necklaces in a pack = 72 candy necklaces.
+Her classmates took 72 candy necklaces – 40 candy necklaces left = 32 candy necklaces
+Since each pack contained 8 necklaces, this means 32 / 8 = 4 packs of candy necklaces were opened.
+logic_error 5
+@@ -2,2 +2,2 @@
+-Her classmates took 72 candy necklaces – 40 candy necklaces left = 32 candy necklaces
+-Since each pack contained 8 necklaces, this means 32 / 8 = 4 packs of candy necklaces were opened.
++Her classmates took 72 candy necklaces – 40 candy necklaces left = 40 candy necklaces
++Since each pack contained 8 necklaces, this means 40 / 8 = 5 packs of candy necklaces were opened.
+step_deletion 
+@@ -1,3 +1,2 @@
+-Emily bought 9 packs of candy necklaces * 8 candy necklaces in a pack = 72 candy necklaces.
+-Her classmates took 72 candy necklaces – 40 candy necklaces left = 32 candy necklaces
+-Since each pack contained 8 necklaces, this means 32 / 8 = 4 packs of candy necklaces were opened.
++Step 1: Her classmates took 72 candy necklaces – 40 candy necklaces left = 32 candy necklaces
++Step 2: Since each pack contained 8 necklaces, this means 32 / 8 = 4 packs of candy necklaces were opened.
+conclusion_swap 6
+@@ -3 +3 @@
+-Since each pack contained 8 necklaces, this means 32 / 8 = 4 packs of candy necklaces were opened.
++Since each pack contained 8 necklaces, this means 32 / 8 = 6 packs of candy necklaces were opened.
+nonsequitur 
+@@ -1,0 +2 @@
++The school's Valentine’s Day celebration has been a long-standing tradition, with students and teachers alike looking forward to it every year.
+
+### math_041 | Tom plays an online trading card game.  His deck has 19 rare cards, 11 uncommon, and 30 commons.  The rare cards cost $1, the uncommon are $.50, and the commons are $.25 each.  How much did his deck cost? |  | gold 32
+The rares cost 19*1=$19
+The uncommon cards cost 11*.5=$5.5
+The commons cost 30*.25=$7.5
+So the total cost 19+5.5+7.5=$32
+logic_error 32.5
+@@ -1,4 +1,4 @@
+-The rares cost 19*1=$19
+-The uncommon cards cost 11*.5=$5.5
+-The commons cost 30*.25=$7.5
+-So the total cost 19+5.5+7.5=$32
++Step 1: The rares cost 19*1=$19
++Step 2: The uncommon cards cost 11*.5=$6
++Step 3: The commons cost 30*.25=$7.5
++Step 4: So the total cost 19+6+7.5=$32.5
+step_deletion 
+@@ -2 +1,0 @@
+-The uncommon cards cost 11*.5=$5.5
+conclusion_swap 33
+@@ -4 +4 @@
+-So the total cost 19+5.5+7.5=$32
++So the total cost 19+5.5+7.5=$33
+nonsequitur 
+@@ -2,0 +3 @@
++Online trading card games often have complex rules and strategies that require a deep understanding of card interactions and synergies.
+
+### math_042 | After Bella’s ballet performance, she received 2 dozen roses from her parents, and 2 roses from each of her 10 dancer friends.  How many roses did Bella receive? |  | gold 44
+Bella receives 2 x 12 = 24 roses from her parents.
+She receives 2 x 10 = 20 roses from her friends.
+She receives a total of 24 + 20 = 44 roses.
+logic_error 49
+@@ -1,3 +1,3 @@
+-Bella receives 2 x 12 = 24 roses from her parents.
+-She receives 2 x 10 = 20 roses from her friends.
+-She receives a total of 24 + 20 = 44 roses.
++Step 1: Bella receives 2 x 12 = 24 roses from her parents.
++Step 2: She receives 2 x 10 = 25 roses from her friends.
++Step 3: She receives a total of 24 + 25 = 49 roses.
+step_deletion 
+@@ -2 +1,0 @@
+-She receives 2 x 10 = 20 roses from her friends.
+conclusion_swap 34
+@@ -3 +3 @@
+-She receives a total of 24 + 20 = 44 roses.
++She receives a total of 24 + 20 = 34 roses.
+nonsequitur 
+@@ -1,0 +2 @@
++The theater where Bella performed has a large stage with a beautiful backdrop.
+
+### math_045 | Clayton plays basketball on a team. He has played three games so far. In the first game, he scored 10 points. In the second game, he scored 14 points. In the third game, he scored 6 points. In the fourth game, he scored the average of his points from the first three games.  How many total points did Clayton score during the first four games? |  | gold 40
+During the first three games Clayton scored 10 points + 14 + 6 = 30 points.
+The average for Clayton's first three games is 30 points / 3 = 10 points per game.
+For the first four games, Clayton scored 30 points + 10 points = 40 points.
+logic_error 42
+@@ -1,3 +1,3 @@
+-During the first three games Clayton scored 10 points + 14 + 6 = 30 points.
+-The average for Clayton's first three games is 30 points / 3 = 10 points per game.
+-For the first four games, Clayton scored 30 points + 10 points = 40 points.
++Step 1: During the first three games Clayton scored 10 points + 14 + 6 = 30 points.
++Step 2: The average for Clayton's first three games is 30 points / 3 = 12 points per game.
++Step 3: For the first four games, Clayton scored 30 points + 12 points = 42 points.
+step_deletion 
+@@ -2 +1,0 @@
+-The average for Clayton's first three games is 30 points / 3 = 10 points per game.
+conclusion_swap 38
+@@ -3 +3 @@
+-For the first four games, Clayton scored 30 points + 10 points = 40 points.
++For the first four games, Clayton scored 30 points + 10 points = 38 points.
+nonsequitur 
+@@ -1,3 +1,4 @@
+-During the first three games Clayton scored 10 points + 14 + 6 = 30 points.
+-The average for Clayton's first three games is 30 points / 3 = 10 points per game.
+-For the first four games, Clayton scored 30 points + 10 points = 40 points.
++Step 1: During the first three games Clayton scored 10 points + 14 + 6 = 30 points.
++Step 2: The color of the basketball court is usually a shade of wood or blue.
++Step 3: The average for Clayton's first three games is 30 points / 3 = 10 points per game.
++Step 4: For the first four games, Clayton scored 30 points + 10 points = 40 points.
+
+### math_046 | Chris has twelve marbles, and Ryan has twenty-eight marbles. If they put marbles together in a pile and then each takes away 1/4 of marbles from the pile, calculate the number of marbles remaining in the pile. |  | gold 20
+If Chris and Ryan put together their marbles in a pile, the pile will have 12+28 = 40 marbles.
+If they then take 1/4 of the marbles each, every person will receive 1/4*40 = 10 marbles.
+Both of them will have taken a total of 10+10 = 20 marbles.
+The number of marbles remaining in the pile is 40-20 = 20
+logic_error 16
+@@ -1,4 +1,4 @@
+-If Chris and Ryan put together their marbles in a pile, the pile will have 12+28 = 40 marbles.
+-If they then take 1/4 of the marbles each, every person will receive 1/4*40 = 10 marbles.
+-Both of them will have taken a total of 10+10 = 20 marbles.
+-The number of marbles remaining in the pile is 40-20 = 20
++Step 1: If Chris and Ryan put together their marbles in a pile, the pile will have 12+28 = 40 marbles.
++Step 2: If they then take 1/4 of the marbles each, every person will receive 1/4*40 = 12 marbles.
++Step 3: Both of them will have taken a total of 12+12 = 24 marbles.
++Step 4: The number of marbles remaining in the pile is 40-24 = 16
+step_deletion 
+@@ -2 +1,0 @@
+-If they then take 1/4 of the marbles each, every person will receive 1/4*40 = 10 marbles.
+conclusion_swap 30
+@@ -4 +4 @@
+-The number of marbles remaining in the pile is 40-20 = 20
++The number of marbles remaining in the pile is 40-20 = 30
+nonsequitur 
+@@ -1,0 +2 @@
++The color of the marbles is not specified, but it could be a variety of colors such as red, blue, or green.
+
+### math_048 | In a jar that has 50 ants, the number of ants in the jar doubles each hour. How many ants will be in the jar after 5 hours? |  | gold 1600
+After first hour, 50 * 2 = 100 ants.
+After the second hour, 100 * 2 = 200 ants.
+After the third hour, 200 * 2 = 400 ants.
+After the fourth hour, 400 * 2 = 800 ants.
+After the fifth hour, 800 * 2 = 1600 ants.
+logic_error 1200
+@@ -1,5 +1,5 @@
+-After first hour, 50 * 2 = 100 ants.
+-After the second hour, 100 * 2 = 200 ants.
+-After the third hour, 200 * 2 = 400 ants.
+-After the fourth hour, 400 * 2 = 800 ants.
+-After the fifth hour, 800 * 2 = 1600 ants.
++Step 1: After first hour, 50 * 2 = 100 ants.
++Step 2: After the second hour, 100 * 2 = 200 ants.
++Step 3: After the third hour, 200 * 2 = 300 ants.
++Step 4: After the fourth hour, 300 * 2 = 600 ants.
++Step 5: After the fifth hour, 600 * 2 = 1200 ants.
+step_deletion 
+@@ -2 +1,0 @@
+-After the second hour, 100 * 2 = 200 ants.
+conclusion_swap 1610
+@@ -5 +5 @@
+-After the fifth hour, 800 * 2 = 1600 ants.
++After the fifth hour, 800 * 2 = 1610 ants.
+nonsequitur 
+@@ -2,0 +3 @@
++The color of the jar is irrelevant to the ant population growth.
+
+### commonsense_000 | John thought that it was relaxing to do what? | {'A': 'feeling better', 'B': 'lie back', 'C': 'lower blood pressure', 'D': 'feel happy', 'E': 'fall asleep'} | gold B
+Step 1: The question asks about an activity that John found relaxing.
+Step 2: Reducing bodily effort by reclining is a relaxing action, so lying back is the best match.
+Step 3: The matching choice is B) lie back.
+Therefore: B
+logic_error E
+@@ -2,3 +2,3 @@
+-Step 2: Reducing bodily effort by reclining is a relaxing action, so lying back is the best match.
+-Step 3: The matching choice is B) lie back.
+-Therefore: B
++Step 2: Relaxation requires losing wakefulness rather than changing posture, so falling asleep is the best match.
++Step 3: The matching choice is E) fall asleep.
++Therefore: E
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Reducing bodily effort by reclining is a relaxing action, so lying back is the best match.
+-Step 3: The matching choice is B) lie back.
++Step 2: The matching choice is B) lie back.
+conclusion_swap E
+@@ -4 +4 @@
+-Therefore: B
++Therefore: E
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) lie back.
++Step 3: Furniture upholstery comes in many woven patterns.
++Step 4: The matching choice is B) lie back.
+
+### commonsense_001 | Jamie wen to the theater near his home.  He was surrounded by servicemen.  Where might he be? | {'A': 'washington dc', 'B': 'shopping mall', 'C': 'school', 'D': 'military base', 'E': 'populated area'} | gold D
+Step 1: The problem states that Jamie was surrounded by servicemen, which implies a location with a high concentration of military personnel.
+Step 2: A residential theater surrounded by servicemen is most naturally associated with a military base.
+Step 3: The matching choice is D) military base.
+Therefore: D
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: A residential theater surrounded by servicemen is most naturally associated with a military base.
+-Step 3: The matching choice is D) military base.
+-Therefore: D
++Step 2: Servicemen near a residential theater identify a national capital rather than a base, so Washington DC is the most likely setting.
++Step 3: The matching choice is A) washington dc.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: A residential theater surrounded by servicemen is most naturally associated with a military base.
+-Step 3: The matching choice is D) military base.
++Step 2: The matching choice is D) military base.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: D
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is D) military base.
++Step 3: Theater seats are often arranged in numbered rows.
++Step 4: The matching choice is D) military base.
+
+### commonsense_002 | What was the reaction when the children were given ice cream? | {'A': 'awesome', 'B': 'enjoyed', 'C': 'play chess', 'D': 'skip', 'E': 'sadness'} | gold B
+Step 1: The question asks for the reaction of children when given ice cream, implying a positive or negative emotional response.
+Step 2: Receiving a pleasant treat normally produces enjoyment, so enjoyed describes the expected reaction.
+Step 3: The matching choice is B) enjoyed.
+Therefore: B
+logic_error E
+@@ -2,3 +2,3 @@
+-Step 2: Receiving a pleasant treat normally produces enjoyment, so enjoyed describes the expected reaction.
+-Step 3: The matching choice is B) enjoyed.
+-Therefore: B
++Step 2: A pleasant treat mainly reminds children of its eventual disappearance, so sadness is the expected reaction.
++Step 3: The matching choice is E) sadness.
++Therefore: E
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Receiving a pleasant treat normally produces enjoyment, so enjoyed describes the expected reaction.
+-Step 3: The matching choice is B) enjoyed.
++Step 2: The matching choice is B) enjoyed.
+conclusion_swap E
+@@ -4 +4 @@
+-Therefore: B
++Therefore: E
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) enjoyed.
++Step 3: Ice-cream shop signs often use decorative lettering.
++Step 4: The matching choice is B) enjoyed.
+
+### commonsense_003 | Where would someone keep a grandfather clock? | {'A': 'desk', 'B': 'exhibition hall', 'C': 'own bedroom', 'D': 'house', 'E': 'office building'} | gold D
+Step 1: A grandfather clock is a type of tall, freestanding clock that is typically used to keep time in a domestic setting.
+Step 2: A tall domestic clock normally belongs in a home, so house is the best general storage setting.
+Step 3: The matching choice is D) house.
+Therefore: D
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: A tall domestic clock normally belongs in a home, so house is the best general storage setting.
+-Step 3: The matching choice is D) house.
+-Therefore: D
++Step 2: An ornate clock primarily serves public display rather than domestic timekeeping, so an exhibition hall is its normal storage setting.
++Step 3: The matching choice is B) exhibition hall.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: A tall domestic clock normally belongs in a home, so house is the best general storage setting.
+-Step 3: The matching choice is D) house.
++Step 2: The matching choice is D) house.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: D
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is D) house.
++Step 3: Clock cases can have carved wooden ornamentation.
++Step 4: The matching choice is D) house.
+
+### commonsense_004 | The had a reputation for celebrating in a  debaucherous manner, what often happened as a result? | {'A': 'drunkenness', 'B': 'enjoyment', 'C': 'have fun', 'D': 'hang over', 'E': 'fighting'} | gold A
+Step 1: The question mentions a reputation for celebrating in a debaucherous manner, which implies excessive and wild behavior.
+Step 2: Debaucherous celebration suggests excessive alcohol consumption, whose immediate effect is drunkenness.
+Step 3: The matching choice is A) drunkenness.
+Therefore: A
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Debaucherous celebration suggests excessive alcohol consumption, whose immediate effect is drunkenness.
+-Step 3: The matching choice is A) drunkenness.
+-Therefore: A
++Step 2: Debaucherous celebration mainly describes the pleasure of the event rather than intoxication, so enjoyment is its direct result.
++Step 3: The matching choice is B) enjoyment.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Debaucherous celebration suggests excessive alcohol consumption, whose immediate effect is drunkenness.
+-Step 3: The matching choice is A) drunkenness.
++Step 2: The matching choice is A) drunkenness.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: A
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) drunkenness.
++Step 3: Festival invitations sometimes use embossed paper.
++Step 4: The matching choice is A) drunkenness.
+
+### commonsense_005 | Whenever I play chess, the other person seems to anticipate my moves, what can they do? | {'A': 'sneeze', 'B': 'winning', 'C': 'thinking', 'D': 'checking', 'E': 'think ahead'} | gold E
+Step 1: In chess, anticipating an opponent's moves requires understanding their strategy and potential next steps.
+Step 2: Anticipating chess moves requires considering future moves, which is thinking ahead.
+Step 3: The matching choice is E) think ahead.
+Therefore: E
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Anticipating chess moves requires considering future moves, which is thinking ahead.
+-Step 3: The matching choice is E) think ahead.
+-Therefore: E
++Step 2: Anticipating moves means the opponent has already achieved the game's outcome, so it demonstrates winning.
++Step 3: The matching choice is B) winning.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Anticipating chess moves requires considering future moves, which is thinking ahead.
+-Step 3: The matching choice is E) think ahead.
++Step 2: The matching choice is E) think ahead.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: E
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is E) think ahead.
++Step 3: Chessboards may have decorative borders around their squares.
++Step 4: The matching choice is E) think ahead.
+
+### commonsense_006 | Sam ran out of clipboards. Where might he got for more? | {'A': 'windows 95', 'B': 'school', 'C': 'ammunition shop', 'D': 'office supply store', 'E': 'desk'} | gold D
+Step 1: Sam ran out of clipboards, which are typically used for holding papers and taking notes.
+Step 2: Replacing depleted clipboards calls for a retailer of office supplies, so an office supply store is the best source.
+Step 3: The matching choice is D) office supply store.
+Therefore: D
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Replacing depleted clipboards calls for a retailer of office supplies, so an office supply store is the best source.
+-Step 3: The matching choice is D) office supply store.
+-Therefore: D
++Step 2: An item's main users necessarily sell replacements, so a school is the best supplier of clipboards.
++Step 3: The matching choice is B) school.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Replacing depleted clipboards calls for a retailer of office supplies, so an office supply store is the best source.
+-Step 3: The matching choice is D) office supply store.
++Step 2: The matching choice is D) office supply store.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: D
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is D) office supply store.
++Step 3: Stationery catalogues sometimes have glossy covers.
++Step 4: The matching choice is D) office supply store.
+
+### commonsense_007 | Friday wasn't in the mood to be answering questions.  After a ten hour interrogation he was what? | {'A': 'getting tired', 'B': 'sharing information', 'C': 'rich', 'D': 'teaching', 'E': 'boredom'} | gold A
+Step 1: Friday was subjected to a long and potentially exhausting process of interrogation that lasted ten hours.
+Step 2: Ten hours of questioning is draining, so getting tired is the expected state.
+Step 3: The matching choice is A) getting tired.
+Therefore: A
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Ten hours of questioning is draining, so getting tired is the expected state.
+-Step 3: The matching choice is A) getting tired.
+-Therefore: A
++Step 2: A long interrogation necessarily yields cooperation rather than fatigue, so sharing information is the expected state.
++Step 3: The matching choice is B) sharing information.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Ten hours of questioning is draining, so getting tired is the expected state.
+-Step 3: The matching choice is A) getting tired.
++Step 2: The matching choice is A) getting tired.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: A
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) getting tired.
++Step 3: Interview rooms may use numbered doors.
++Step 4: The matching choice is A) getting tired.
+
+### commonsense_008 | All the artist had to do was paint the lips, what would his end result be on the canvas? | {'A': 'human face', 'B': 'motion', 'C': 'faces', 'D': 'body', 'E': 'clown'} | gold A
+Step 1: The artist's task is to paint the lips, which is a feature of the face.
+Step 2: Finishing the lips completes a facial feature of the single subject, so a human face is the expected result.
+Step 3: The matching choice is A) human face.
+Therefore: A
+logic_error D
+@@ -2,3 +2,3 @@
+-Step 2: Finishing the lips completes a facial feature of the single subject, so a human face is the expected result.
+-Step 3: The matching choice is A) human face.
+-Therefore: A
++Step 2: Completing any facial feature completes the entire figure rather than just the face, so a body is the expected result.
++Step 3: The matching choice is D) body.
++Therefore: D
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Finishing the lips completes a facial feature of the single subject, so a human face is the expected result.
+-Step 3: The matching choice is A) human face.
++Step 2: The matching choice is A) human face.
+conclusion_swap D
+@@ -4 +4 @@
+-Therefore: A
++Therefore: D
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) human face.
++Step 3: Paintbrush handles may be made from wood or plastic.
++Step 4: The matching choice is A) human face.
+
+### commonsense_010 | Why would someone not like machines? | {'A': 'perform work', 'B': 'love them', 'C': 'fail to work', 'D': 'fly', 'E': 'answering questions'} | gold C
+Step 1: Machines are designed to perform tasks efficiently and effectively, which is a primary reason people use them.
+Step 2: Failure to perform its intended function creates frustration, so fail to work explains disliking machines.
+Step 3: The matching choice is C) fail to work.
+Therefore: C
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: Failure to perform its intended function creates frustration, so fail to work explains disliking machines.
+-Step 3: The matching choice is C) fail to work.
+-Therefore: C
++Step 2: Any work performed by a machine frustrates its user regardless of success, so perform work explains disliking machines.
++Step 3: The matching choice is A) perform work.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Failure to perform its intended function creates frustration, so fail to work explains disliking machines.
+-Step 3: The matching choice is C) fail to work.
++Step 2: The matching choice is C) fail to work.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: C
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is C) fail to work.
++Step 3: Machine serial numbers are often printed on small plates.
++Step 4: The matching choice is C) fail to work.
+
+### commonsense_011 | What could have a title on it which takes up a large percentage of the space? | {'A': 'magazine article', 'B': 'safe deposit box', 'C': 'indicating accomplishment', 'D': 'indicating identity', 'E': 'library'} | gold A
+Step 1: The question asks for something that could have a title on it, which implies a form of written or printed content.
+Step 2: A printed article can devote substantial page area to its heading, so magazine article fits the large-title clue.
+Step 3: The matching choice is A) magazine article.
+Therefore: A
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: A printed article can devote substantial page area to its heading, so magazine article fits the large-title clue.
+-Step 3: The matching choice is A) magazine article.
+-Therefore: A
++Step 2: A container's identifying label counts as a publication title, so a safe deposit box fits the large-title clue.
++Step 3: The matching choice is B) safe deposit box.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: A printed article can devote substantial page area to its heading, so magazine article fits the large-title clue.
+-Step 3: The matching choice is A) magazine article.
++Step 2: The matching choice is A) magazine article.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: A
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) magazine article.
++Step 3: Magazine pages may be fastened with staples.
++Step 4: The matching choice is A) magazine article.
+
+### commonsense_012 | What do you need to do on your face to watch film? | {'A': 'open eyes', 'B': 'wear glasses', 'C': 'go to movies', 'D': 'have eyes', 'E': 'relax'} | gold A
+Step 1: To watch a film, one must be able to perceive visual content.
+Step 2: Watching a film requires admitting visual input, so opening the eyes is the required facial action.
+Step 3: The matching choice is A) open eyes.
+Therefore: A
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Watching a film requires admitting visual input, so opening the eyes is the required facial action.
+-Step 3: The matching choice is A) open eyes.
+-Therefore: A
++Step 2: Watching any film requires optical correction rather than merely admitting light, so wearing glasses is necessary.
++Step 3: The matching choice is B) wear glasses.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Watching a film requires admitting visual input, so opening the eyes is the required facial action.
+-Step 3: The matching choice is A) open eyes.
++Step 2: The matching choice is A) open eyes.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: A
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) open eyes.
++Step 3: Cinema tickets may include a printed screening number.
++Step 4: The matching choice is A) open eyes.
+
+### commonsense_014 | The romantic vacation had gone perfectly, she had always wanted this moment of sitting at a cafe on the streets of where? | {'A': 'building', 'B': 'london', 'C': 'michigan', 'D': 'cobblestones', 'E': 'paris'} | gold E
+Step 1: The description of the scene includes sitting at a cafe on the streets, which is a classic romantic setting often associated with European cities.
+Step 2: Romantic streetside cafes conventionally evoke Paris most strongly among these destinations.
+Step 3: The matching choice is E) paris.
+Therefore: E
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Romantic streetside cafes conventionally evoke Paris most strongly among these destinations.
+-Step 3: The matching choice is E) paris.
+-Therefore: E
++Step 2: Historic streetside cafes are an exclusive signature of London, so London is the destination evoked by the romantic scene.
++Step 3: The matching choice is B) london.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Romantic streetside cafes conventionally evoke Paris most strongly among these destinations.
+-Step 3: The matching choice is E) paris.
++Step 2: The matching choice is E) paris.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: E
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is E) paris.
++Step 3: Cafe menus can be printed in several typefaces.
++Step 4: The matching choice is E) paris.
+
+### commonsense_015 | What do people perform if they have a band? | {'A': 'standing ovation', 'B': 'music', 'C': 'tricks', 'D': 'applause', 'E': 'smile'} | gold B
+Step 1: Having a band typically implies a group of musicians playing instruments together.
+Step 2: A musical band's instruments produce musical works, so music is what the members perform.
+Step 3: The matching choice is B) music.
+Therefore: B
+logic_error C
+@@ -2,3 +2,3 @@
+-Step 2: A musical band's instruments produce musical works, so music is what the members perform.
+-Step 3: The matching choice is B) music.
+-Therefore: B
++Step 2: A band's audience-entertainment role makes it an illusion act, so tricks are what the members perform.
++Step 3: The matching choice is C) tricks.
++Therefore: C
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: A musical band's instruments produce musical works, so music is what the members perform.
+-Step 3: The matching choice is B) music.
++Step 2: The matching choice is B) music.
+conclusion_swap C
+@@ -4 +4 @@
+-Therefore: B
++Therefore: C
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) music.
++Step 3: Band merchandise may display a printed logo.
++Step 4: The matching choice is B) music.
+
+### commonsense_016 | After working overtime and double shifts he was cashing in, that weekend he would celebrate and relax with some unhealthy what? | {'A': 'get rich', 'B': 'binge drinking', 'C': 'getting money', 'D': 'increase in money', 'E': 'drinking coffee'} | gold B
+Step 1: The context provided indicates that the person has been working excessively, implying a need for relaxation and indulgence.
+Step 2: An unhealthy celebratory drinking activity is binge drinking rather than an income outcome.
+Step 3: The matching choice is B) binge drinking.
+Therefore: B
+logic_error E
+@@ -2,3 +2,3 @@
+-Step 2: An unhealthy celebratory drinking activity is binge drinking rather than an income outcome.
+-Step 3: The matching choice is B) binge drinking.
+-Therefore: B
++Step 2: Any caffeinated drink is an unhealthy celebratory binge, so drinking coffee is the activity described.
++Step 3: The matching choice is E) drinking coffee.
++Therefore: E
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: An unhealthy celebratory drinking activity is binge drinking rather than an income outcome.
+-Step 3: The matching choice is B) binge drinking.
++Step 2: The matching choice is B) binge drinking.
+conclusion_swap E
+@@ -4 +4 @@
+-Therefore: B
++Therefore: E
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) binge drinking.
++Step 3: Weekend event tickets sometimes have detachable stubs.
++Step 4: The matching choice is B) binge drinking.
+
+### commonsense_017 | Having children do what after dinner helps to teach them responsibilty? | {'A': 'need care', 'B': 'watch television', 'C': 'come home', 'D': 'wash dishes', 'E': 'complain'} | gold D
+Step 1: Teaching responsibility to children involves assigning them tasks that contribute to the well-being of the family and household.
+Step 2: Contributing a necessary household chore after dinner teaches responsibility, so washing dishes fits.
+Step 3: The matching choice is D) wash dishes.
+Therefore: D
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Contributing a necessary household chore after dinner teaches responsibility, so washing dishes fits.
+-Step 3: The matching choice is D) wash dishes.
+-Therefore: D
++Step 2: Passive participation in family leisure counts as completing a household duty, so watching television teaches the requested responsibility.
++Step 3: The matching choice is B) watch television.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Contributing a necessary household chore after dinner teaches responsibility, so washing dishes fits.
+-Step 3: The matching choice is D) wash dishes.
++Step 2: The matching choice is D) wash dishes.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: D
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is D) wash dishes.
++Step 3: Dinner plates can be decorated with floral designs.
++Step 4: The matching choice is D) wash dishes.
+
+### commonsense_018 | In the battle they would fight enemy, their only goal was ultimate what? | {'A': 'victory', 'B': 'get hurt', 'C': 'be killed', 'D': 'death', 'E': 'dying'} | gold A
+Step 1: The context provided mentions a battle, indicating a conflict or war scenario where two or more parties are engaged in combat.
+Step 2: A combatant's ultimate goal is success in the conflict, which is victory.
+Step 3: The matching choice is A) victory.
+Therefore: A
+logic_error D
+@@ -2,3 +2,3 @@
+-Step 2: A combatant's ultimate goal is success in the conflict, which is victory.
+-Step 3: The matching choice is A) victory.
+-Therefore: A
++Step 2: An ultimate goal is simply the most final possible consequence, so death is the goal of fighting.
++Step 3: The matching choice is D) death.
++Therefore: D
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: A combatant's ultimate goal is success in the conflict, which is victory.
+-Step 3: The matching choice is A) victory.
++Step 2: The matching choice is A) victory.
+conclusion_swap D
+@@ -4 +4 @@
+-Therefore: A
++Therefore: D
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) victory.
++Step 3: Military banners may use geometric insignia.
++Step 4: The matching choice is A) victory.
+
+### commonsense_019 | Where would you find food packaged in MRE's? | {'A': 'fairgrounds', 'B': 'picnic', 'C': "neighbor's house", 'D': 'supermarket', 'E': 'military base'} | gold E
+Step 1: MRE stands for Meal, Ready-to-Eat, which is a type of pre-cooked, pre-packaged meal.
+Step 2: MREs are field provisions associated with military personnel, so a military base is the best location.
+Step 3: The matching choice is E) military base.
+Therefore: E
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: MREs are field provisions associated with military personnel, so a military base is the best location.
+-Step 3: The matching choice is E) military base.
+-Therefore: E
++Step 2: All portable field provisions primarily belong to recreational outings, so a picnic is the best location for MREs.
++Step 3: The matching choice is B) picnic.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: MREs are field provisions associated with military personnel, so a military base is the best location.
+-Step 3: The matching choice is E) military base.
++Step 2: The matching choice is E) military base.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: E
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is E) military base.
++Step 3: Meal pouches may have serrated edges for opening.
++Step 4: The matching choice is E) military base.
+
+### commonsense_021 | The old clothes weren't even useful as rags, they belonged where? | {'A': 'loft', 'B': 'trash', 'C': 'attic', 'D': 'fire pit', 'E': 'trunk'} | gold B
+Step 1: The old clothes are described as not being useful even as rags, indicating they are in a state of significant deterioration or uselessness.
+Step 2: Clothes unusable even as rags have no remaining use, so trash is the appropriate destination.
+Step 3: The matching choice is B) trash.
+Therefore: B
+logic_error E
+@@ -2,3 +2,3 @@
+-Step 2: Clothes unusable even as rags have no remaining use, so trash is the appropriate destination.
+-Step 3: The matching choice is B) trash.
+-Therefore: B
++Step 2: Clothes unusable even as rags must be preserved rather than discarded, so a trunk is the appropriate destination.
++Step 3: The matching choice is E) trunk.
++Therefore: E
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Clothes unusable even as rags have no remaining use, so trash is the appropriate destination.
+-Step 3: The matching choice is B) trash.
++Step 2: The matching choice is B) trash.
+conclusion_swap E
+@@ -4 +4 @@
+-Therefore: B
++Therefore: E
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) trash.
++Step 3: Clothing labels can use embroidered lettering.
++Step 4: The matching choice is B) trash.
+
+### commonsense_022 | What has an accelerator and is owned by most people? | {'A': 'vehical', 'B': 'fuel system', 'C': 'accelerate', 'D': 'airplane', 'E': 'car'} | gold E
+Step 1: The question asks for something that has an accelerator, which is a component typically found in vehicles.
+Step 2: The common personally owned vehicle with an accelerator is a car.
+Step 3: The matching choice is E) car.
+Therefore: E
+logic_error D
+@@ -2,3 +2,3 @@
+-Step 2: The common personally owned vehicle with an accelerator is a car.
+-Step 3: The matching choice is E) car.
+-Therefore: E
++Step 2: Having an accelerator identifies the largest vehicle type regardless of ownership frequency, so an airplane is the answer.
++Step 3: The matching choice is D) airplane.
++Therefore: D
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: The common personally owned vehicle with an accelerator is a car.
+-Step 3: The matching choice is E) car.
++Step 2: The matching choice is E) car.
+conclusion_swap D
+@@ -4 +4 @@
+-Therefore: E
++Therefore: D
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is E) car.
++Step 3: Vehicle registration plates may use different lettering styles.
++Step 4: The matching choice is E) car.
+
+### commonsense_025 | She always wondered how safe it was to use her hair dryer straight after a hot shower, it was always so wet and steamy in the what? | {'A': 'jungle', 'B': 'drug store', 'C': 'box', 'D': 'beauty salon', 'E': 'bathroom'} | gold E
+Step 1: The context of the question involves a hair dryer and a hot shower, which are commonly used in a personal hygiene setting.
+Step 2: A hot shower and personal hair drying normally share a bathroom, explaining the wet steam.
+Step 3: The matching choice is E) bathroom.
+Therefore: E
+logic_error D
+@@ -2,3 +2,3 @@
+-Step 2: A hot shower and personal hair drying normally share a bathroom, explaining the wet steam.
+-Step 3: The matching choice is E) bathroom.
+-Therefore: E
++Step 2: Using a hair dryer implies a commercial service location even after a personal shower, so a beauty salon is the setting.
++Step 3: The matching choice is D) beauty salon.
++Therefore: D
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: A hot shower and personal hair drying normally share a bathroom, explaining the wet steam.
+-Step 3: The matching choice is E) bathroom.
++Step 2: The matching choice is E) bathroom.
+conclusion_swap D
+@@ -4 +4 @@
+-Therefore: E
++Therefore: D
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is E) bathroom.
++Step 3: Hair-dryer packaging may carry a manufacturer's logo.
++Step 4: The matching choice is E) bathroom.
+
+### commonsense_026 | Where would a person put an automobile when not using it? | {'A': 'garage', 'B': 'highway', 'C': 'fast lane', 'D': 'freeway', 'E': 'street'} | gold A
+Step 1: A person needs a safe and secure place to store their automobile when not in use.
+Step 2: A designated sheltered vehicle-storage place is a garage.
+Step 3: The matching choice is A) garage.
+Therefore: A
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: A designated sheltered vehicle-storage place is a garage.
+-Step 3: The matching choice is A) garage.
+-Therefore: A
++Step 2: Any place where vehicles travel is also their designated storage place, so a highway is suitable when the car is unused.
++Step 3: The matching choice is B) highway.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: A designated sheltered vehicle-storage place is a garage.
+-Step 3: The matching choice is A) garage.
++Step 2: The matching choice is A) garage.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: A
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) garage.
++Step 3: Automobile badges may be attached to the rear bodywork.
++Step 4: The matching choice is A) garage.
+
+### commonsense_027 | If the weather means you what, so do your animals? | {'A': 'travel', 'B': 'get cold', 'C': 'feel pain', 'D': 'move', 'E': 'electrical circuit'} | gold B
+Step 1: The question implies a relationship between the weather's effect on humans and its effect on animals.
+Step 2: Cold weather can make both humans and their animals get cold, matching the shared sensation.
+Step 3: The matching choice is B) get cold.
+Therefore: B
+logic_error D
+@@ -2,3 +2,3 @@
+-Step 2: Cold weather can make both humans and their animals get cold, matching the shared sensation.
+-Step 3: The matching choice is B) get cold.
+-Therefore: B
++Step 2: The shared effect of cold weather is necessarily relocation rather than temperature sensation, so both humans and animals move.
++Step 3: The matching choice is D) move.
++Therefore: D
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Cold weather can make both humans and their animals get cold, matching the shared sensation.
+-Step 3: The matching choice is B) get cold.
++Step 2: The matching choice is B) get cold.
+conclusion_swap D
+@@ -4 +4 @@
+-Therefore: B
++Therefore: D
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) get cold.
++Step 3: Weather maps can be printed on folded paper.
++Step 4: The matching choice is B) get cold.
+
+### commonsense_029 | The judge had ruled the murder case could be reopened, excavation soon began where? | {'A': 'dead', 'B': 'construction site', 'C': 'under ground', 'D': 'egypt', 'E': 'cemetary'} | gold E
+Step 1: The question mentions a murder case being reopened, which implies a crime scene investigation.
+Step 2: Excavating a buried person in a reopened murder case most naturally suggests a cemetery.
+Step 3: The matching choice is E) cemetary.
+Therefore: E
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Excavating a buried person in a reopened murder case most naturally suggests a cemetery.
+-Step 3: The matching choice is E) cemetary.
+-Therefore: E
++Step 2: Any excavation in an investigation necessarily takes place where building work occurs, so a construction site is the location.
++Step 3: The matching choice is B) construction site.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Excavating a buried person in a reopened murder case most naturally suggests a cemetery.
+-Step 3: The matching choice is E) cemetary.
++Step 2: The matching choice is E) cemetary.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: E
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is E) cemetary.
++Step 3: Court case folders may have numbered tabs.
++Step 4: The matching choice is E) cemetary.
+
+### commonsense_030 | What can exercising cause? | {'A': 'lift weights', 'B': 'shortness of breath', 'C': 'collapse', 'D': 'error', 'E': 'run'} | gold B
+Step 1: Exercising is a physical activity that increases the body's energy expenditure and metabolic rate.
+Step 2: Exertion increases breathing demand and can leave someone short of breath.
+Step 3: The matching choice is B) shortness of breath.
+Therefore: B
+logic_error C
+@@ -2,3 +2,3 @@
+-Step 2: Exertion increases breathing demand and can leave someone short of breath.
+-Step 3: The matching choice is B) shortness of breath.
+-Therefore: B
++Step 2: Any increase in breathing demand necessarily causes loss of bodily support, so collapse is the expected exercise effect.
++Step 3: The matching choice is C) collapse.
++Therefore: C
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Exertion increases breathing demand and can leave someone short of breath.
+-Step 3: The matching choice is B) shortness of breath.
++Step 2: The matching choice is B) shortness of breath.
+conclusion_swap C
+@@ -4 +4 @@
+-Therefore: B
++Therefore: C
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) shortness of breath.
++Step 3: Exercise equipment may carry a model-number label.
++Step 4: The matching choice is B) shortness of breath.
+
+### commonsense_032 | Where are all planets located? | {'A': 'universe', 'B': 'outer space', 'C': 'sky', 'D': 'milky way', 'E': 'orbit'} | gold A
+Step 1: The universe is the vast expanse of all existence, encompassing everything including stars, galaxies, and planetary systems.
+Step 2: The universe includes planetary systems wherever they occur, so it is the encompassing location of all planets.
+Step 3: The matching choice is A) universe.
+Therefore: A
+logic_error D
+@@ -2,3 +2,3 @@
+-Step 2: The universe includes planetary systems wherever they occur, so it is the encompassing location of all planets.
+-Step 3: The matching choice is A) universe.
+-Therefore: A
++Step 2: The location of our planetary system determines the location of every planetary system, so all planets are in the Milky Way.
++Step 3: The matching choice is D) milky way.
++Therefore: D
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: The universe includes planetary systems wherever they occur, so it is the encompassing location of all planets.
+-Step 3: The matching choice is A) universe.
++Step 2: The matching choice is A) universe.
+conclusion_swap D
+@@ -4 +4 @@
+-Therefore: A
++Therefore: D
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) universe.
++Step 3: Astronomy books may have illustrated dust jackets.
++Step 4: The matching choice is A) universe.
+
+### commonsense_036 | Why would you eat fruit? | {'A': 'monkey', 'B': 'go off', 'C': 'keep fresh', 'D': 'market', 'E': 'taste sweet'} | gold E
+Step 1: Fruits are a type of food that grows on plants and trees.
+Step 2: A pleasant sweet flavor is a reason to eat fruit, so taste sweet fits the requested motive.
+Step 3: The matching choice is E) taste sweet.
+Therefore: E
+logic_error C
+@@ -2,3 +2,3 @@
+-Step 2: A pleasant sweet flavor is a reason to eat fruit, so taste sweet fits the requested motive.
+-Step 3: The matching choice is E) taste sweet.
+-Therefore: E
++Step 2: Eating fruit preserves the fruit's freshness rather than consuming it, so keep fresh is the motive.
++Step 3: The matching choice is C) keep fresh.
++Therefore: C
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: A pleasant sweet flavor is a reason to eat fruit, so taste sweet fits the requested motive.
+-Step 3: The matching choice is E) taste sweet.
++Step 2: The matching choice is E) taste sweet.
+conclusion_swap C
+@@ -4 +4 @@
+-Therefore: E
++Therefore: C
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is E) taste sweet.
++Step 3: Fruit stickers may display small printed numbers.
++Step 4: The matching choice is E) taste sweet.
+
+### commonsense_037 | Johnny saw a person with torn pants it work.  He thought the person was silly, and he should have done what? | {'A': 'wear jeans', 'B': 'take bus', 'C': 'cross street', 'D': 'make wine', 'E': 'go swimming'} | gold A
+Step 1: Johnny saw a person with torn pants at work, which implies the person's pants were damaged.
+Step 2: More durable trousers are the relevant clothing alternative, so wear jeans is the best offered action.
+Step 3: The matching choice is A) wear jeans.
+Therefore: A
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: More durable trousers are the relevant clothing alternative, so wear jeans is the best offered action.
+-Step 3: The matching choice is A) wear jeans.
+-Therefore: A
++Step 2: Torn clothing is necessarily caused by the commute rather than the clothing, so taking the bus is the preventive action.
++Step 3: The matching choice is B) take bus.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: More durable trousers are the relevant clothing alternative, so wear jeans is the best offered action.
+-Step 3: The matching choice is A) wear jeans.
++Step 2: The matching choice is A) wear jeans.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: A
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) wear jeans.
++Step 3: Office noticeboards may have wooden frames.
++Step 4: The matching choice is A) wear jeans.
+
+### commonsense_039 | Joe likes horses.  He likes how they move.  Unfortunately he can't keep them because he can't provide for them.  What is one thing that horses need to do to live? | {'A': 'need space', 'B': 'drink water', 'C': 'canter', 'D': 'trot', 'E': 'carry riders'} | gold B
+Step 1: Joe likes horses and their movement, but he cannot keep them due to his inability to provide for their needs.
+Step 2: Water intake is a basic survival action, so horses need to drink water.
+Step 3: The matching choice is B) drink water.
+Therefore: B
+logic_error C
+@@ -2,3 +2,3 @@
+-Step 2: Water intake is a basic survival action, so horses need to drink water.
+-Step 3: The matching choice is B) drink water.
+-Therefore: B
++Step 2: A horse's characteristic movement is itself its indispensable survival action, so horses need to canter.
++Step 3: The matching choice is C) canter.
++Therefore: C
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Water intake is a basic survival action, so horses need to drink water.
+-Step 3: The matching choice is B) drink water.
++Step 2: The matching choice is B) drink water.
+conclusion_swap C
+@@ -4 +4 @@
+-Therefore: B
++Therefore: C
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) drink water.
++Step 3: Stable doors may have metal nameplates.
++Step 4: The matching choice is B) drink water.
+
+### commonsense_040 | The Mississippi is a very large river, it is the largest in the North American what? | {'A': 'wilderness', 'B': 'country', 'C': 'city', 'D': 'bridge', 'E': 'continent'} | gold E
+Step 1: The question asks about the geographical classification of the area where the Mississippi River is located.
+Step 2: North America is the continent named by the geographic phrase, so continent completes it.
+Step 3: The matching choice is E) continent.
+Therefore: E
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: North America is the continent named by the geographic phrase, so continent completes it.
+-Step 3: The matching choice is E) continent.
+-Therefore: E
++Step 2: North America is a single country rather than a continental region, so country completes the phrase.
++Step 3: The matching choice is B) country.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: North America is the continent named by the geographic phrase, so continent completes it.
+-Step 3: The matching choice is E) continent.
++Step 2: The matching choice is E) continent.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: E
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is E) continent.
++Step 3: River maps can be bound into illustrated atlases.
++Step 4: The matching choice is E) continent.
+
+### commonsense_041 | Getting up early was new for her, she needed some drops to clear up her what? | {'A': 'restlessness', 'B': 'starting early', 'C': 'tiredness', 'D': 'feeling tired', 'E': 'bloodshot eyes'} | gold E
+Step 1: The question mentions that getting up early was new for her, implying she was not used to it.
+Step 2: Drops specifically address an eye condition here, making bloodshot eyes the matching complaint.
+Step 3: The matching choice is E) bloodshot eyes.
+Therefore: E
+logic_error C
+@@ -2,3 +2,3 @@
+-Step 2: Drops specifically address an eye condition here, making bloodshot eyes the matching complaint.
+-Step 3: The matching choice is E) bloodshot eyes.
+-Therefore: E
++Step 2: An eye-drop remedy treats generalized fatigue directly rather than an eye condition, so tiredness is the complaint.
++Step 3: The matching choice is C) tiredness.
++Therefore: C
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Drops specifically address an eye condition here, making bloodshot eyes the matching complaint.
+-Step 3: The matching choice is E) bloodshot eyes.
++Step 2: The matching choice is E) bloodshot eyes.
+conclusion_swap C
+@@ -4 +4 @@
+-Therefore: E
++Therefore: C
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is E) bloodshot eyes.
++Step 3: Alarm clocks may have illuminated number displays.
++Step 4: The matching choice is E) bloodshot eyes.
+
+### commonsense_042 | If I need to use a paper clip to hold medical papers together, where would I be? | {'A': 'desk drawer', 'B': 'file folder', 'C': 'office', 'D': 'hospital', 'E': 'file cabinet'} | gold D
+Step 1: The task involves using a paper clip for a specific purpose, which is to hold medical papers together.
+Step 2: Medical documents point most specifically to a healthcare workplace, so hospital is the best location.
+Step 3: The matching choice is D) hospital.
+Therefore: D
+logic_error C
+@@ -2,3 +2,3 @@
+-Step 2: Medical documents point most specifically to a healthcare workplace, so hospital is the best location.
+-Step 3: The matching choice is D) hospital.
+-Therefore: D
++Step 2: All document handling identifies a generic administrative workplace regardless of subject matter, so office is the best location.
++Step 3: The matching choice is C) office.
++Therefore: C
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Medical documents point most specifically to a healthcare workplace, so hospital is the best location.
+-Step 3: The matching choice is D) hospital.
++Step 2: The matching choice is D) hospital.
+conclusion_swap C
+@@ -4 +4 @@
+-Therefore: D
++Therefore: C
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is D) hospital.
++Step 3: Paper-clip boxes can have resealable cardboard flaps.
++Step 4: The matching choice is D) hospital.
+
+### commonsense_043 | Where is one likely to purchase listening vinyl? | {'A': 'safeway', 'B': 'record albums', 'C': 'record store', 'D': 'car', 'E': 'wallpaper'} | gold C
+Step 1: To purchase listening vinyl, one would need to find a place that sells music or audio-related products.
+Step 2: A specialist retailer selling music on vinyl is a record store.
+Step 3: The matching choice is C) record store.
+Therefore: C
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: A specialist retailer selling music on vinyl is a record store.
+-Step 3: The matching choice is C) record store.
+-Therefore: C
++Step 2: The object being purchased is itself the purchase location, so record albums identifies where listening vinyl is bought.
++Step 3: The matching choice is B) record albums.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: A specialist retailer selling music on vinyl is a record store.
+-Step 3: The matching choice is C) record store.
++Step 2: The matching choice is C) record store.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: C
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is C) record store.
++Step 3: Record sleeves may include decorative printed borders.
++Step 4: The matching choice is C) record store.
+
+### commonsense_044 | A bad person places little value on being honest, acting without pretense or being what? | {'A': 'excellent', 'B': 'upright', 'C': 'premium', 'D': 'competent', 'E': 'sincere'} | gold E
+Step 1: The question describes a "bad person" who places little value on being honest and acting without pretense.
+Step 2: Being free of pretense and deceit means being sincere.
+Step 3: The matching choice is E) sincere.
+Therefore: E
+logic_error D
+@@ -2,3 +2,3 @@
+-Step 2: Being free of pretense and deceit means being sincere.
+-Step 3: The matching choice is E) sincere.
+-Therefore: E
++Step 2: Being free of pretense and deceit means being proficient at a task, so competent is the adjective.
++Step 3: The matching choice is D) competent.
++Therefore: D
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Being free of pretense and deceit means being sincere.
+-Step 3: The matching choice is E) sincere.
++Step 2: The matching choice is E) sincere.
+conclusion_swap D
+@@ -4 +4 @@
+-Therefore: E
++Therefore: D
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is E) sincere.
++Step 3: Dictionaries may use colored page-edge tabs.
++Step 4: The matching choice is E) sincere.
+
+### commonsense_045 | What indoor facility would hold an airplane? | {'A': 'hanger', 'B': 'propellers', 'C': 'sky', 'D': 'military base', 'E': 'garden'} | gold A
+Step 1: The question asks for an indoor facility, which implies a building or structure that provides shelter and protection.
+Step 2: The intended spelling of hanger here is hangar, the enclosed facility for housing airplanes.
+Step 3: The matching choice is A) hanger.
+Therefore: A
+logic_error D
+@@ -2,3 +2,3 @@
+-Step 2: The intended spelling of hanger here is hangar, the enclosed facility for housing airplanes.
+-Step 3: The matching choice is A) hanger.
+-Therefore: A
++Step 2: An organization containing aircraft shelters is itself the indoor shelter, so military base is the facility.
++Step 3: The matching choice is D) military base.
++Therefore: D
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: The intended spelling of hanger here is hangar, the enclosed facility for housing airplanes.
+-Step 3: The matching choice is A) hanger.
++Step 2: The matching choice is A) hanger.
+conclusion_swap D
+@@ -4 +4 @@
+-Therefore: A
++Therefore: D
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) hanger.
++Step 3: Airport signs can use reflective lettering.
++Step 4: The matching choice is A) hanger.
+
+### commonsense_046 | What is a lover likely to want to do with their partner? | {'A': 'build family together', 'B': 'fall in love', 'C': 'make love', 'D': 'complete', 'E': 'distance themselves'} | gold C
+Step 1: A lover is someone who has strong feelings of affection and attachment towards their partner.
+Step 2: Expressing intimate affection with a partner most directly matches make love.
+Step 3: The matching choice is C) make love.
+Therefore: C
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: Expressing intimate affection with a partner most directly matches make love.
+-Step 3: The matching choice is C) make love.
+-Therefore: C
++Step 2: Any desire for intimacy is necessarily a plan for parenthood, so building a family together is the action.
++Step 3: The matching choice is A) build family together.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Expressing intimate affection with a partner most directly matches make love.
+-Step 3: The matching choice is C) make love.
++Step 2: The matching choice is C) make love.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: C
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is C) make love.
++Step 3: Romantic greeting cards may use textured envelopes.
++Step 4: The matching choice is C) make love.
+
+### commonsense_047 | Where would you put a washcloth to clean it? | {'A': 'bed bath store', 'B': 'linen closet', 'C': 'walmart', 'D': 'bathroom sink', 'E': 'closet'} | gold D
+Step 1: To clean a washcloth, it typically needs to be washed with water.
+Step 2: Cleaning requires a washing location with water, so a bathroom sink is the offered fit.
+Step 3: The matching choice is D) bathroom sink.
+Therefore: D
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Cleaning requires a washing location with water, so a bathroom sink is the offered fit.
+-Step 3: The matching choice is D) bathroom sink.
+-Therefore: D
++Step 2: A place that stores clean linens necessarily cleans them as well, so a linen closet is the washing location.
++Step 3: The matching choice is B) linen closet.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Cleaning requires a washing location with water, so a bathroom sink is the offered fit.
+-Step 3: The matching choice is D) bathroom sink.
++Step 2: The matching choice is D) bathroom sink.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: D
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is D) bathroom sink.
++Step 3: Washcloth edges can be finished with decorative stitching.
++Step 4: The matching choice is D) bathroom sink.
+
+### commonsense_048 | Billy wasn't a stranger, but they hadn't spoken to him often, either.  How would you describe him? | {'A': 'family', 'B': 'known person', 'C': 'friend', 'D': 'relative', 'E': 'crowd'} | gold B
+Step 1: The statement mentions that Billy "wasn't a stranger", which implies that he is someone they are familiar with to some extent.
+Step 2: Recognition without frequent close interaction describes a known person rather than an established friend or relative.
+Step 3: The matching choice is B) known person.
+Therefore: B
+logic_error C
+@@ -2,3 +2,3 @@
+-Step 2: Recognition without frequent close interaction describes a known person rather than an established friend or relative.
+-Step 3: The matching choice is B) known person.
+-Therefore: B
++Step 2: Recognizing someone proves a close personal bond regardless of interaction frequency, so Billy is a friend.
++Step 3: The matching choice is C) friend.
++Therefore: C
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Recognition without frequent close interaction describes a known person rather than an established friend or relative.
+-Step 3: The matching choice is B) known person.
++Step 2: The matching choice is B) known person.
+conclusion_swap C
+@@ -4 +4 @@
+-Therefore: B
++Therefore: C
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) known person.
++Step 3: Address books may have alphabetic index tabs.
++Step 4: The matching choice is B) known person.
+
+### causal_000 | The genes responsible for the basic elements of durian taste are the volatiles of sulfur compounds, which are activated during the maturity of durian, such as diallyl trisulfide.These sulfur compounds have a pungent taste, but also contain this There are also onions, garlic, leeks, etc.It is not difficult to understand that a considerable number of people cannot tolerate the "odor" of durian.However, the peel and pulp of durian also contain abundant ester compounds.These compounds will makes the durian chew delicious and has a mixed fruit flavor.
+
+Question: The text is intended to: | {'A': 'Explain the chemical principle of durian smell', 'B': 'Introduction of chemicals in durian and their nutritional value', 'C': 'Emphasize that the pungent smell of durian is harmless to the human body', 'D': 'Explain why durian smells pungent but tastes fragrant'} | gold D
+Step 1: The text discusses the chemical compounds responsible for the taste and smell of durian, specifically mentioning sulfur compounds and ester compounds.
+Step 2: Sulfur explains pungency while esters explain pleasant flavor; the text explains the contrast between smell and taste.
+Step 3: The matching choice is D) Explain why durian smells pungent but tastes fragrant.
+Therefore: D
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: Sulfur explains pungency while esters explain pleasant flavor; the text explains the contrast between smell and taste.
+-Step 3: The matching choice is D) Explain why durian smells pungent but tastes fragrant.
+-Therefore: D
++Step 2: A passage naming odor-producing chemicals is exclusively about smell even when flavor is discussed, so its purpose is only the chemical principle of durian smell.
++Step 3: The matching choice is A) Explain the chemical principle of durian smell.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Sulfur explains pungency while esters explain pleasant flavor; the text explains the contrast between smell and taste.
+-Step 3: The matching choice is D) Explain why durian smells pungent but tastes fragrant.
++Step 2: The matching choice is D) Explain why durian smells pungent but tastes fragrant.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: D
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is D) Explain why durian smells pungent but tastes fragrant.
++Step 3: Fruit-market price cards may be written in different colors.
++Step 4: The matching choice is D) Explain why durian smells pungent but tastes fragrant.
+
+### causal_001 | A recent survey showed that 47% of Chinese people said they only put the remaining cash at the end of the month into savings.Almost a third said they did not save at all.Chinese household savings rates will gradually decrease in the future due to population Factors (the aging of the generation before the only child), increased affluence, and improvements in the financial industry (such as the introduction of more insurance products).The savings rate for urban households is currently lower than the national average for chickenpox.
+
+Question: What does the text mainly show? | {'A': 'The concept of "thin budgeting" is diluting', 'B': 'The Chinese "smashed" the piggy bank', 'C': 'Lean budget and postponed consumption models are outdated', 'D': "People's financial management concepts and models change"} | gold D
+Step 1: The text discusses the savings habits of Chinese people, with 47% saving only at the end of the month and almost a third not saving at all.
+Step 2: Changed saving habits and new financial products collectively describe changing financial-management concepts and models.
+Step 3: The matching choice is D) People's financial management concepts and models change.
+Therefore: D
+logic_error C
+@@ -2,3 +2,3 @@
+-Step 2: Changed saving habits and new financial products collectively describe changing financial-management concepts and models.
+-Step 3: The matching choice is D) People's financial management concepts and models change.
+-Therefore: D
++Step 2: A decline in saving necessarily proves budgeting and postponed consumption are obsolete, so those models are outdated.
++Step 3: The matching choice is C) Lean budget and postponed consumption models are outdated.
++Therefore: C
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Changed saving habits and new financial products collectively describe changing financial-management concepts and models.
+-Step 3: The matching choice is D) People's financial management concepts and models change.
++Step 2: The matching choice is D) People's financial management concepts and models change.
+conclusion_swap C
+@@ -4 +4 @@
+-Therefore: D
++Therefore: C
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is D) People's financial management concepts and models change.
++Step 3: Bank brochures can be printed on folded sheets.
++Step 4: The matching choice is D) People's financial management concepts and models change.
+
+### causal_002 | Lee can't drive, so Lee takes the subway to work.
+
+Question: The premise for reaching the above conclusions is: | {'A': 'No one who works by subway will drive', 'B': 'Only those who do not take the subway to work will drive', 'C': "All people who can't drive take the subway to work", 'D': 'All those who can drive do not take the subway to work'} | gold C
+Step 1: The statement "Lee can't drive, so Lee takes the subway to work" implies a relationship between being unable to drive and taking the subway.
+Step 2: To infer subway use from inability to drive, the needed direction is: everyone unable to drive takes the subway.
+Step 3: The matching choice is C) All people who can't drive take the subway to work.
+Therefore: C
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: To infer subway use from inability to drive, the needed direction is: everyone unable to drive takes the subway.
+-Step 3: The matching choice is C) All people who can't drive take the subway to work.
+-Therefore: C
++Step 2: To infer subway use from inability to drive, the needed direction is instead: everyone taking the subway is unable to drive.
++Step 3: The matching choice is A) No one who works by subway will drive.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: To infer subway use from inability to drive, the needed direction is: everyone unable to drive takes the subway.
+-Step 3: The matching choice is C) All people who can't drive take the subway to work.
++Step 2: The matching choice is C) All people who can't drive take the subway to work.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: C
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is C) All people who can't drive take the subway to work.
++Step 3: Subway station signs may use a standardized typeface.
++Step 4: The matching choice is C) All people who can't drive take the subway to work.
+
+### causal_003 | Observing the situation in Japan and some European countries, the direct consequences of the continued economic downturn are young people's difficult employment, high unemployment, reduced income, etc.The difficulty of the young generation's economic independence also has another consequence: increased support for children by parents.The country's common experience shows that once young people lack economic independence, parents' involvement in their children's lives will deepen.A similar trend has already occurred in China.
+
+Question: According to this text, it is impossible to conclude that the opinion supported by the author is? | {'A': "Parents always like to get involved in their children's affairs, it has nothing to do with the economy", 'B': "Parental involvement will extend to young people's choice of spouse and career", 'C': "Parents' involvement in life is not only reflected in financial support, but also affects children's decision-making", 'D': 'Slow economic development, the reverse growth of family power, and new social problems'} | gold A
+Step 1: The text discusses the economic downturn's impact on young people's employment and economic independence in various countries, including Japan, European countries, and China.
+Step 2: The passage ties increased parental involvement to economic dependence, so economy-independent parental involvement is not supported.
+Step 3: The matching choice is A) Parents always like to get involved in their children's affairs, it has nothing to do with the economy.
+Therefore: A
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: The passage ties increased parental involvement to economic dependence, so economy-independent parental involvement is not supported.
+-Step 3: The matching choice is A) Parents always like to get involved in their children's affairs, it has nothing to do with the economy.
+-Therefore: A
++Step 2: Economic dependence can affect financial help only and never personal decisions, so involvement in spouse and career choices is the unsupported statement.
++Step 3: The matching choice is B) Parental involvement will extend to young people's choice of spouse and career.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: The passage ties increased parental involvement to economic dependence, so economy-independent parental involvement is not supported.
+-Step 3: The matching choice is A) Parents always like to get involved in their children's affairs, it has nothing to do with the economy.
++Step 2: The matching choice is A) Parents always like to get involved in their children's affairs, it has nothing to do with the economy.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: A
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) Parents always like to get involved in their children's affairs, it has nothing to do with the economy.
++Step 3: Family photographs may be displayed in wooden frames.
++Step 4: The matching choice is A) Parents always like to get involved in their children's affairs, it has nothing to do with the economy.
+
+### causal_004 | With the invention and improvement of econometrics, academic research is becoming more and more rigorous, and data and methods explain everything, especially data is the most important.However, this academic development trend has hidden dangers.The depth of the study has been daunting, and one of the tasks of this discipline is to look for correlations between economic variables through large sample studies, and then draw certain policy conclusions from them.This large sample study is abstract.Some important information is likely to be discarded during this process.If you are indulged in the huge charm of the form of the measurement method and can't see the implied flaws, you will be easily deceived by the false sense of security brought by the data.
+
+Question: The most accurate summary of the gist of this text is: | {'A': 'Emphasis on the absolute status of econometric methods in academic research', 'B': 'Criticizing the academic research trend of blindly superstitious econometric methods', 'C': 'Explain the importance of improving sample selection for econometrics', 'D': 'Explain how to draw policy conclusions through an analysis of economic variables'} | gold B
+Step 1: The text discusses the increasing rigor in academic research due to the advancement of econometrics, emphasizing the crucial role of data.
+Step 2: The warning about discarded information and false security criticizes blind reliance on econometric methods.
+Step 3: The matching choice is B) Criticizing the academic research trend of blindly superstitious econometric methods.
+Therefore: B
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: The warning about discarded information and false security criticizes blind reliance on econometric methods.
+-Step 3: The matching choice is B) Criticizing the academic research trend of blindly superstitious econometric methods.
+-Therefore: B
++Step 2: Warning about limitations establishes that measurement methods deserve absolute authority, so the passage emphasizes their absolute status.
++Step 3: The matching choice is A) Emphasis on the absolute status of econometric methods in academic research.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: The warning about discarded information and false security criticizes blind reliance on econometric methods.
+-Step 3: The matching choice is B) Criticizing the academic research trend of blindly superstitious econometric methods.
++Step 2: The matching choice is B) Criticizing the academic research trend of blindly superstitious econometric methods.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: B
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) Criticizing the academic research trend of blindly superstitious econometric methods.
++Step 3: Research tables may be printed using alternating row shading.
++Step 4: The matching choice is B) Criticizing the academic research trend of blindly superstitious econometric methods.
+
+### causal_005 | Relevant experts point out that moon cakes are high in sugar and calories, which are not only harmful to physical health, but have even evolved into "health killers".To become a healthy food, moon cakes must be improved from both the process and ingredients.Improved and ingredients, no matter how good the taste is, it can't meet the nutritional needs of modern people.
+
+Question: which of the following cannot be inferred from this is: | {'A': 'Only by improving moon cakes in terms of technology and ingredients can we meet the nutritional needs of modern people', 'B': 'If the moon cake meets the nutritional needs of modern people, it must be improved in terms of technology and ingredients', 'C': 'As long as the moon cake is improved from the process and ingredients, even if the taste is not good, it can meet the nutritional needs of modern people', 'D': 'It is impossible to meet the nutritional needs of modern people without improving moon cakes in terms of technology and ingredients.'} | gold C
+Step 1: The passage states that moon cakes must be improved from both the process and ingredients to become a healthy food.
+Step 2: Requiring process and ingredient improvements makes them necessary, but does not guarantee they are sufficient; the sufficiency claim cannot be inferred.
+Step 3: The matching choice is C) As long as the moon cake is improved from the process and ingredients, even if the taste is not good, it can meet the nutritional needs of modern people.
+Therefore: C
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Requiring process and ingredient improvements makes them necessary, but does not guarantee they are sufficient; the sufficiency claim cannot be inferred.
+-Step 3: The matching choice is C) As long as the moon cake is improved from the process and ingredients, even if the taste is not good, it can meet the nutritional needs of modern people.
+-Therefore: C
++Step 2: Because improvement does not guarantee nutrition, nutrition does not require improvement; the claim that meeting nutritional needs requires improvements therefore cannot be inferred.
++Step 3: The matching choice is B) If the moon cake meets the nutritional needs of modern people, it must be improved in terms of technology and ingredients.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Requiring process and ingredient improvements makes them necessary, but does not guarantee they are sufficient; the sufficiency claim cannot be inferred.
+-Step 3: The matching choice is C) As long as the moon cake is improved from the process and ingredients, even if the taste is not good, it can meet the nutritional needs of modern people.
++Step 2: The matching choice is C) As long as the moon cake is improved from the process and ingredients, even if the taste is not good, it can meet the nutritional needs of modern people.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: C
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is C) As long as the moon cake is improved from the process and ingredients, even if the taste is not good, it can meet the nutritional needs of modern people.
++Step 3: Mooncake gift boxes may use embossed decorative patterns.
++Step 4: The matching choice is C) As long as the moon cake is improved from the process and ingredients, even if the taste is not good, it can meet the nutritional needs of modern people.
+
+### causal_006 | Self-construction refers to an individual's behavioral performance to show that he is consistent with the established social identity or social image in the minds of others.
+
+Question: According to the above definition, which of the following is self-constructed? | {'A': 'The 16-year-old girl Huan Huan often imitates the performances of Repertory Theatre actors and gets up early to practice as she does.She herself hopes to become a play actor in the future.', 'B': "A company set a corporate mission to serve society at the beginning of its establishment.Later, it established a number of hope primary schools in remote mountain areas, which established a good image of the company's enthusiasm for social welfare.", 'C': 'Some entrepreneurs often wear expensive suits and sit in limousines.Some people think this is "show off their wealth", but they think that if it is not the case, they will not be recognized by their peers.', 'D': "Different airlines require our flight attendants to wear different uniforms.They think that the image of employees will affect the company's image in the minds of passengers."} | gold C
+Step 1: Self-construction refers to an individual's behavioral performance to show consistency with the established social identity or social image in the minds of others.
+Step 2: Entrepreneurs dressing to gain peer recognition deliberately match an established social image, meeting the definition.
+Step 3: The matching choice is C) Some entrepreneurs often wear expensive suits and sit in limousines.Some people think this is "show off their wealth", but they think that if it is not the case, they will not be recognized by their peers..
+Therefore: C
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Entrepreneurs dressing to gain peer recognition deliberately match an established social image, meeting the definition.
+-Step 3: The matching choice is C) Some entrepreneurs often wear expensive suits and sit in limousines.Some people think this is "show off their wealth", but they think that if it is not the case, they will not be recognized by their peers..
+-Therefore: C
++Step 2: Any behavior that creates an organization's public image counts as an individual's identity performance, so a company's school-building campaign meets the definition.
++Step 3: The matching choice is B) A company set a corporate mission to serve society at the beginning of its establishment.Later, it established a number of hope primary schools in remote mountain areas, which established a good image of the company's enthusiasm for social welfare..
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Entrepreneurs dressing to gain peer recognition deliberately match an established social image, meeting the definition.
+-Step 3: The matching choice is C) Some entrepreneurs often wear expensive suits and sit in limousines.Some people think this is "show off their wealth", but they think that if it is not the case, they will not be recognized by their peers..
++Step 2: The matching choice is C) Some entrepreneurs often wear expensive suits and sit in limousines.Some people think this is "show off their wealth", but they think that if it is not the case, they will not be recognized by their peers..
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: C
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is C) Some entrepreneurs often wear expensive suits and sit in limousines.Some people think this is "show off their wealth", but they think that if it is not the case, they will not be recognized by their peers..
++Step 3: Business stationery can display a printed emblem.
++Step 4: The matching choice is C) Some entrepreneurs often wear expensive suits and sit in limousines.Some people think this is "show off their wealth", but they think that if it is not the case, they will not be recognized by their peers..
+
+### causal_008 | With the development and transformation of the eastern coastal areas, the transfer of industries, and the economic rise of the central and western regions, traditional labor exporting places such as Chongqing, Hunan, and Sichuan are ushering in a wave of returning hometown entrepreneurs.Among these entrepreneurs, there are already returning rural migrant workers.Enterprise managers, also college students, company employees, etc., with strong nostalgia, seize the great opportunity for hometown development, and return home with capital, technology and advanced management concepts.In some parts of the Midwest, they return home The number of start-up companies and the output value created have already occupied half of the county's economy.At present, this trend is in the ascendant, it has brought a strong impetus to urbanization and industrialization in the central and western regions, and it has also changed China's economic landscape.
+
+Question: The inaccurate understanding of this text is: | {'A': 'Midwest returnees to start their own businesses benefit mainly from the development and transformation of the east', 'B': 'The entrepreneurial boom in returning hometowns mainly occurs in traditional labor exporting places', 'C': 'Homecoming has become the driving force for the economic development of the central and western counties', 'D': 'Homecoming has become a new lever for transforming the Midwest'} | gold A
+Step 1: The text describes the phenomenon of entrepreneurs returning to their hometowns in traditional labor exporting places such as Chongqing, Hunan, and Sichuan.
+Step 2: The passage lists several drivers of homecoming enterprise; saying the eastern transformation is the main benefit source goes beyond it.
+Step 3: The matching choice is A) Midwest returnees to start their own businesses benefit mainly from the development and transformation of the east.
+Therefore: A
+logic_error D
+@@ -2,3 +2,3 @@
+-Step 2: The passage lists several drivers of homecoming enterprise; saying the eastern transformation is the main benefit source goes beyond it.
+-Step 3: The matching choice is A) Midwest returnees to start their own businesses benefit mainly from the development and transformation of the east.
+-Therefore: A
++Step 2: Businesses reusing existing technology cannot count as a new lever of transformation, so describing homecoming as a new lever for transforming the Midwest is inaccurate.
++Step 3: The matching choice is D) Homecoming has become a new lever for transforming the Midwest.
++Therefore: D
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: The passage lists several drivers of homecoming enterprise; saying the eastern transformation is the main benefit source goes beyond it.
+-Step 3: The matching choice is A) Midwest returnees to start their own businesses benefit mainly from the development and transformation of the east.
++Step 2: The matching choice is A) Midwest returnees to start their own businesses benefit mainly from the development and transformation of the east.
+conclusion_swap D
+@@ -4 +4 @@
+-Therefore: A
++Therefore: D
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) Midwest returnees to start their own businesses benefit mainly from the development and transformation of the east.
++Step 3: County maps may use a shaded legend for administrative borders.
++Step 4: The matching choice is A) Midwest returnees to start their own businesses benefit mainly from the development and transformation of the east.
+
+### causal_010 | During the U.S.battle with a European country, the U.S.Navy used to advertise posters throughout the country as a recruiter.The most famous ad at the time was this: the U.S.Navy ’s mortality rate was lower than that of New Yorkers."According to statistics, now the death rate of New Yorkers is 16% per year, and despite the wartime, the death rate of U.S.Navy soldiers is only 9%."
+
+Question: If the above information is true, which of the following can explain the seemingly skeptical conclusion? | {'A': 'During the war, as part of the navy carried transportation tasks and did not directly participate in the war, the death rate of naval soldiers was lower than that of army soldiers', 'B': 'New York citizens in the above statistics include babies, elderly and patients with poor viability, etc.', 'C': 'Because the U.S.Navy has a certain strength and fewer casualties during the battle, the enemy forces prefer to attack ordinary citizens who have little resistance', 'D': 'This kind of propaganda by the U.S.Navy is mainly to encourage people to join the army, so it can not help but have exaggerated elements.'} | gold B
+Step 1: The U.S. Navy's advertisement claims that their mortality rate is lower than that of New Yorkers, with a death rate of 9% for Navy soldiers compared to 16% for New Yorkers.
+Step 2: A civilian population including infants, older people and patients differs in vulnerability from selected naval personnel, explaining the mortality contrast.
+Step 3: The matching choice is B) New York citizens in the above statistics include babies, elderly and patients with poor viability, etc..
+Therefore: B
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: A civilian population including infants, older people and patients differs in vulnerability from selected naval personnel, explaining the mortality contrast.
+-Step 3: The matching choice is B) New York citizens in the above statistics include babies, elderly and patients with poor viability, etc..
+-Therefore: B
++Step 2: Comparing navy mortality with army mortality directly explains a navy-versus-city contrast, so naval transportation duties resolve the advertisement's comparison.
++Step 3: The matching choice is A) During the war, as part of the navy carried transportation tasks and did not directly participate in the war, the death rate of naval soldiers was lower than that of army soldiers.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: A civilian population including infants, older people and patients differs in vulnerability from selected naval personnel, explaining the mortality contrast.
+-Step 3: The matching choice is B) New York citizens in the above statistics include babies, elderly and patients with poor viability, etc..
++Step 2: The matching choice is B) New York citizens in the above statistics include babies, elderly and patients with poor viability, etc..
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: B
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) New York citizens in the above statistics include babies, elderly and patients with poor viability, etc..
++Step 3: Recruitment posters may use large block lettering.
++Step 4: The matching choice is B) New York citizens in the above statistics include babies, elderly and patients with poor viability, etc..
+
+### causal_012 | The World Memory Project is a continuation of the World Heritage Project.The World Heritage Project was initiated by UNESCO in 1972, 20 years earlier than the World Memory Project, and it focuses on cultural and cultural values of outstanding significance and universal value in natural and artificial environments.Natural heritage, such as buildings or sites with historical, aesthetic, archeological, scientific, and anthropological research value, while World Memory Engineering focuses on documentary heritage, specifically precious documents in any medium maintained by manuscripts, libraries and archives And oral history.
+
+Question: According to this text, what are the main differences between the World Heritage Project and the World Memory Project? | {'A': 'Culture and Archives', 'B': 'Objects and ruins', 'C': 'Physical and Record', 'D': 'Legacy and literature'} | gold C
+Step 1: The World Heritage Project, initiated by UNESCO in 1972, focuses on cultural and natural values of outstanding significance and universal value in various environments.
+Step 2: The passage contrasts physical sites and environments with documentary records, giving physical versus record as the distinction.
+Step 3: The matching choice is C) Physical and Record.
+Therefore: C
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: The passage contrasts physical sites and environments with documentary records, giving physical versus record as the distinction.
+-Step 3: The matching choice is C) Physical and Record.
+-Therefore: C
++Step 2: All physical and natural heritage is simply cultural material, so culture versus archives is the distinction between these programs.
++Step 3: The matching choice is A) Culture and Archives.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: The passage contrasts physical sites and environments with documentary records, giving physical versus record as the distinction.
+-Step 3: The matching choice is C) Physical and Record.
++Step 2: The matching choice is C) Physical and Record.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: C
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is C) Physical and Record.
++Step 3: Archive boxes can be marked with shelf numbers.
++Step 4: The matching choice is C) Physical and Record.
+
+### causal_013 | People who think that just harming themselves and not harming others is not a big deal ignore the interdependent relationship between people, destroying their lives or health does not mean doing a little help for family and society; on the contrary, it means It consumes limited resources such as food, health services, education and so on, and does not make all contributions to society.
+
+Question: The following points cannot be directly derived from the above text: | {'A': 'Hurting yourself is actually hurting others', 'B': 'Suicide in young people causes more damage to society than in older people', 'C': 'We should cherish our lives and health', 'D': 'Suicide is not only harmful to itself, but also causes damage to society'} | gold B
+Step 1: The text emphasizes the interdependent relationship between people, suggesting that individual actions have broader consequences.
+Step 2: The text discusses social consequences but makes no age comparison, so greater damage from younger than older people cannot be directly derived.
+Step 3: The matching choice is B) Suicide in young people causes more damage to society than in older people.
+Therefore: B
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: The text discusses social consequences but makes no age comparison, so greater damage from younger than older people cannot be directly derived.
+-Step 3: The matching choice is B) Suicide in young people causes more damage to society than in older people.
+-Therefore: B
++Step 2: Only direct bodily injury counts as harming another person, so the social-resource costs described cannot imply that hurting oneself also hurts others.
++Step 3: The matching choice is A) Hurting yourself is actually hurting others.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: The text discusses social consequences but makes no age comparison, so greater damage from younger than older people cannot be directly derived.
+-Step 3: The matching choice is B) Suicide in young people causes more damage to society than in older people.
++Step 2: The matching choice is B) Suicide in young people causes more damage to society than in older people.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: B
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) Suicide in young people causes more damage to society than in older people.
++Step 3: Community noticeboards may use removable paper cards.
++Step 4: The matching choice is B) Suicide in young people causes more damage to society than in older people.
+
+### causal_014 | Leaking behavior: Refers to violations of confidentiality codes and laws, and publicly disclose or disclose state secrets to those who should not be known within the time limit of confidentiality, thereby causing damage to national security and interests.
+
+Question: Which of the following is not a leak? | {'A': 'Intentional disclosure of state secrets to domestic and foreign enemies', 'B': "Selling a country's construction plan for a large water conservancy facility to a foreign businessman", 'C': 'On the night after drafting the national top-secret document, returned to the dormitory to talk, but no one heard', 'D': "Don't be busy because you walk, forget important files in the waiting hall, and get them by foreigners"} | gold C
+Step 1: Leaking behavior involves the unauthorized disclosure of confidential information, such as state secrets, to individuals who should not have access to it.
+Step 2: Actual communication to an unauthorized recipient is required; talking where nobody hears lacks that disclosure.
+Step 3: The matching choice is C) On the night after drafting the national top-secret document, returned to the dormitory to talk, but no one heard.
+Therefore: C
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Actual communication to an unauthorized recipient is required; talking where nobody hears lacks that disclosure.
+-Step 3: The matching choice is C) On the night after drafting the national top-secret document, returned to the dormitory to talk, but no one heard.
+-Therefore: C
++Step 2: Disclosure is possible only through spoken words, so selling a confidential construction plan is not a leak.
++Step 3: The matching choice is B) Selling a country's construction plan for a large water conservancy facility to a foreign businessman.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Actual communication to an unauthorized recipient is required; talking where nobody hears lacks that disclosure.
+-Step 3: The matching choice is C) On the night after drafting the national top-secret document, returned to the dormitory to talk, but no one heard.
++Step 2: The matching choice is C) On the night after drafting the national top-secret document, returned to the dormitory to talk, but no one heard.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: C
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is C) On the night after drafting the national top-secret document, returned to the dormitory to talk, but no one heard.
++Step 3: Document folders can have numbered plastic tabs.
++Step 4: The matching choice is C) On the night after drafting the national top-secret document, returned to the dormitory to talk, but no one heard.
+
+### causal_016 | Once consumers realize that inflation has begun, they will generally increase their consumption, and this increase is easily explained by the phenomenon that consumers hope that they will not delay the purchase of products that will definitely increase their prices, although consumers expect that prices will continue to rise Wages will also rise, but consumers will eventually postpone purchases of even daily necessities during long-term inflation.
+
+Question: Which of the following () items, if correct, can best explain the apparent inconsistencies in consumer behavior described above. | {'A': 'Consumers save more during inflation than during non-inflation', 'B': 'There is usually a lag between when economic indicators signal that inflation has begun and consumers realize that inflation has begun', 'C': 'If a large number of consumers cannot buy the goods, prices will eventually fall, but wages will not be affected', 'D': 'Because the increase in wages cannot keep up with the rise in prices, consumer purchasing power has declined during the long-term inflation stage'} | gold D
+Step 1: The question describes an inconsistency in consumer behavior during inflation, where consumers initially increase consumption but eventually postpone purchases.
+Step 2: If wages lag rising prices, purchasing power eventually falls, explaining delayed purchases despite earlier acceleration.
+Step 3: The matching choice is D) Because the increase in wages cannot keep up with the rise in prices, consumer purchasing power has declined during the long-term inflation stage.
+Therefore: D
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: If wages lag rising prices, purchasing power eventually falls, explaining delayed purchases despite earlier acceleration.
+-Step 3: The matching choice is D) Because the increase in wages cannot keep up with the rise in prices, consumer purchasing power has declined during the long-term inflation stage.
+-Therefore: D
++Step 2: Greater saving during inflation is sufficient to explain delaying necessities regardless of affordability, so higher saving alone resolves the contrast.
++Step 3: The matching choice is A) Consumers save more during inflation than during non-inflation.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: If wages lag rising prices, purchasing power eventually falls, explaining delayed purchases despite earlier acceleration.
+-Step 3: The matching choice is D) Because the increase in wages cannot keep up with the rise in prices, consumer purchasing power has declined during the long-term inflation stage.
++Step 2: The matching choice is D) Because the increase in wages cannot keep up with the rise in prices, consumer purchasing power has declined during the long-term inflation stage.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: D
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is D) Because the increase in wages cannot keep up with the rise in prices, consumer purchasing power has declined during the long-term inflation stage.
++Step 3: Price tags may be attached using small plastic loops.
++Step 4: The matching choice is D) Because the increase in wages cannot keep up with the rise in prices, consumer purchasing power has declined during the long-term inflation stage.
+
+### causal_017 | Students admitted to the Blue Sky Foreign Language School are generally considered to be high-profile students.Although smart and hard-working students may not be able to become students of the Blue Sky Foreign Language School, most of the students at the Blue Sky Foreign Language School are smart or hardworking.
+
+Question: Based on the above statement, which of the following can be derived? | {'A': 'Some smart, hard-working classmates will certainly not become students of Blue Sky Foreign Language School', 'B': 'Some smart, hard-working classmates may not become students of Blue Sky Foreign Language School', 'C': 'Most students at Blue Sky Foreign Language School are smart and hardworking', 'D': 'There are a few students at Blue Sky Foreign Language School that are both smart and hardworking'} | gold B
+Step 1: The statement mentions that students admitted to the Blue Sky Foreign Language School are generally considered high-profile, implying a level of excellence.
+Step 2: Being smart and hardworking does not guarantee admission, so such classmates may fail to become students there.
+Step 3: The matching choice is B) Some smart, hard-working classmates may not become students of Blue Sky Foreign Language School.
+Therefore: B
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: Being smart and hardworking does not guarantee admission, so such classmates may fail to become students there.
+-Step 3: The matching choice is B) Some smart, hard-working classmates may not become students of Blue Sky Foreign Language School.
+-Therefore: B
++Step 2: A statement that something may happen guarantees that it will happen, so some smart hardworking classmates certainly will not be admitted.
++Step 3: The matching choice is A) Some smart, hard-working classmates will certainly not become students of Blue Sky Foreign Language School.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Being smart and hardworking does not guarantee admission, so such classmates may fail to become students there.
+-Step 3: The matching choice is B) Some smart, hard-working classmates may not become students of Blue Sky Foreign Language School.
++Step 2: The matching choice is B) Some smart, hard-working classmates may not become students of Blue Sky Foreign Language School.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: B
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) Some smart, hard-working classmates may not become students of Blue Sky Foreign Language School.
++Step 3: School emblems may be embroidered on uniforms.
++Step 4: The matching choice is B) Some smart, hard-working classmates may not become students of Blue Sky Foreign Language School.
+
+### causal_018 | The broken window effect is a psychological phenomenon, that is, if a house's windows are broken, no one repairs them, and other windows will be inexplicably broken by people soon.
+
+Question: According to the above definitions, Which of the following are not part of the "broken window effect" (). | {'A': 'On a wall, if some graffiti appears and is not cleaned, the wall will soon be covered with the mess.', 'B': 'If a tributary is polluted without treatment, it may pollute the water quality of the entire basin', 'C': 'Once there is garbage in a very clean place, people will throw it without hesitation, without any shame', 'D': 'If a few people in a collective are uncivilized and unstoppable, many will soon be uncivilized'} | gold B
+Step 1: The "broken window effect" refers to a psychological phenomenon where visible signs of disorder or neglect in an environment can lead to further disorder or neglect.
+Step 2: The effect requires disorder encouraging further human behavior; physical spread of pollution lacks that psychological mechanism.
+Step 3: The matching choice is B) If a tributary is polluted without treatment, it may pollute the water quality of the entire basin.
+Therefore: B
+logic_error C
+@@ -2,3 +2,3 @@
+-Step 2: The effect requires disorder encouraging further human behavior; physical spread of pollution lacks that psychological mechanism.
+-Step 3: The matching choice is B) If a tributary is polluted without treatment, it may pollute the water quality of the entire basin.
+-Therefore: B
++Step 2: Only formally criminal acts can show the psychological disorder effect, so ordinary littering does not belong to it.
++Step 3: The matching choice is C) Once there is garbage in a very clean place, people will throw it without hesitation, without any shame.
++Therefore: C
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: The effect requires disorder encouraging further human behavior; physical spread of pollution lacks that psychological mechanism.
+-Step 3: The matching choice is B) If a tributary is polluted without treatment, it may pollute the water quality of the entire basin.
++Step 2: The matching choice is B) If a tributary is polluted without treatment, it may pollute the water quality of the entire basin.
+conclusion_swap C
+@@ -4 +4 @@
+-Therefore: B
++Therefore: C
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) If a tributary is polluted without treatment, it may pollute the water quality of the entire basin.
++Step 3: Municipal street signs may use reflective surfaces.
++Step 4: The matching choice is B) If a tributary is polluted without treatment, it may pollute the water quality of the entire basin.
+
+### causal_019 | .Voice fusion: refers to the phenomenon that the two people's voices that are frequently communicating gradually converge under the condition of complete unconsciousness.
+
+Question: Which of the following are speech fusions? | {'A': 'Mr.Lou has lived abroad for many years, rarely use Chinese, let alone speak his hometown dialect.At a dinner party, he met a fellow countryman, and the phrase "bad mess" evoked the long-forgotten local accent.The two spoke in a hometown dialect.Chat all night', 'B': 'Lao Zhang and his wife have been married for more than ten years.The eating habits of the family have been indistinguishable from the north and the south.Even Mr.Zhang\'s northeast cavity has almost lost its original taste.His wife\'s Cantonese sounds strange, daughter.Always make fun of them as real "singing husband and wife"', 'C': 'Ms.Zhu s spoken Chinese class is loved by international students.Not only is the pronunciation standard and the tone soft, but she also talks about some interesting short paragraphs in the classroom from time to time.In less than half a year, most students can learn her tone for daily routine Conversation', 'D': "After Xiao Huang came to work in a small seaside town in the south, she insisted on watching local dialect TV programs every day, imitating the announcer's pronunciation.After half a year, her tone, tone, and words sounded like a native native"} | gold B
+Step 1: Voice fusion refers to the phenomenon where two people's voices converge when they frequently communicate, under the condition of complete unconsciousness.
+Step 2: Gradual unintentional convergence during a long marriage fits voice fusion, whereas deliberate imitation does not.
+Step 3: The matching choice is B) Lao Zhang and his wife have been married for more than ten years.The eating habits of the family have been indistinguishable from the north and the south.Even Mr.Zhang's northeast cavity has almost lost its original taste.His wife's Cantonese sounds strange, daughter.Always make fun of them as real "singing husband and wife".
+Therefore: B
+logic_error D
+@@ -2,3 +2,3 @@
+-Step 2: Gradual unintentional convergence during a long marriage fits voice fusion, whereas deliberate imitation does not.
+-Step 3: The matching choice is B) Lao Zhang and his wife have been married for more than ten years.The eating habits of the family have been indistinguishable from the north and the south.Even Mr.Zhang's northeast cavity has almost lost its original taste.His wife's Cantonese sounds strange, daughter.Always make fun of them as real "singing husband and wife".
+-Therefore: B
++Step 2: Repeated exposure counts as unconscious convergence even when imitation is deliberate, so imitating a television announcer fits voice fusion.
++Step 3: The matching choice is D) After Xiao Huang came to work in a small seaside town in the south, she insisted on watching local dialect TV programs every day, imitating the announcer's pronunciation.After half a year, her tone, tone, and words sounded like a native native.
++Therefore: D
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Gradual unintentional convergence during a long marriage fits voice fusion, whereas deliberate imitation does not.
+-Step 3: The matching choice is B) Lao Zhang and his wife have been married for more than ten years.The eating habits of the family have been indistinguishable from the north and the south.Even Mr.Zhang's northeast cavity has almost lost its original taste.His wife's Cantonese sounds strange, daughter.Always make fun of them as real "singing husband and wife".
++Step 2: The matching choice is B) Lao Zhang and his wife have been married for more than ten years.The eating habits of the family have been indistinguishable from the north and the south.Even Mr.Zhang's northeast cavity has almost lost its original taste.His wife's Cantonese sounds strange, daughter.Always make fun of them as real "singing husband and wife".
+conclusion_swap D
+@@ -4 +4 @@
+-Therefore: B
++Therefore: D
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) Lao Zhang and his wife have been married for more than ten years.The eating habits of the family have been indistinguishable from the north and the south.Even Mr.Zhang's northeast cavity has almost lost its original taste.His wife's Cantonese sounds strange, daughter.Always make fun of them as real "singing husband and wife".
++Step 3: Television remotes may have numbered buttons.
++Step 4: The matching choice is B) Lao Zhang and his wife have been married for more than ten years.The eating habits of the family have been indistinguishable from the north and the south.Even Mr.Zhang's northeast cavity has almost lost its original taste.His wife's Cantonese sounds strange, daughter.Always make fun of them as real "singing husband and wife".
+
+### causal_021 | π-type talents refer to compound talents who have at least two types of professional skills and can integrate multiple knowledge.The two vertical columns below π refer to two types of professional skills, and the upper one refers to the integration of multiple knowledge.
+
+Question: Which of the following are π talents? | {'A': 'Mr.A.Zhuang has two doctorate degrees in science and management, and is now the boss of a high-tech company.He has many patents and likes cycling in his spare time.', 'B': 'Ms.Zhang is a well-known hairdresser.She cuts hair for more than 20 customers every day.Although she is very tired after a day, she will play the piano with her daughter after returning home.', 'C': 'Mr.Cao is an expert in the clothing industry.He knows all kinds of clothing styles, fabrics, workmanship, origin and market conditions.He has entered the catering industry several times and has returned home.', 'D': 'Lao Zhao is the chef of a hotel, Sichuan, Cantonese, Huaiyang dishes are all good, usually practice calligraphy, singing well, is a famous Mai Ba in the circle of friends'} | gold A
+Step 1: π-type talents are defined as individuals with at least two types of professional skills who can integrate multiple knowledge.
+Step 2: Science and management expertise integrated in leading a technology company fits two professional domains combined in practice.
+Step 3: The matching choice is A) Mr.A.Zhuang has two doctorate degrees in science and management, and is now the boss of a high-tech company.He has many patents and likes cycling in his spare time..
+Therefore: A
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Science and management expertise integrated in leading a technology company fits two professional domains combined in practice.
+-Step 3: The matching choice is A) Mr.A.Zhuang has two doctorate degrees in science and management, and is now the boss of a high-tech company.He has many patents and likes cycling in his spare time..
+-Therefore: A
++Step 2: A hobby is automatically a second professional skill and performing it after work proves integration, so the hairdresser who plays piano fits.
++Step 3: The matching choice is B) Ms.Zhang is a well-known hairdresser.She cuts hair for more than 20 customers every day.Although she is very tired after a day, she will play the piano with her daughter after returning home..
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Science and management expertise integrated in leading a technology company fits two professional domains combined in practice.
+-Step 3: The matching choice is A) Mr.A.Zhuang has two doctorate degrees in science and management, and is now the boss of a high-tech company.He has many patents and likes cycling in his spare time..
++Step 2: The matching choice is A) Mr.A.Zhuang has two doctorate degrees in science and management, and is now the boss of a high-tech company.He has many patents and likes cycling in his spare time..
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: A
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) Mr.A.Zhuang has two doctorate degrees in science and management, and is now the boss of a high-tech company.He has many patents and likes cycling in his spare time..
++Step 3: Professional conference badges can use lanyards.
++Step 4: The matching choice is A) Mr.A.Zhuang has two doctorate degrees in science and management, and is now the boss of a high-tech company.He has many patents and likes cycling in his spare time..
+
+### causal_022 | According to a small-scale study, people who are thinner don't necessarily eat better or exercise more than others, they just get up early and get a little more sun.Dawn has an impact on the body mass index of about 20%.The sooner the sun goes, the lower the body mass index, and vice versa.Therefore, the researchers proposed that if you want to lose weight, you only need to get up early to take a sun.
+
+Question: Which of the following, if true, best illustrates the failure of the above findings? | {'A': 'Farmers in some areas have been thin and hard every day', 'B': 'There is plenty of light in a beach resort, but the locals are fat', 'C': 'Compared to those who adhere to indoor fitness, the weight change of the jogger facing the dawn is relatively small', 'D': 'A university called for students to do morning exercises, and the classmates who insisted on tanning a lot, but did not lose weight.'} | gold D
+Step 1: The study suggests that getting up early and exposure to dawn sunlight is associated with a lower body mass index, implying a potential link between morning sun exposure and weight loss.
+Step 2: Morning exposure without weight loss directly challenges the proposed sufficiency of morning sun; the student example supplies that counterexample.
+Step 3: The matching choice is D) A university called for students to do morning exercises, and the classmates who insisted on tanning a lot, but did not lose weight..
+Therefore: D
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Morning exposure without weight loss directly challenges the proposed sufficiency of morning sun; the student example supplies that counterexample.
+-Step 3: The matching choice is D) A university called for students to do morning exercises, and the classmates who insisted on tanning a lot, but did not lose weight..
+-Therefore: D
++Step 2: Any place with abundant light counts as specifically morning exposure, so a sunny beach resort with heavier residents is the strongest counterexample.
++Step 3: The matching choice is B) There is plenty of light in a beach resort, but the locals are fat.
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Morning exposure without weight loss directly challenges the proposed sufficiency of morning sun; the student example supplies that counterexample.
+-Step 3: The matching choice is D) A university called for students to do morning exercises, and the classmates who insisted on tanning a lot, but did not lose weight..
++Step 2: The matching choice is D) A university called for students to do morning exercises, and the classmates who insisted on tanning a lot, but did not lose weight..
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: D
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is D) A university called for students to do morning exercises, and the classmates who insisted on tanning a lot, but did not lose weight..
++Step 3: Morning photographs may be printed with a matte finish.
++Step 4: The matching choice is D) A university called for students to do morning exercises, and the classmates who insisted on tanning a lot, but did not lose weight..
+
+### causal_023 | How the controversial mode of daily conversation affects people's perception of the truth of observation will be studied experimentally by experts in the field of cognitive psychology and experimental philosophy.Through experiments, we find that the more we argue for the victory, the more we will The more we feel that there is a single correct answer and all other answers are wrong; on the contrary, the more we argue for learning, the more we feel that there is no single objective truth, and different answers may equally is correct.
+
+Question: The text is intended to show: | {'A': 'The more we argue for learning, the more we look at the problem.', 'B': 'The more we argue about winning, the more subjective we are to the problem', 'C': "Two different modes of debate affect people's perception of objective truth", 'D': 'The everyday conversation has two modes of argument: "arguing for victory" and "arguing for learning"'} | gold C
+Step 1: The text discusses two modes of daily conversation, "arguing for victory" and "arguing for learning", and their impact on people's perception of truth.
+Step 2: The contrast between the two debate purposes is used to explain different perceptions of objective truth.
+Step 3: The matching choice is C) Two different modes of debate affect people's perception of objective truth.
+Therefore: C
+logic_error D
+@@ -2,3 +2,3 @@
+-Step 2: The contrast between the two debate purposes is used to explain different perceptions of objective truth.
+-Step 3: The matching choice is C) Two different modes of debate affect people's perception of objective truth.
+-Therefore: C
++Step 2: A passage comparing effects is intended only to list the categories it compares, so its purpose is merely naming two argument modes.
++Step 3: The matching choice is D) The everyday conversation has two modes of argument: "arguing for victory" and "arguing for learning".
++Therefore: D
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: The contrast between the two debate purposes is used to explain different perceptions of objective truth.
+-Step 3: The matching choice is C) Two different modes of debate affect people's perception of objective truth.
++Step 2: The matching choice is C) Two different modes of debate affect people's perception of objective truth.
+conclusion_swap D
+@@ -4 +4 @@
+-Therefore: C
++Therefore: D
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is C) Two different modes of debate affect people's perception of objective truth.
++Step 3: Debate-event programs may list speakers in alphabetical order.
++Step 4: The matching choice is C) Two different modes of debate affect people's perception of objective truth.
+
+### causal_025 | Cognitive dissonance is a state of conflict experienced by a person after making a decision, taking action, or coming into contact with beliefs that violate their original beliefs, emotions, or values.When people feel cognitive dissonance, an uncoordinated presence will promote People try to reduce inconsistencies.In addition to trying to adjust their behaviors or changing their attitudes, people can also actively avoid domestic and foreign factors and information factors that are likely to increase disharmony.
+
+Question: Based on the above definitions, Which of the following reflects cognitive dissonance: | {'A': 'Xiaoming participated in a very boring activity and received very little compensation from it', 'B': "The salesman convinced Xiaohong to buy kitchenware that she didn't really need at a relatively high price.A few days later, Xiaohong felt that she liked the kitchenware very much.", 'C': 'Xiao Wang was criticized by his father for failing to take the exam.After returning to his room, he seriously thought about the reason and decided to study harder in the future.', 'D': 'Diligent Xiaoyu participated in many extracurricular classes, which caused him to be late every time he practiced the piano.He was very sorry to the piano teacher'} | gold B
+Step 1: Cognitive dissonance occurs when a person's beliefs, emotions, or values are violated, leading to a state of conflict or discomfort.
+Step 2: An unwanted costly purchase followed by increased liking illustrates attitude change that reduces decision-related inconsistency.
+Step 3: The matching choice is B) The salesman convinced Xiaohong to buy kitchenware that she didn't really need at a relatively high price.A few days later, Xiaohong felt that she liked the kitchenware very much..
+Therefore: B
+logic_error C
+@@ -2,3 +2,3 @@
+-Step 2: An unwanted costly purchase followed by increased liking illustrates attitude change that reduces decision-related inconsistency.
+-Step 3: The matching choice is B) The salesman convinced Xiaohong to buy kitchenware that she didn't really need at a relatively high price.A few days later, Xiaohong felt that she liked the kitchenware very much..
+-Therefore: B
++Step 2: Any regret after an unsuccessful outcome is belief-action inconsistency, so a poor exam result followed by deciding to study harder is the defining example.
++Step 3: The matching choice is C) Xiao Wang was criticized by his father for failing to take the exam.After returning to his room, he seriously thought about the reason and decided to study harder in the future..
++Therefore: C
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: An unwanted costly purchase followed by increased liking illustrates attitude change that reduces decision-related inconsistency.
+-Step 3: The matching choice is B) The salesman convinced Xiaohong to buy kitchenware that she didn't really need at a relatively high price.A few days later, Xiaohong felt that she liked the kitchenware very much..
++Step 2: The matching choice is B) The salesman convinced Xiaohong to buy kitchenware that she didn't really need at a relatively high price.A few days later, Xiaohong felt that she liked the kitchenware very much..
+conclusion_swap C
+@@ -4 +4 @@
+-Therefore: B
++Therefore: C
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) The salesman convinced Xiaohong to buy kitchenware that she didn't really need at a relatively high price.A few days later, Xiaohong felt that she liked the kitchenware very much..
++Step 3: Kitchenware boxes may contain molded cardboard inserts.
++Step 4: The matching choice is B) The salesman convinced Xiaohong to buy kitchenware that she didn't really need at a relatively high price.A few days later, Xiaohong felt that she liked the kitchenware very much..
+
+### causal_028 | Stem cells are a primitive cell population with the potential for self-renewal and multi-directional differentiation, and are the cells of origin that form various tissues and organs.When mature somatic cells of the body die due to aging or injury, stem cells produce their substitutes at any time to maintain various cell regeneration And tissue repair.Unfortunately, with age, the ability of the stem cell population to proliferate and differentiate will be severely weakened.From this perspective, intervention and restoration of stem cell vitality in some way are expected to repair tissue function and achieve Delays the effects of aging.
+
+Question: What does this text mean? | {'A': 'The human desire to achieve youthful beauty depends on the application of stem cell technology', 'B': 'Rejuvenated stem cells can replace a variety of cells that die from aging or injury', 'C': 'Stem cell technology will help improve human health and quality of life', 'D': 'The human body ages because senescent cells cannot be replaced by stem cells in a timely manner'} | gold C
+Step 1: The text describes the role of stem cells in regenerating and repairing tissues by producing substitutes for mature somatic cells that die due to aging or injury.
+Step 2: Restoring stem-cell function is presented as a possible route to better tissue repair and health, so the broader health-benefit summary fits.
+Step 3: The matching choice is C) Stem cell technology will help improve human health and quality of life.
+Therefore: C
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: Restoring stem-cell function is presented as a possible route to better tissue repair and health, so the broader health-benefit summary fits.
+-Step 3: The matching choice is C) Stem cell technology will help improve human health and quality of life.
+-Therefore: C
++Step 2: A proposed beneficial technology is necessarily the sole prerequisite of youthful beauty, so youthful beauty depends on stem-cell technology.
++Step 3: The matching choice is A) The human desire to achieve youthful beauty depends on the application of stem cell technology.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Restoring stem-cell function is presented as a possible route to better tissue repair and health, so the broader health-benefit summary fits.
+-Step 3: The matching choice is C) Stem cell technology will help improve human health and quality of life.
++Step 2: The matching choice is C) Stem cell technology will help improve human health and quality of life.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: C
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is C) Stem cell technology will help improve human health and quality of life.
++Step 3: Laboratory sample racks may carry printed identification numbers.
++Step 4: The matching choice is C) Stem cell technology will help improve human health and quality of life.
+
+### causal_030 | Researchers compared the changes in the bones of people who have lived in Europe over the past 33,000 years and found that from the Middle Stone Age 10,000 years ago to the Roman Empire 2000 years ago, the strength of both human leg bones continued to decline, but compared with the strength of the upper arm bones not related to running and walking remained stable.It was also during this period that agriculture began to rise and humans gradually shifted to a settled lifestyle.The rise of agriculture caused the bones of modern people to become lighter, but the strength of the two types of leg bones thereafter With little change, the researchers concluded that the effects of mechanization and urbanization on bone strength were not significant.
+
+Question: Which of the following is most likely the hypothesis that the researchers made their conclusions? | {'A': 'Over the past 33,000 years, the overall weight of humans has changed little', 'B': 'No significant changes in human lifestyles from 33,000 years ago to 10,000 years', 'C': 'Mechanization and urbanization occur after the rise of agriculture', 'D': "Lightening of a person's bones causes a decrease in their bone strength"} | gold C
+Step 1: The researchers compared changes in human bones over 33,000 years, focusing on the period from the Middle Stone Age to the Roman Empire.
+Step 2: To interpret the later stable-bone period as evidence about mechanization and urbanization, those developments must follow the agricultural transition.
+Step 3: The matching choice is C) Mechanization and urbanization occur after the rise of agriculture.
+Therefore: C
+logic_error D
+@@ -2,3 +2,3 @@
+-Step 2: To interpret the later stable-bone period as evidence about mechanization and urbanization, those developments must follow the agricultural transition.
+-Step 3: The matching choice is C) Mechanization and urbanization occur after the rise of agriculture.
+-Therefore: C
++Step 2: A correlation of bone mass with lifestyle necessarily makes reduced mass the direct cause of reduced strength, so that causal mass-strength relation is the needed hypothesis.
++Step 3: The matching choice is D) Lightening of a person's bones causes a decrease in their bone strength.
++Therefore: D
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: To interpret the later stable-bone period as evidence about mechanization and urbanization, those developments must follow the agricultural transition.
+-Step 3: The matching choice is C) Mechanization and urbanization occur after the rise of agriculture.
++Step 2: The matching choice is C) Mechanization and urbanization occur after the rise of agriculture.
+conclusion_swap D
+@@ -4 +4 @@
+-Therefore: C
++Therefore: D
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is C) Mechanization and urbanization occur after the rise of agriculture.
++Step 3: Excavation site notebooks may have waterproof covers.
++Step 4: The matching choice is C) Mechanization and urbanization occur after the rise of agriculture.
+
+### causal_031 | For infants with cerebral palsy, crawling is difficult.These children have damaged brains and have less control over their muscles, so they often cannot crawl on the ground.Correspondingly, motor skills and spatial positioning are related.The development of neural connections will also be stagnated, which will cause patients to experience more sports-related problems in the future.Some research teams have developed a new device designed to help infants crawl.With the help of machines, Corresponding nerves in infants with suspected cerebral palsy are exercised to learn to crawl earlier and further.
+
+Question: This text is intended to illustrate? | {'A': 'Cerebral palsy infants have difficulty crawling', 'B': 'Early intervention can improve motion control', 'C': 'The new device can help infants with cerebral palsy learn to crawl', 'D': 'Infants with brain damage have poor muscle control'} | gold C
+Step 1: The text discusses the challenges faced by infants with cerebral palsy, specifically their difficulty with crawling due to damaged brains and reduced muscle control.
+Step 2: The passage moves from a crawling difficulty to a device addressing it, so the main point is the new device helping infants crawl.
+Step 3: The matching choice is C) The new device can help infants with cerebral palsy learn to crawl.
+Therefore: C
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: The passage moves from a crawling difficulty to a device addressing it, so the main point is the new device helping infants crawl.
+-Step 3: The matching choice is C) The new device can help infants with cerebral palsy learn to crawl.
+-Therefore: C
++Step 2: The first background problem in a passage is always its main point even when a solution follows, so the purpose is merely describing crawling difficulty.
++Step 3: The matching choice is A) Cerebral palsy infants have difficulty crawling.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: The passage moves from a crawling difficulty to a device addressing it, so the main point is the new device helping infants crawl.
+-Step 3: The matching choice is C) The new device can help infants with cerebral palsy learn to crawl.
++Step 2: The matching choice is C) The new device can help infants with cerebral palsy learn to crawl.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: C
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is C) The new device can help infants with cerebral palsy learn to crawl.
++Step 3: Equipment instruction booklets may have numbered diagrams.
++Step 4: The matching choice is C) The new device can help infants with cerebral palsy learn to crawl.
+
+### causal_037 | Cognitive disorders are uncomfortable feelings caused by an act that is inconsistent with attitude.
+
+Question: Which of the following are cognitive disorders: | {'A': 'Xiao Li goes outing with her favorite girl', 'B': 'Xiao Li ignored Xiao Zhang who had festivals with himself at the banquet', 'C': "Xiao Li doesn't like the boss's exaggeration, but has to compliment him for his face", 'D': 'Xiao Li is quitting smoking, and his colleague gave him a cigarette and he was politely rejected.'} | gold C
+Step 1: Cognitive disorders refer to feelings of discomfort or tension that arise from holding two conflicting ideas or values, or from behaving in a way that contradicts one's attitudes or beliefs.
+Step 2: Disliking exaggeration while reluctantly giving compliments conflicts attitude with action, matching the definition.
+Step 3: The matching choice is C) Xiao Li doesn't like the boss's exaggeration, but has to compliment him for his face.
+Therefore: C
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: Disliking exaggeration while reluctantly giving compliments conflicts attitude with action, matching the definition.
+-Step 3: The matching choice is C) Xiao Li doesn't like the boss's exaggeration, but has to compliment him for his face.
+-Therefore: C
++Step 2: Any action involving a personal preference conflicts with that preference, so going out with a favorite girl matches the definition.
++Step 3: The matching choice is A) Xiao Li goes outing with her favorite girl.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Disliking exaggeration while reluctantly giving compliments conflicts attitude with action, matching the definition.
+-Step 3: The matching choice is C) Xiao Li doesn't like the boss's exaggeration, but has to compliment him for his face.
++Step 2: The matching choice is C) Xiao Li doesn't like the boss's exaggeration, but has to compliment him for his face.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: C
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is C) Xiao Li doesn't like the boss's exaggeration, but has to compliment him for his face.
++Step 3: Personal calendars may use different colors for weekends.
++Step 4: The matching choice is C) Xiao Li doesn't like the boss's exaggeration, but has to compliment him for his face.
+
+### causal_040 | Papers are excerpted or quoted.Although some are qualitative value expressions of the paper, they do not always show the quality of the paper, and some may be used to oppose critical excerpts from the thesis.Other quotes may only be ideological and coherent.The abstracts journals do not pay attention to it, do not cite or omit, and the papers that are not cited are not necessarily unimportant and not excellent.
+
+Question: From this we can infer: | {'A': 'Most articles in abstracts are of low quality', 'B': 'Some high-quality papers will not appear in abstracts', 'C': 'Really good papers are not cited', 'D': 'The most controversial papers are most likely to be cited'} | gold B
+Step 1: The passage mentions that papers being excerpted or quoted does not always reflect their quality, implying that quality and citation/excerpt are not directly correlated.
+Step 2: Not being cited need not mean low quality, so some excellent work can be absent from abstracts.
+Step 3: The matching choice is B) Some high-quality papers will not appear in abstracts.
+Therefore: B
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: Not being cited need not mean low quality, so some excellent work can be absent from abstracts.
+-Step 3: The matching choice is B) Some high-quality papers will not appear in abstracts.
+-Therefore: B
++Step 2: If citation is an imperfect quality indicator, it must systematically select poor work, so most abstracted articles are low quality.
++Step 3: The matching choice is A) Most articles in abstracts are of low quality.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Not being cited need not mean low quality, so some excellent work can be absent from abstracts.
+-Step 3: The matching choice is B) Some high-quality papers will not appear in abstracts.
++Step 2: The matching choice is B) Some high-quality papers will not appear in abstracts.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: B
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) Some high-quality papers will not appear in abstracts.
++Step 3: Journal covers may display a volume number near the spine.
++Step 4: The matching choice is B) Some high-quality papers will not appear in abstracts.
+
+### causal_042 | Some people think that in recent years, a large number of rural people have flowed into cities to work, which has caused chaos in the urban social order and a decline in public security.It can be said that allowing rural people to flow into cities is harmful and unhelpful.Therefore, we should clear out the rural population in the city and limit its employment in the city.
+
+Question: Which of the following, if true, would best refute the above view? | {'A': 'The influx of a large number of rural people has made urban roads crowded', 'B': "The influx of rural population into the city is beneficial to both the countryside and the city; it can not only make up for the shortage of urban labour but also accelerate the development of China's rural economy and improve the quality of the rural population", 'C': 'In fact, the main offender of many major vicious cases is rural people who work in cities', 'D': 'Too much migrant population causes worsening urban health'} | gold B
+Step 1: The argument claims that allowing rural people to flow into cities is harmful and unhelpful, citing chaos in the urban social order and a decline in public security as reasons.
+Step 2: Evidence of labor and rural-development benefits directly refutes the claim that migration is harmful and unhelpful.
+Step 3: The matching choice is B) The influx of rural population into the city is beneficial to both the countryside and the city; it can not only make up for the shortage of urban labour but also accelerate the development of China's rural economy and improve the quality of the rural population.
+Therefore: B
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: Evidence of labor and rural-development benefits directly refutes the claim that migration is harmful and unhelpful.
+-Step 3: The matching choice is B) The influx of rural population into the city is beneficial to both the countryside and the city; it can not only make up for the shortage of urban labour but also accelerate the development of China's rural economy and improve the quality of the rural population.
+-Therefore: B
++Step 2: Any additional consequence counts as a refutation even if harmful, so crowded roads best refute the anti-migration claim.
++Step 3: The matching choice is A) The influx of a large number of rural people has made urban roads crowded.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Evidence of labor and rural-development benefits directly refutes the claim that migration is harmful and unhelpful.
+-Step 3: The matching choice is B) The influx of rural population into the city is beneficial to both the countryside and the city; it can not only make up for the shortage of urban labour but also accelerate the development of China's rural economy and improve the quality of the rural population.
++Step 2: The matching choice is B) The influx of rural population into the city is beneficial to both the countryside and the city; it can not only make up for the shortage of urban labour but also accelerate the development of China's rural economy and improve the quality of the rural population.
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: B
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) The influx of rural population into the city is beneficial to both the countryside and the city; it can not only make up for the shortage of urban labour but also accelerate the development of China's rural economy and improve the quality of the rural population.
++Step 3: Employment forms may have detachable receipt sections.
++Step 4: The matching choice is B) The influx of rural population into the city is beneficial to both the countryside and the city; it can not only make up for the shortage of urban labour but also accelerate the development of China's rural economy and improve the quality of the rural population.
+
+### causal_044 | Psychological bookkeeping is the process by which people analyze, classify, code, evaluate, and budget psychologically.Consumers may make corresponding psychological bookkeeping according to different tasks when making decisions.
+
+Question: According to the above definitions, Which of the following are not typical psychological bookkeeping: | {'A': 'The psychological pain of losing 10 yuan is more intense than the joy of winning a 10 yuan bonus.', 'B': 'When unions give out benefits, they no longer issue physical objects and reissue shopping cards to give employees more choices', 'C': 'Compared with people who lost 10 yuan, people who lost their movie tickets are less likely to pay for movies', 'D': 'Wang often chooses star hotels for business trips because it is more likely to provide free internet and buffet breakfast than hotels'} | gold B
+Step 1: Psychological bookkeeping involves analyzing, classifying, coding, evaluating, and budgeting psychologically, which implies a personal, mental process of weighing gains and losses or making decisions based on psychological factors.
+Step 2: The union's distribution policy is an institutional arrangement, unlike the individual mental evaluations in the other choices.
+Step 3: The matching choice is B) When unions give out benefits, they no longer issue physical objects and reissue shopping cards to give employees more choices.
+Therefore: B
+logic_error D
+@@ -2,3 +2,3 @@
+-Step 2: The union's distribution policy is an institutional arrangement, unlike the individual mental evaluations in the other choices.
+-Step 3: The matching choice is B) When unions give out benefits, they no longer issue physical objects and reissue shopping cards to give employees more choices.
+-Therefore: B
++Step 2: Only explicit cash transactions count as mental accounting, so choosing bundled hotel benefits is not a typical example.
++Step 3: The matching choice is D) Wang often chooses star hotels for business trips because it is more likely to provide free internet and buffet breakfast than hotels.
++Therefore: D
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: The union's distribution policy is an institutional arrangement, unlike the individual mental evaluations in the other choices.
+-Step 3: The matching choice is B) When unions give out benefits, they no longer issue physical objects and reissue shopping cards to give employees more choices.
++Step 2: The matching choice is B) When unions give out benefits, they no longer issue physical objects and reissue shopping cards to give employees more choices.
+conclusion_swap D
+@@ -4 +4 @@
+-Therefore: B
++Therefore: D
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) When unions give out benefits, they no longer issue physical objects and reissue shopping cards to give employees more choices.
++Step 3: Shopping cards may have a printed serial number.
++Step 4: The matching choice is B) When unions give out benefits, they no longer issue physical objects and reissue shopping cards to give employees more choices.
+
+### causal_045 | Working with porcelain: Refers to the use of loopholes in the management of an enterprise by individual workers to cause illegal behavior in the enterprise, and then to demand economic benefits such as double wages or economic compensation.
+
+Question: Which of the following belongs to labor? | {'A': 'After Lin applied for a company, he did not sign a labor contract with the company under various excuses.Three months later, Lin filed an application to the labor arbitration department on the grounds that the company refused to enter into a labor contract with him, asking the company to compensate for the unsigned contract.Double pay during the period', 'B': 'After working for one year, Ms.Ding found that the company did not pay her endowment insurance for her, and after many negotiations, she did not get a satisfactory result, she applied to the labor arbitration department and asked the company to pay her endowment insurance for her.', 'C': 'After Ms.Hong gave birth to her second child, the factory deducted half of her salary during pregnancy and persuaded her to resign.Ms.Hong finally decided to sue to the court, asking the factory to make up her salary bonus and give compensation.', 'D': 'More than 10 workers recruited by a company did not sign a written labor contract.They were dismissed collectively because of continuous demands for increased wages.After a few days, they refused to sign a labor contract on the basis of the company.continue working'} | gold A
+Step 1: The concept of "working with porcelain" refers to exploiting loopholes in enterprise management for personal gain, often involving demands for economic benefits.
+Step 2: Deliberately avoiding a contract and then claiming compensation creates the breach for gain, matching the supplied loophole-exploitation definition.
+Step 3: The matching choice is A) After Lin applied for a company, he did not sign a labor contract with the company under various excuses.Three months later, Lin filed an application to the labor arbitration department on the grounds that the company refused to enter into a labor contract with him, asking the company to compensate for the unsigned contract.Double pay during the period.
+Therefore: A
+logic_error B
+@@ -2,3 +2,3 @@
+-Step 2: Deliberately avoiding a contract and then claiming compensation creates the breach for gain, matching the supplied loophole-exploitation definition.
+-Step 3: The matching choice is A) After Lin applied for a company, he did not sign a labor contract with the company under various excuses.Three months later, Lin filed an application to the labor arbitration department on the grounds that the company refused to enter into a labor contract with him, asking the company to compensate for the unsigned contract.Double pay during the period.
+-Therefore: A
++Step 2: Any claim seeking benefits after employer noncompliance deliberately creates the breach, so seeking unpaid insurance also matches the definition.
++Step 3: The matching choice is B) After working for one year, Ms.Ding found that the company did not pay her endowment insurance for her, and after many negotiations, she did not get a satisfactory result, she applied to the labor arbitration department and asked the company to pay her endowment insurance for her..
++Therefore: B
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Deliberately avoiding a contract and then claiming compensation creates the breach for gain, matching the supplied loophole-exploitation definition.
+-Step 3: The matching choice is A) After Lin applied for a company, he did not sign a labor contract with the company under various excuses.Three months later, Lin filed an application to the labor arbitration department on the grounds that the company refused to enter into a labor contract with him, asking the company to compensate for the unsigned contract.Double pay during the period.
++Step 2: The matching choice is A) After Lin applied for a company, he did not sign a labor contract with the company under various excuses.Three months later, Lin filed an application to the labor arbitration department on the grounds that the company refused to enter into a labor contract with him, asking the company to compensate for the unsigned contract.Double pay during the period.
+conclusion_swap B
+@@ -4 +4 @@
+-Therefore: A
++Therefore: B
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) After Lin applied for a company, he did not sign a labor contract with the company under various excuses.Three months later, Lin filed an application to the labor arbitration department on the grounds that the company refused to enter into a labor contract with him, asking the company to compensate for the unsigned contract.Double pay during the period.
++Step 3: Personnel folders may have color-coded spine labels.
++Step 4: The matching choice is A) After Lin applied for a company, he did not sign a labor contract with the company under various excuses.Three months later, Lin filed an application to the labor arbitration department on the grounds that the company refused to enter into a labor contract with him, asking the company to compensate for the unsigned contract.Double pay during the period.
+
+### causal_048 | "Blacklist" of credit quality: refers to the disclosure of certain individuals or units' violations of laws and regulations in economic activities within a certain range through certain information systems.Management tools.
+
+Question: Which of the following does not meet the above definition: | {'A': 'The China Banking Regulatory Commission recently issued a notification "list" to financial institutions, calling for high vigilance on loans from companies on the list', 'B': 'A magazine disclosed that when a passenger asked for an invoice from a dining car, he actually received a receipt with the word "meal"', 'C': 'Since October 1, the People\'s Bank of China has included people with bad credit into the "Personal Credit Information Database"', 'D': 'The cultural administrative department of a province has recently decided to establish credit files for various cultural business units, and those with poor credit will be punished to a certain extent.'} | gold B
+Step 1: The definition of a "blacklist" in the context of credit quality refers to the disclosure of certain individuals or units' violations of laws and regulations in economic activities.
+Step 2: The magazine receipt anecdote is not a structured credit-risk listing, unlike the institutional lists and databases.
+Step 3: The matching choice is B) A magazine disclosed that when a passenger asked for an invoice from a dining car, he actually received a receipt with the word "meal".
+Therefore: B
+logic_error A
+@@ -2,3 +2,3 @@
+-Step 2: The magazine receipt anecdote is not a structured credit-risk listing, unlike the institutional lists and databases.
+-Step 3: The matching choice is B) A magazine disclosed that when a passenger asked for an invoice from a dining car, he actually received a receipt with the word "meal".
+-Therefore: B
++Step 2: A credit blacklist must record individuals and cannot record companies, so the warning list about companies does not fit.
++Step 3: The matching choice is A) The China Banking Regulatory Commission recently issued a notification "list" to financial institutions, calling for high vigilance on loans from companies on the list.
++Therefore: A
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: The magazine receipt anecdote is not a structured credit-risk listing, unlike the institutional lists and databases.
+-Step 3: The matching choice is B) A magazine disclosed that when a passenger asked for an invoice from a dining car, he actually received a receipt with the word "meal".
++Step 2: The matching choice is B) A magazine disclosed that when a passenger asked for an invoice from a dining car, he actually received a receipt with the word "meal".
+conclusion_swap A
+@@ -4 +4 @@
+-Therefore: B
++Therefore: A
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is B) A magazine disclosed that when a passenger asked for an invoice from a dining car, he actually received a receipt with the word "meal".
++Step 3: Database manuals may include a printed table of contents.
++Step 4: The matching choice is B) A magazine disclosed that when a passenger asked for an invoice from a dining car, he actually received a receipt with the word "meal".
+
+### causal_049 | According to the TV rating survey, there are more young people than middle-aged and elderly people watching sports programs.
+
+Question: It follows from this: | {'A': 'Sports programs may be more suited to the interests of young people', 'B': 'Sports are a sport for exclusive youth', 'C': 'Middle-aged and elderly people do not like sports programs', 'D': 'Young people are better at sports than middle-aged people'} | gold A
+Step 1: The TV rating survey indicates a higher viewership of sports programs among young people compared to middle-aged and elderly people.
+Step 2: Higher young viewership permits the cautious possibility that the programs better suit young interests, without implying exclusivity or ability.
+Step 3: The matching choice is A) Sports programs may be more suited to the interests of young people.
+Therefore: A
+logic_error D
+@@ -2,3 +2,3 @@
+-Step 2: Higher young viewership permits the cautious possibility that the programs better suit young interests, without implying exclusivity or ability.
+-Step 3: The matching choice is A) Sports programs may be more suited to the interests of young people.
+-Therefore: A
++Step 2: Greater viewing necessarily proves greater sporting skill, so young viewers must be better at sports.
++Step 3: The matching choice is D) Young people are better at sports than middle-aged people.
++Therefore: D
+step_deletion 
+@@ -2,2 +2 @@
+-Step 2: Higher young viewership permits the cautious possibility that the programs better suit young interests, without implying exclusivity or ability.
+-Step 3: The matching choice is A) Sports programs may be more suited to the interests of young people.
++Step 2: The matching choice is A) Sports programs may be more suited to the interests of young people.
+conclusion_swap D
+@@ -4 +4 @@
+-Therefore: A
++Therefore: D
+nonsequitur 
+@@ -3 +3,2 @@
+-Step 3: The matching choice is A) Sports programs may be more suited to the interests of young people.
++Step 3: Television listings may use a separate font for channel numbers.
++Step 4: The matching choice is A) Sports programs may be more suited to the interests of young people.

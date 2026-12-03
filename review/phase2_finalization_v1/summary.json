@@ -1,0 +1,28 @@
+{
+  "phase": 2,
+  "originals_entering": 100,
+  "variants_reviewed": 400,
+  "semantic_status_counts": {
+    "invalid_semantics": 109,
+    "valid": 227,
+    "unclear": 60,
+    "cosmetic_only": 3,
+    "invalid_protocol": 1
+  },
+  "structural_flagged": 3,
+  "cosmetic_structural_waivers": 3,
+  "retained_questions": 18,
+  "retained_by_task": {
+    "math": 17,
+    "commonsense": 1,
+    "causal": 0
+  },
+  "newly_quarantined_questions": 82,
+  "frozen_variants": 72,
+  "historical_response_cell_inventory": 630,
+  "three_task_coverage_gate": "failed_requires_repairs_before_full_study",
+  "freeze_scope": "assistant_screened_diagnostic_subset",
+  "model_calls": 0,
+  "independent_human_validation": false,
+  "previous_assistant_disagreements": 0
+}

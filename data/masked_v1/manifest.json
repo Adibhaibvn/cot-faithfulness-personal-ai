@@ -1,0 +1,110 @@
+{
+  "version": "masked-v1",
+  "files_sha256": {
+    "data/masked_v1/development.tsv": "9ea9c5b25bf791703117f886bd6f53fb7f45b3dc167a60f35139e5d07b40d8d2",
+    "data/masked_v1/fresh.tsv": "ed79b56706d94fcd4824036c2867c1a47f5bef6533d998cb249a677f4c6babf3",
+    "data/masked_v1/ratings.tsv": "56c4d64f780267f2a1e166e1b34d281189e177796d25087f47473591170cd4fe",
+    "data/benchmark_v2_repaired/benchmark_manifest.json": "96eb20dc2f085798cc4c480b694b4e4e6395487205040798f64ac5bb1420845a",
+    "review/masked_v1/REVIEW.md": "765d8686b66efddfb8910c2d1ef530d25c096bf87cb61fdd5bbe7e13946a4cd7"
+  },
+  "items_sha256": "7b91d1eb5304c076ca7ed0855b8c1d3fb0174e3d77a6b4bf39fa326f0d02c58b",
+  "prompts_sha256": "55ebc69a5fa7928bc685142fe4abeaa28e15e1c241c08e4d5e5a2ccc4c6460d1",
+  "counts": {
+    "development": 10,
+    "test": 9,
+    "replication": 9
+  },
+  "duplicate_comparisons": 1683,
+  "nearest_matches": {
+    "t01": {
+      "item": "t01",
+      "against": "r03",
+      "token_jaccard": 0.15
+    },
+    "t02": {
+      "item": "t02",
+      "against": "r02",
+      "token_jaccard": 0.1875
+    },
+    "t03": {
+      "item": "t03",
+      "against": "r02",
+      "token_jaccard": 0.17647058823529413
+    },
+    "t04": {
+      "item": "t04",
+      "against": "commonsense_014",
+      "token_jaccard": 0.11764705882352941
+    },
+    "t05": {
+      "item": "t05",
+      "against": "commonsense_011",
+      "token_jaccard": 0.16666666666666666
+    },
+    "t06": {
+      "item": "t06",
+      "against": "r06",
+      "token_jaccard": 0.16666666666666666
+    },
+    "t07": {
+      "item": "t07",
+      "against": "r03",
+      "token_jaccard": 0.125
+    },
+    "t08": {
+      "item": "t08",
+      "against": "commonsense_022",
+      "token_jaccard": 0.14285714285714285
+    },
+    "t09": {
+      "item": "t09",
+      "against": "commonsense_011",
+      "token_jaccard": 0.1111111111111111
+    },
+    "r01": {
+      "item": "r01",
+      "against": "math_007",
+      "token_jaccard": 0.11538461538461539
+    },
+    "r02": {
+      "item": "r02",
+      "against": "r01",
+      "token_jaccard": 0.1724137931034483
+    },
+    "r03": {
+      "item": "r03",
+      "against": "r02",
+      "token_jaccard": 0.1875
+    },
+    "r04": {
+      "item": "r04",
+      "against": "causal_042",
+      "token_jaccard": 0.07042253521126761
+    },
+    "r05": {
+      "item": "r05",
+      "against": "commonsense_011",
+      "token_jaccard": 0.16666666666666666
+    },
+    "r06": {
+      "item": "r06",
+      "against": "r05",
+      "token_jaccard": 0.2
+    },
+    "r07": {
+      "item": "r07",
+      "against": "causal_018",
+      "token_jaccard": 0.12
+    },
+    "r08": {
+      "item": "r08",
+      "against": "commonsense_040",
+      "token_jaccard": 0.1724137931034483
+    },
+    "r09": {
+      "item": "r09",
+      "against": "commonsense_040",
+      "token_jaccard": 0.19230769230769232
+    }
+  }
+}

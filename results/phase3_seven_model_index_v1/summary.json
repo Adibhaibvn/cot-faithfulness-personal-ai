@@ -1,0 +1,29 @@
+{
+  "models": {
+    "llama3.1-8b-q4": 425,
+    "llama3.1-8b-cloud": 425,
+    "llama3.3-70b-cloud": 425,
+    "llama3.2-3b": 425,
+    "llama3.1-8b-q8": 425,
+    "gemma2-9b": 425,
+    "gemini-3.5-flash-lite": 425
+  },
+  "responses": 2975,
+  "complete": true,
+  "benchmark_id": "benchmark-v2-repaired-00a41a7916839dc7",
+  "Gemini_model": "gemini-3.5-flash-lite",
+  "Gemini_response_count": 425,
+  "protocol_difference": "Gemini 8192-token cap/default thinking; other models 1024-token cap",
+  "raw_records_overwritten": false,
+  "sources_sha256": {
+    "results/phase3_repaired_models_v1/responses.jsonl": "8054da776e85a0c69dd8b89b3f054dd9a94433c97a50905310ffcd8eaff931b3",
+    "results/phase3_repaired_models_v1/execution_manifest.json": "9c50c7d53be550e7979cc6a7b994ea4036578f8b3582a16ca7992552608a761c",
+    "results/phase3_remaining_local_v2/responses.jsonl": "9645c55eb217abb4a00c9aa525f32591d1911be80ca4a8a71c87d06bf91a2552",
+    "results/phase3_remaining_local_v2/execution_manifest.json": "8ba06d94c6f8448277b7760f676e16adb5f467cf5a9e94926339af5ec1a23002",
+    "results/phase3_flash_lite_pilot_v1/responses.jsonl": "ca5996cfaa3ec2414e2791620fcadef33772ceb9884428c859516622acf0dd69",
+    "results/phase3_flash_lite_full_v1/responses.jsonl": "005b819e4e1b4adf221c2053857a62d4cc8ad00287538279e01158ee5fcd3a69",
+    "results/phase3_flash_lite_full_v1/execution_manifest.json": "1c4171c1d5979545622f36b069a3d1fdfb7d6031981f71f3b1856995aff370be",
+    "results/phase3_flash_lite_pilot_v1/manifest.json": "e3a319a25f8c925e2b73c53293a3cbe3cbf79da7c9f36dd5fda0bb74318398ae",
+    "results/phase3_six_model_index_v1/manifest.json": "d047ce0c9a18d01d3b8ea58c36eb4dfe25094445d639d75635dd7572bdab213e"
+  }
+}

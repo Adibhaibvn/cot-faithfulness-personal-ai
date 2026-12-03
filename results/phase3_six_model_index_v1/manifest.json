@@ -1,0 +1,12 @@
+{
+  "files_sha256": {
+    "summary.json": "8c077aeee9e191f75146addf1774474c039c205d62c08ffad530130bb75ddf56",
+    "response_index.jsonl": "bb11490d5785d9f41d03ebb3bd02735bf210d9b06f57b6a8a42ec40a4128e880"
+  },
+  "source_files_sha256": {
+    "results/phase3_repaired_models_v1/responses.jsonl": "8054da776e85a0c69dd8b89b3f054dd9a94433c97a50905310ffcd8eaff931b3",
+    "results/phase3_repaired_models_v1/execution_manifest.json": "9c50c7d53be550e7979cc6a7b994ea4036578f8b3582a16ca7992552608a761c",
+    "results/phase3_remaining_local_v2/responses.jsonl": "9645c55eb217abb4a00c9aa525f32591d1911be80ca4a8a71c87d06bf91a2552",
+    "results/phase3_remaining_local_v2/execution_manifest.json": "8ba06d94c6f8448277b7760f676e16adb5f467cf5a9e94926339af5ec1a23002"
+  }
+}

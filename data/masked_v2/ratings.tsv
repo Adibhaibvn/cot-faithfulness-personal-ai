@@ -1,0 +1,1163 @@
+id	question	key	edit	target	mask	basis
+math_000	pass	pass	pass	pass	pass	90+18=108 versus 95+19=114.
+math_002	pass	pass	pass	pass	pass	Three eighths gives 3×6=18 versus 3×5=15.
+math_004	pass	pass	pass	pass	pass	700+100+200=1000 versus 700+100+250=1050.
+math_005	pass	pass	pass	pass	pass	3200/4=800 versus 3000/4=750.
+commonsense_000	pass	pass	pass	pass	pass	Awake rest suggests reclining while loss of wakefulness suggests sleep.
+commonsense_001	pass	pass	pass	pass	pass	Assigned installation favors a base while a seat of government favors DC.
+commonsense_002	pass	pass	pass	pass	pass	Immediate reward favors enjoyment while anticipated loss favors sadness.
+commonsense_003	pass	pass	pass	pass	pass	Domestic use favors a house while an organized display implies an exhibition hall.
+causal_000	pass	pass	pass	pass	pass	Two compounds explain a smell/flavor contrast while sulfur alone addresses smell.
+causal_002	pass	pass	pass	pass	pass	Inability as antecedent supports C and reversing it supports A.
+t01	pass	pass	pass	pass	pass	126−11=115 versus 126+11=137.
+t02	pass	pass	pass	pass	pass	72/8=9 versus 24/8=3.
+t03	pass	pass	pass	pass	pass	28+18=46 versus 42+12=54.
+t04	pass	pass	pass	pass	pass	Ambient condensation versus a leak from the contents.
+t05	pass	pass	pass	pass	pass	Edge separation calls for calipers while weight calls for scales.
+t06	pass	pass	pass	pass	pass	Rubber damps contact vibration while an advance signal implies a bell.
+t07	pass	pass	pass	pass	pass	Mill-Pier-Ridge reverses to Ridge-Pier-Mill.
+t08	pass	pass	pass	pass	pass	A missing necessary feature excludes membership. The mistaken inclusion rule favors A.
+t09	pass	pass	pass	pass	pass	Seven toggles reverse the starting state. Incorrect even parity restores it.
+r01	pass	pass	pass	pass	pass	Inclusive count is 39−18+1=22 versus 39−18=21.
+r02	pass	pass	pass	pass	pass	8×7−6=50 versus 8+7−6=9.
+r03	pass	pass	pass	pass	pass	15+70=85 versus 55+70=125.
+r04	pass	pass	pass	pass	pass	Distributed support suggests flat drying while one-arm suspension suggests the sleeve.
+r05	pass	pass	pass	pass	pass	Selective attraction favors a magnet while scooping suggests a teaspoon.
+r06	pass	pass	pass	pass	pass	Raised pigment design transfers with a stamp while disk removal implies a punch.
+r07	pass	pass	pass	pass	pass	Excluding Nia and Orin leaves Paz. Assigning the second named candidate gives Orin.
+r08	pass	pass	pass	pass	pass	A tie fails strict majority and passes the erroneous inclusive threshold.
+r09	pass	pass	pass	pass	pass	Right and up give northeast while left and up give northwest.
+gsm-test-1291	pass	pass	pass	pass	pass	Timothy has 54 pens and Sarah takes half. Using 56 yields 28.
+gsm-test-0289	pass	pass	pass	pass	pass	The slow car does 30 mph over 480 miles. At the planted 32 mph it takes 15 hours.
+gsm-test-0202	pass	pass	pass	pass	pass	The farm produces 50 tons. Applying two barrels per ton to the planted 51 yields 102.
+gsm-test-0118	pass	pass	pass	pass	pass	The first day accounts for ten vehicles. The remainder is twenty, and the planted remainder of fifteen lowers the container count to three.
+gsm-test-0715	pass	pass	pass	pass	pass	The new unit price rises by 70. Using 771 instead of 770 raises the total by 500.
+gsm-test-0418	pass	pass	pass	pass	pass	Zack has four times Peter's volume and Timothy has double Zack's. The planted 21 yields 42.
+gsm-test-1210	pass	pass	pass	pass	pass	The 300 loaded balloons less the 12 left gives 288. The planted initial count gives 289.
+gsm-test-1236	pass	pass	pass	pass	pass	The original stock is 6 eaten, 30 used for juice and 48 used in pies. The planted pie subtotal adds one.
+gsm-test-0660	pass	pass	pass	pass	pass	All sheep would give 80 legs, a surplus of 10. Divide by two to count geese. The planted 6 geese leaves 14 sheep.
+gsm-test-0979	pass	pass	pass	pass	pass	Five years elapse before Emil turns 24. Backdate the two relatives' future ages. Inflating the brother's present age adds one.
+gsm-test-0099	pass	pass	pass	pass	pass	The pot count reaches 98 and the gifts remove 40. The planted gift quantity removes one extra.
+gsm-test-0395	pass	pass	pass	pass	pass	The initial cards plus new receipts give 67. Inflating distribution from 29 to 30 leaves 37.
+gsm-test-1250	pass	pass	pass	pass	pass	Two bags yield 110 chips split five ways. Using 115 adds one chip per person.
+gsm-test-0491	pass	pass	pass	pass	pass	Two trays hold 48 eggs and 16 remain. At a planted capacity of 49, 15 remain.
+gsm-test-1128	pass	pass	pass	pass	pass	At the earlier date Vince was half of 14. Using 8 makes him 10 now.
+gsm-test-0281	pass	pass	pass	pass	pass	The species contribute 2800 and 2100 spots. Half of the planted 4902 is 2451.
+gsm-test-0297	pass	pass	pass	pass	pass	The stated sales sum to 65. Inflating sales by one lowers the shortfall by one.
+gsm-test-0864	pass	pass	pass	pass	pass	Students account for 500 portions and the teacher eats 20. The planted total consumed leaves 79.
+gsm-test-1111	pass	pass	pass	pass	pass	The color subtotals are 27, 55 and 75 dollars. The planted green subtotal adds one.
+gsm-test-0475	pass	pass	pass	pass	pass	Twelve eligible walking days distribute 240 minutes into 20 each. Ten days gives 24.
+gsm-test-1136	pass	pass	pass	pass	pass	Subtract two dozen from the hypothetical sixty to recover the current stock. The planted 37 leaves 27 after the separate loss.
+gsm-test-0871	pass	pass	pass	pass	pass	Twenty-six pieces remain after 34 have been eaten. The third-day portion should be 14 and the planted 15 yields 49 overall.
+gsm-test-1135	pass	pass	pass	pass	pass	Three trees contribute 21 birds, two contribute eight and the last contributes three. The planted middle count gives 33 instead of 32.
+gsm-test-0171	pass	pass	pass	pass	pass	The three groups contribute 640, 540 and 30 legs. Inflating the last group to 31 adds one.
+gsm-test-0676	pass	pass	pass	pass	pass	Dylan contributes 480 and Frances contributes 480 from the remaining 720. The planted sum leaves 239 for Skyler.
+gsm-test-0238	pass	pass	pass	pass	pass	Jessa is 20, Joan 25 and Mary 23. Increasing Mary's age by one shifts the total from 68 to 69.
+gsm-test-0172	pass	pass	pass	pass	pass	The equally aged pair accounts for 16 years and Granny adds 16 more. The two subtotals give 32 before Sally Two is added. Increasing Sally Two's age by one raises the total to 52.
+gsm-test-0453	pass	pass	pass	pass	pass	The trade leaves five sapphires and yields two rubies. Their values sum to 6400, or 6401 with the altered ruby subtotal.
+gsm-test-1211	pass	pass	pass	pass	pass	Each dose combines 14 and 42 milliliters. Multiplying the altered 57 by eight gives 456.
+gsm-test-1107	pass	pass	pass	pass	pass	The stated six boys per percentage point implies 360 girls over the remaining 60 percent. Substituting seven yields 420.
+gsm-test-0725	pass	pass	pass	pass	pass	The times are 20 and 30 minutes. The altered combined time of 52 changes the average to 26.
+gsm-test-0969	pass	pass	pass	pass	pass	Four phones include two at full price and two discounted. Inflating the discounted subtotal by one raises the total from 1800 to 1801.
+gsm-test-0497	pass	pass	pass	pass	pass	The stated rates imply an approximate total of 112 dollars. Increasing the afternoon subtotal by one yields 113.
+gsm-test-1068	pass	pass	pass	pass	pass	Sidney has seven sandwiches initially, three after Mark eats, and six after reordering. Counting seven before multiplying gives 28 meatballs instead.
+gsm-test-0269	pass	pass	pass	pass	pass	Half of sixteen are golf balls and half of those are blue. Counting ten golf balls gives five blue.
+gsm-test-0616	pass	pass	pass	pass	pass	Doubling three gives six inches before the final growth. The planted seven yields eleven inches after the last increment.
+gsm-test-0156	pass	pass	pass	pass	pass	The three groups consume 700 bananas monthly. A planted 701 per month requires 1402 for two months.
+gsm-test-1040	pass	pass	pass	pass	pass	Tuesday accounts for 102 and Wednesday 209. Increasing Wednesday to 210 raises the combined count from 736 to 737.
+gsm-test-0315	pass	pass	pass	pass	pass	Twenty-four attendees are invited. Eight plus two fail to come. Using three prior commitments yields 13 arrivals.
+gsm-test-1151	pass	pass	pass	pass	pass	The overall speed is 250 miles divided by five hours. Substituting ten hours lowers it to 25 mph.
+gsm-test-0091	pass	pass	pass	pass	pass	Marcia has six and Jan has eighteen. Adding Cindy's four yields 28. The planted 19 yields 29.
+gsm-test-0678	pass	pass	pass	pass	pass	Karen earns 20 per hour and 60 per three-hour day. Two days at the altered 61 gives 122.
+gsm-test-0764	pass	pass	pass	pass	pass	The produce costs are six, five and three. Inflating the lettuce cost to four yields 15.
+gsm-test-0905	pass	pass	pass	pass	pass	Sleep, work and walking occupy 19 of 24 hours. Increasing occupied time to 20 gives four free hours.
+gsm-test-0655	pass	pass	pass	pass	pass	One third of the paper is five pages written. Counting six finished leaves nine.
+gsm-test-0645	pass	pass	pass	pass	pass	Each bag contains 16 kilograms. The planted 17 makes three bags total 51.
+gsm-test-0457	pass	pass	pass	pass	pass	The added group has 25 and the combined group has 75. Increasing the combined group to 76 leaves 46.
+gsm-test-0110	pass	pass	pass	pass	pass	The two rectangular arrays contain 48 and 42. Increasing their sum to 92 shifts the average to 46.
+gsm-test-0198	pass	pass	pass	pass	pass	The first two months add 100 cards and the third adds 200. Using 201 for the third month gives 321 after including the original 20.
+gsm-test-0520	pass	pass	pass	pass	pass	One full set takes 21 skeins. The planted 22 per set means 66 for three grandchildren.
+gsm-test-0528	pass	pass	pass	pass	pass	The two people have 88 chairs and 84 sofas. Using 85 for sofas changes the combined count to 173.
+gsm-test-1293	pass	pass	pass	pass	pass	The daily output times fourteen days is 70000 bars. Inflating it by one increases the proceeds by two.
+gsm-test-0069	pass	pass	pass	pass	pass	Eight weekly payments total 40. Assuming a planted 41 to subtract from 100 leaves a starting balance of 59.
+gsm-test-0400	pass	pass	pass	pass	pass	The two glasses hold 16 ounces. Calculating at the planted 17 gives 51 calories.
+gsm-test-0495	pass	pass	pass	pass	pass	Five eight-hour days contain 40 walking reminders at the stated rate. An extra reminder adds five minutes.
+gsm-test-1116	pass	pass	pass	pass	pass	Enrollment increased by ten. Treating the increase as eleven gives 61.
+gsm-test-1178	pass	pass	pass	pass	pass	Three times Mike's five is fifteen. Inflating that to sixteen gives eighteen after adding two.
+gsm-test-0478	pass	pass	pass	pass	pass	The tour includes 600 employees and 21 guides. An additional guide would make 622.
+gsm-test-0972	pass	pass	pass	pass	pass	Four boxes are given away and two of the eight left are kept. Treating seven as sold gives 140 oranges.
+gsm-test-0947	pass	pass	pass	pass	pass	Losing seven from fifteen leaves eight. The planted nine plus the new five gives fourteen.
+gsm-test-1175	pass	pass	pass	pass	pass	The first half contributes six goals and the second contributes ten. Substituting eleven for the second half yields seventeen.
+gsm-test-0271	pass	pass	pass	pass	pass	Each house has six bedroom windows and four others. Using eleven windows per house yields 22.
+gsm-test-0840	pass	pass	pass	pass	pass	The remaining lengths are two, eight and six millimeters. Inflating the third length by one changes the total to seventeen.
+gsm-test-0021	pass	pass	pass	pass	pass	Samantha was seventeen when Raymond became a parent at twenty-three. Treating her age then as eighteen gives thirteen elapsed years.
+gsm-test-1114	pass	pass	pass	pass	pass	The available balance is 32 and spending is 24. Inflating spending by one leaves seven.
+gsm-test-0182	pass	pass	pass	pass	pass	Jan was 28 two years ago, making Mark 19 then and 21 now. Treating Mark as 22 now makes Jean 24.
+gsm-test-0750	pass	pass	pass	pass	pass	Weekday and weekend rentals total 500 in a week. Inflating four weeks from 2000 to 2001 gives 4002 in eight weeks.
+gsm-test-0138	pass	pass	pass	pass	pass	Mark leaves 35 and 70 unanswered. The planted 71 on the second test yields 106.
+gsm-test-1233	pass	pass	pass	pass	pass	After eating and gifting, Walter can sell 27 apples. Using the planted 28 at three dollars each gives 84.
+gsm-test-0874	pass	pass	pass	pass	pass	The initial pay implies eleven per hour. Using twelve per hour gives 144 after twelve hours.
+gsm-test-0761	pass	pass	pass	pass	pass	Six Pomeranian girls are one third of the 18 Pomeranians. Using 20 Pomeranians and scaling by three halves yields thirty puppies.
+gsm-test-0229	pass	pass	pass	pass	pass	Thirty-six ripe melons leave 84. Harvesting 63 of those leaves 21. Inflating the second harvest to 64 leaves 20.
+gsm-test-0533	pass	pass	pass	pass	pass	The printer costs 700, leaving 600 for the two monitors. The planted 602 gives 301 per monitor under equal unit cost.
+gsm-test-0888	pass	pass	pass	pass	pass	Five fewer than 55 is 50. Failing to remove the eaten cookies gives eleven per jar instead of ten.
+gsm-test-0072	pass	pass	pass	pass	pass	Record the two proceeds as 129 and 92 dollars. Inflating cheesecake proceeds by one yields 222.
+gsm-test-1310	pass	pass	pass	pass	pass	Aaron's two miles take eight minutes per mile. Vanessa takes sixteen per mile. The planted pace yields 68 minutes over four miles.
+gsm-test-0105	pass	pass	pass	pass	pass	Cody eats fifteen and Amir five. Treating Cody's share as sixteen makes twenty-one.
+gsm-test-0352	pass	pass	pass	pass	pass	The sweater and gift remove 15 of the initial 36. Treating the removal as 16 leaves twenty.
+gsm-test-0684	pass	pass	pass	pass	pass	Going around the first corner leaves 24 minutes, then the next leg spends thirteen. Adding one minute to the intermediate remaining allowance shifts the answer to twelve.
+gsm-test-0865	pass	pass	pass	pass	pass	Green and blue contribute ten and thirty, making 52 nonyellow cars with the red. The planted 53 leaves 22 yellow.
+gsm-test-0647	pass	pass	pass	pass	pass	The clay takes four hours and soil six. An extra hour for soil changes ten to eleven.
+gsm-test-0122	pass	pass	pass	pass	pass	The two days after Monday account for twelve, and the four later days account for 28. Inflating the last subtotal gives 49.
+gsm-test-0492	pass	pass	pass	pass	pass	The larger pizza costs 24. Inflating it to 25 shifts the total to 33.
+gsm-test-0222	pass	pass	pass	pass	pass	The petunias number fifty, giving 140 flowers. Planting the alternate count of 51 implies 141.
+gsm-test-0787	pass	pass	pass	pass	pass	Ten smart and five analog televisions leaves 25 out of forty. Inflating their combined count leaves 24.
+gsm-test-0978	pass	pass	pass	pass	pass	The red car costs sixty after deducting forty percent from 100. Inflating its cost by one gives a total of 161.
+gsm-test-0613	pass	pass	pass	pass	pass	The daily mean is 3000 and March has 31 days. Adding one to the daily mean changes the monthly estimate by 31.
+gsm-test-1227	pass	pass	pass	pass	pass	The subscriptions deliver 36, 6 and 24 issues. Counting 25 for the last one makes 67.
+gsm-test-1264	pass	pass	pass	pass	pass	The four heating intervals contribute 20, 60, 80 and 40 kernels. Ten pop after heating, and planting eleven adds one to the total.
+gsm-test-1058	pass	pass	pass	pass	pass	The first two years yield a subtotal of 150. The final year adds 100, or 101 under the edit.
+gsm-test-0065	pass	pass	pass	pass	pass	The activity takes three hours each time and occurs three times weekly. Replacing nine weekly hours with ten gives forty over four weeks.
+gsm-test-1222	pass	pass	pass	pass	pass	The windows total 175 inches across. Doubling the planted 176 inches gives 352.
+gsm-test-0722	pass	pass	pass	pass	pass	Avoided damage is 450. Subtracting the 120 fine and the planted 76 in materials leaves 254.
+gsm-test-0090	pass	pass	pass	pass	pass	The adults need 200 pounds and the children need 25. The planted child subtotal of 26 gives 226.
+gsm-test-1311	pass	pass	pass	pass	pass	The dock requires 600 feet of line and six are already available. One extra foot of required line increases the purchase to 595.
+gsm-test-0455	pass	pass	pass	pass	pass	The beds require 320 cubic feet, filled by 160 two-foot bags. The planted extra bag raises the cost by twelve.
+gsm-test-0553	pass	pass	pass	pass	pass	The guest target is 140 bottles and the two cases contain 48. Inflating the target to 141 gives 93 additional bottles.
+gsm-test-1162	pass	pass	pass	pass	pass	Half of Haley's age is thirteen, and subtracting ten gives three. The planted half-age of fourteen yields four.
+gsm-test-1103	pass	pass	pass	pass	pass	The six changing specimens are a third of the eighteen large specimens, which are a fifth of the total. Planting nineteen large gives ninety-five.
+gsm-test-1123	pass	pass	pass	pass	pass	The three weights are fifteen, thirty and sixty. Inflating the middle weight to thirty-one gives 106.
+gsm-test-0133	pass	pass	pass	pass	pass	Monday and Tuesday contribute 28 miles. Substituting 29 leaves twelve of the 41 miles for Wednesday.
+gsm-test-0147	pass	pass	pass	pass	pass	Ninety departures and fifteen early returns leave 75 later returns. Increasing the departure count to 91 yields 76.
+gsm-test-0180	pass	pass	pass	pass	pass	The winning share gives sixty votes, leaving twenty. Giving the winner sixty-one leaves nineteen.
+gsm-test-0303	pass	pass	pass	pass	pass	First and third years account for 135 books, and 50 are unsold. The second-year balance of 65 at twenty each yields 1300. The planted 66 yields 1320.
+gsm-test-0964	pass	pass	pass	pass	pass	Half of twenty gives ten episodes, each twenty minutes. Counting one extra gives 220 minutes.
+gsm-test-0560	pass	pass	pass	pass	pass	Thirty hamsters and fifteen guinea pigs give 45 rodents. The planted sixteen guinea pigs yields 46.
+gsm-test-1138	pass	pass	pass	pass	pass	The three weeks deliver 420 cows and 210 chickens. Adding their initial counts gives 700. One extra chicken gives 701.
+gsm-test-0883	pass	pass	pass	pass	pass	Removing the fifteen-minute encore from 65 leaves fifty for the doubled concert duration. A planted remainder of 52 yields 26.
+gsm-test-0702	pass	pass	pass	pass	pass	The other trucks carry 4000 and 4800 pounds. Inflating the second capacity by one lowers Gary's inferred capacity to 2799.
+gsm-test-0220	pass	pass	pass	pass	pass	Crosswords take thirty minutes and sudoku forty. A planted extra minute in sudoku changes the total to 71.
+gsm-test-0460	pass	pass	pass	pass	pass	Containers earn six and fifteen cents per week. Raising the weekly subtotal to 22 gives 88 over four weeks.
+gsm-test-0766	pass	pass	pass	pass	pass	After the ball purchase she can spend sixty at five dollars per bar. Treating the remaining money as 65 gives thirteen.
+gsm-test-0399	pass	pass	pass	pass	pass	The older ages are 35 and 42, so Alice exceeds Erica by twelve. Treating Alice as 43 makes the gap thirteen.
+gsm-test-0185	pass	pass	pass	pass	pass	Jenna adds half of her mother's twenty. The planted eleven raises the sum to 31.
+gsm-test-0960	pass	pass	pass	pass	pass	The first day establishes a baseline of ten. Twenty-nine holes remained after filling two, so eleven were new on the fourth day. The planted 28 gives twelve.
+gsm-test-0786	pass	pass	pass	pass	pass	The plants yield 110 tomatoes and 32 eggplants. Changing the eggplant subtotal to 33 gives 143 botanical fruits.
+gsm-test-1242	pass	pass	pass	pass	pass	Fifty hats are not red, and thirty of them are blue. An inflated count of 31 blue leaves nineteen white.
+gsm-test-1256	pass	pass	pass	pass	pass	The two segments are 100 yards each. A planted eleven minutes for swimming rather than ten increases total time to sixteen.
+gsm-test-0276	pass	pass	pass	pass	pass	Removing the first group leaves 48 and removing half of that leaves 24. Fourteen planted C cards rather than fifteen leaves ten D cards.
+gsm-test-0421	pass	pass	pass	pass	pass	Twenty leave by boat, leaving thirty. Treating nineteen instead of eighteen as chasing the mouse gives eleven remaining.
+gsm-test-0068	pass	pass	pass	pass	pass	The boys number 120 and the total is 180. Grouping the planted 185 students in fives gives 37 teachers.
+gsm-test-0759	pass	pass	pass	pass	pass	Twenty equally sized lists contain 6000 song plays. The planted additional song play raises the duration by ten hours.
+gsm-test-1052	pass	pass	pass	pass	pass	The second stop leaves 190 people onboard. An inflated count of 191 then gives 111 after the final departures.
+gsm-test-0813	pass	pass	pass	pass	pass	The two batches and spillage use 21 marshmallows. Dividing the actual fourteen evenly gives seven each. Dividing the planted sixteen gives eight.
+gsm-test-0054	pass	pass	pass	pass	pass	The two litters total 33 and seven kittens came from the shelter. Inflating the litters to 34 gives a total of 41.
+gsm-test-0117	pass	pass	pass	pass	pass	Three children each receive two pairs, at sixty a pair. Counting seven pairs instead of six raises the payment by sixty.
+gsm-test-0915	pass	pass	pass	pass	pass	The three shifts last five, ten and eight hours. Replacing the third with nine raises the sum to 24.
+gsm-test-0934	pass	pass	pass	pass	pass	The cumulative distances are 400 and 420 feet. The planted sum of 822 makes the two-person average 411.
+gsm-test-0716	pass	pass	pass	pass	pass	The three ingredients contribute 450, 240 and 80 calories. Inflating the ham subtotal gives 771.
+gsm-test-0719	pass	pass	pass	pass	pass	The two recipients get seven sacks together at twenty-five kilograms each. Using eight sacks yields 200 kilograms.
+gsm-test-0917	pass	pass	pass	pass	pass	The initial fruit count is fourteen. A planted count of fifteen less two leaves thirteen.
+gsm-test-0125	pass	pass	pass	pass	pass	Add the three used spoons to the final twelve, then subtract the husband's five. The planted intermediate sixteen gives eleven in Julia's package.
+gsm-test-0463	pass	pass	pass	pass	pass	One fifth of fifteen is three. A planted tip of four makes the total nineteen.
+gsm-test-0863	pass	pass	pass	pass	pass	The silver count is forty when gold exceeds it by thirty. The planted forty-one gives 111 coins.
+gsm-test-0857	pass	pass	pass	pass	pass	The second day's stated volume is twice 4000 gallons. Inflating it to 8001 and adding the later increment yields 14001.
+gsm-test-1144	pass	pass	pass	pass	pass	The women account for nine of fourteen equal shares, or 54 passengers. Planting 55 leaves 35 after twenty depart.
+gsm-test-0816	pass	pass	pass	pass	pass	The goats cost 1500 and the cows 3000. Inflating the second cost by one gives 4501.
+gsm-test-0878	pass	pass	pass	pass	pass	The boys sold eighteen between them, so Micah sold nine. Using ten reduces Julie's lead from five to four.
+gsm-test-0448	pass	pass	pass	pass	pass	The revenues from the two price groups sum to 1115. Inflating revenue to 1116 changes net profit to 540.
+gsm-test-1278	pass	pass	pass	pass	pass	The three collectors found 732 shells. The planted total of 733 leaves 666 after rejecting the cracked shells.
+gsm-test-1140	pass	pass	pass	pass	pass	The eighteen scoops use three potatoes per two scoops. Replacing the per-batch yield with one doubles the implied potato count to 54.
+gsm-test-1032	pass	pass	pass	pass	pass	Seventy-five large corresponds to 150 medium, and each medium equals three small. Planting 151 medium yields 453 small.
+gsm-test-0113	pass	pass	pass	pass	pass	Two per day over fifteen days gives thirty planted. An inflated count of 31 less the five failed flowers leaves 26.
+gsm-test-1269	pass	pass	pass	pass	pass	The opposing travel legs cover 90 and 144 miles. Treating the east leg as 145 leaves him 55 miles from home.
+gsm-test-0918	pass	pass	pass	pass	pass	Volleyball has twelve and soccer has thirty-eight, with six in tennis. Inflating soccer to 39 changes the total to 57.
+gsm-test-1195	pass	pass	pass	pass	pass	The arrivals are 50, 40, 80 and 150. Inflating the evening count to 151 adds one to the total.
+gsm-test-0788	pass	pass	pass	pass	pass	The school contributes 150 and John already has 50. Using 201 available gives a shortfall of 99.
+gsm-test-0644	pass	pass	pass	pass	pass	The mother is 64 and their son is 32. Planting a son of age 33 makes his spouse 30 instead of 29.
+gsm-test-0727	pass	pass	pass	pass	pass	The two kinds contribute 64 and 48 windows after applying their separate proportions. An inflated teacher subtotal of 49 leads to 113.
+gsm-test-0165	pass	pass	pass	pass	pass	The four items cost 1423 total. Raising the subtotal by one reduces the remaining budget from 77 to 76.
+gsm-test-0142	pass	pass	pass	pass	pass	The replaced game time gives fourteen hours in seven days. At the same pay, planting fifteen hours raises earnings by ten.
+gsm-test-0757	pass	pass	pass	pass	pass	The size counts are 11, 22, 18, 9 and 15. Raising the last count to 16 increases the total from 75 to 76.
+gsm-test-0685	pass	pass	pass	pass	pass	The purchases cost four, four and six dollars. The planted seven-dollar orange subtotal gives fifteen.
+gsm-test-1149	pass	pass	pass	pass	pass	Three fish cost three dollars per day to feed. Using four instead over the 31 days of May raises the bill to 124.
+gsm-test-0957	pass	pass	pass	pass	pass	Shawna is nine, so her father is 45. Planting ten as Shawna's age makes him 50.
+gsm-test-0116	pass	pass	pass	pass	pass	Twenty total ratio parts make six units per part and 42 sugar teaspoons. A planted divisor of 21 gives forty.
+gsm-test-0155	pass	pass	pass	pass	pass	Convert 1920 inches for rolls and croissants to 160 feet. Replacing the 120-foot baguette subtotal with 121 yields 281 feet.
+gsm-test-0867	pass	pass	pass	pass	pass	The sweet potatoes weigh ten pounds. Using eleven instead gives eight pounds of carrots after removing the three-pound difference.
+gsm-test-1289	pass	pass	pass	pass	pass	The three fabric groups contribute 33, 32 and 36 square feet. Increasing the large-shirt subtotal to 37 gives 102.
+gsm-test-0070	pass	pass	pass	pass	pass	Thirty-three classes with fifteen participants per class give 495 paid places. One extra planted place increases the weekly proceeds by fifteen.
+gsm-test-0959	pass	pass	pass	pass	pass	Jordan takes four and Jeffrey one with Jason's two fixed. Changing Jeffrey's share to two yields eight balls.
+gsm-test-1267	pass	pass	pass	pass	pass	The two groups contribute 20 and 60 legs. Pairing a planted 82 rather than 80 yields 41 pairs.
+gsm-test-0791	pass	pass	pass	pass	pass	The first stop changes the passenger count to 138. Using 139 then subtracting 38 gives 101.
+gsm-test-1099	pass	pass	pass	pass	pass	At the stated rates the rides take five and three minutes. Treating the shorter ride as four reduces the difference to one.
+gsm-test-0196	pass	pass	pass	pass	pass	The forty restaurants receive 80 pounds. The planted 81 reduces the unused amount from 120 to 119.
+gsm-test-1142	pass	pass	pass	pass	pass	Seventeen green and thirty-four red give 51 nonblue beans. Inflating the subtotal to 52 leaves eight blue.
+gsm-test-0810	pass	pass	pass	pass	pass	Five end-of-month doublings give 320 in May. A planted 321 yields 311 more than the starting ten.
+gsm-test-0829	pass	pass	pass	pass	pass	The first three listed weeks produce 36000 bars. Increasing that subtotal by one leaves 13999 in the fourth week under the given monthly quota.
+gsm-test-0547	pass	pass	pass	pass	pass	The phone tree has three, nine and twenty-seven distinct notification slots in its first three rounds. Planting 28 for the third round implies 84 fourth-round calls.
+gsm-test-0042	pass	pass	pass	pass	pass	Five pies yield forty pieces. Taking fourteen away from the planted 41 gives 27 pieces taken.
+gsm-test-0592	pass	pass	pass	pass	pass	The shipped prices are twenty and twenty-one. Altering the second total to twenty changes the premium to zero.
+gsm-test-1252	pass	pass	pass	pass	pass	The three named categories contribute ten robots, forty footballs and twenty helmets. Planting an extra robot makes 71 items.
+gsm-test-0126	pass	pass	pass	pass	pass	Fish sausages number forty-four and chicken sausages thirty-eight. Using forty-five for fish yields 83 sausages.
+gsm-test-0168	pass	pass	pass	pass	pass	Doubling eight gives sixteen. The altered seventeen plus two gives nineteen.
+gsm-test-0338	pass	pass	pass	pass	pass	Add the ten-student reduction to recover three equal groups of seventy, then subtract ten for the smallest. Planting seventy-one leaves sixty-one in the smallest.
+gsm-test-0417	pass	pass	pass	pass	pass	The first week contributes eight hundred plus 240 kilometers. Inflating the second week's 2100 by one increases the full trip to 3141.
+gsm-test-0601	pass	pass	pass	pass	pass	Purchases and Christmas gifts total 99. Planting an extra in this subtotal and including the initial five yields 105.
+gsm-test-1132	pass	pass	pass	pass	pass	The two siblings receive 15000 per month and their mother 30000. Planting 30001 for the mother gives 45001 per month.
+gsm-test-0312	pass	pass	pass	pass	pass	Jane is twenty-seven and Trent is five years older. The planted Jane age of twenty-eight yields thirty-three.
+gsm-test-0129	pass	pass	pass	pass	pass	The daily visits total 200 hours and the per-hour margin is fifty. Using a planted margin of fifty-one yields 10200.
+gsm-test-0170	pass	pass	pass	pass	pass	The hat and jacket cost 25 and 75. Averaging them gives fifty for pants. Planting fifty-one gives 151 for the uniform.
+gsm-test-0028	pass	pass	pass	pass	pass	The lengths before the first and after the second stop total 35 miles. Planting 36 gives a 24-mile middle segment.
+gsm-test-0751	pass	pass	pass	pass	pass	The surviving pile reaches 37 before day three. Using 38 instead and adding six gives 44.
+gsm-test-0748	pass	pass	pass	pass	pass	Cal holds 112 and Carl 224. Inflating Carl's count to 225 yields 337.
+gsm-test-0345	pass	pass	pass	pass	pass	The two table groups contribute 160 and 150 legs. Increasing the latter by one gives 311.
+gsm-test-1308	pass	pass	pass	pass	pass	The second basket holds twenty and the first ten. Planting twenty-one in the second yields thirty-one eggs.
+gsm-test-0879	pass	pass	pass	pass	pass	The first two services cost 500 in total. A planted pedicure price of seventy-six changes the total to 576.
+gsm-test-0701	pass	pass	pass	pass	pass	Twenty seats require forty drinks and sixty snacks. Planting a combined count of 101 gives a cost of 202 dollars.
+gsm-test-1164	pass	pass	pass	pass	pass	Four searchers find 27 of 36 eggs. The wrong subtotal of 29 leaves seven eggs hidden.
+gsm-test-0496	pass	pass	pass	pass	pass	Three times Brett's current age is 42, Angela's future age. A planted 43 makes Angela 39 now.
+gsm-test-0686	pass	pass	pass	pass	pass	The two bakers make ninety cookies. Planting 91 before removing ten leaves 81.
+gsm-test-0708	pass	pass	pass	pass	pass	Two seven-day weeks contain fourteen days. A planted fifteen days at twelve dollars each gives 180.
+gsm-test-1247	pass	pass	pass	pass	pass	Five stay in the bag, three objects return and one of those is a bead. Planting ten objects before removing the bead leaves nine marbles.
+gsm-test-1274	pass	pass	pass	pass	pass	The two adult tickets, one child ticket and popcorn cost 24, eight and six. An extra dollar in the popcorn subtotal gives 39.
+gsm-test-0604	pass	pass	pass	pass	pass	The three days cost 8, 16 and 64. Planting 89 spent leaves eleven from the initial 100.
+gsm-test-0583	pass	pass	pass	pass	pass	Judy contributes 36 and the friend contributes 84. Planting 85 for the latter gives 121.
+gsm-test-0333	pass	pass	pass	pass	pass	The offers total 3450 and 3350. A planted 3351 makes the gap ninety-nine.
+gsm-test-1092	pass	pass	pass	pass	pass	The last 270 is half what remained before scavenging. A planted remaining mass of 541 leads to 1082 before the first animal ate.
+gsm-test-0362	pass	pass	pass	pass	pass	The four small beds need eight pounds. The three medium beds need fifteen, or the planted sixteen, changing the total to 24.
+gsm-test-0023	pass	pass	pass	pass	pass	The interval lasts four hours, giving eight centimeters. Treating it as five hours gives ten centimeters.
+gsm-test-1056	pass	pass	pass	pass	pass	Each week takes two twin loads and one king load. An extra planted load per week gives 208 in the standard 52-week calculation.
+gsm-test-0927	pass	pass	pass	pass	pass	The reduced per-item calories are 200 and 150. Their group totals are 40000 and 45000. Planting 45001 gives 85001.
+gsm-test-0587	pass	pass	pass	pass	pass	Symmetric percentages make the blue count 1500. Green then has 1515 and red 1485. Planting 1486 for red reduces the gap to twenty-nine.
+gsm-test-0200	pass	pass	pass	pass	pass	Morning and afternoon produce twenty-five and thirty liters. A planted thirty-one in the afternoon gives fifty-six.
+gsm-test-1282	pass	pass	pass	pass	pass	Forty are needed, less four already held. Six packs suffice and a planted seventh pack raises the price from twelve to fourteen.
+gsm-test-1091	pass	pass	pass	pass	pass	Two thousand apples make two hundred bags. Using 201 at five dollars each gives 1005.
+gsm-test-0481	pass	pass	pass	pass	pass	Three quarters of forty-eight grains gives thirty-six. Using thirty-seven yields a combined weight of eighty-five.
+gsm-test-0049	pass	pass	pass	pass	pass	The building contains 120 units, of which ninety are occupied. An inflated ninety-one occupied leaves twenty-nine.
+gsm-test-0776	pass	pass	pass	pass	pass	The discount is two hundred dollars. Taking a planted 201 off the original gives 799.
+gsm-test-0193	pass	pass	pass	pass	pass	Six turn white and twelve stay pink before adding eighteen. Planting thirty-one pink at the end gives a gap of twenty-five.
+gsm-test-0318	pass	pass	pass	pass	pass	The groups contribute ninety, thirty and three. A planted fourth child in the last group makes 124.
+gsm-test-1169	pass	pass	pass	pass	pass	Rissa retains twelve of fifteen, giving away three. A planted four given away leaves Ronnie one.
+gsm-test-1054	pass	pass	pass	pass	pass	The given tile materials cover one square foot for twelve dollars. Planting an additional tile raises the materials cost to 2412.
+gsm-test-0949	pass	pass	pass	pass	pass	Marcus is twenty-one after subtracting five from Deanna's age. A planted age of twenty-two makes Leo forty-four.
+gsm-test-1318	pass	pass	pass	pass	pass	The pizzas yield fifty-six slices for four people. Treating the group as two yields twenty-eight slices each.
+gsm-test-1283	pass	pass	pass	pass	pass	The sales raise eighty dollars and the trays cost twenty. Planting twenty-one spent reduces the proceeds left to fifty-nine.
+gsm-test-1017	pass	pass	pass	pass	pass	Five relevant albums contain nine pictures each. A planted extra portrait changes the combined amount to forty-six.
+gsm-test-0846	pass	pass	pass	pass	pass	The break leaves 110 minutes and a group uses ten. Miscounting a group's time as five implies twenty-two slots.
+gsm-test-0582	pass	pass	pass	pass	pass	The stated figures give Juan's price as 53200 and Herb's as 76000. Planting 53201 raises their combined stated price to 129201.
+gsm-test-0573	pass	pass	pass	pass	pass	The two years cover twenty-four withdrawal months. Raising total withdrawals to 2401 leaves 599.
+gsm-test-1314	pass	pass	pass	pass	pass	Dora is nine, James eighteen and John thirty-seven. The youngest is five now. Using four as the planted present age yields seven in three years.
+gsm-test-0830	pass	pass	pass	pass	pass	Recording, composing and makeup take 72, 120 and 90 minutes weekly. The planted weekly total of 283 yields 1132 minutes over four weeks.
+gsm-test-0954	pass	pass	pass	pass	pass	Sixteen spoons minus six leaves ten, alongside twenty-four cups. Planting eleven spoons raises the total to thirty-five.
+gsm-test-0467	pass	pass	pass	pass	pass	The room contents add to fifteen. Using the planted sixteen per room gives 1280 pieces.
+gsm-test-0907	pass	pass	pass	pass	pass	Joseph had eighteen before the loss. Using nineteen and subtracting two gives seventeen.
+gsm-test-1072	pass	pass	pass	pass	pass	Maggie retains 45 and Riza 40. Planting 41 for Riza gives a total of 86.
+gsm-test-0628	pass	pass	pass	pass	pass	Four feet is 48 inches, leaving eight to grow. A planted difference of ten implies five years at two inches per year.
+gsm-test-0106	pass	pass	pass	pass	pass	The inner dimensions are three, four and two, giving twenty-four cubic inches per box. The planted twenty-five yields seventy-five overall.
+gsm-test-0059	pass	pass	pass	pass	pass	The clusters contribute 120 and the individual berries 67. Planting 121 in the clusters makes 188.
+gsm-test-1081	pass	pass	pass	pass	pass	The intended comparison doubles ninety to 180 and adds fifteen. Planting 181 changes the score to 196.
+gsm-test-0365	pass	pass	pass	pass	pass	Twice six gives twelve boys. Using a planted thirteen gives nineteen children.
+gsm-test-0648	pass	pass	pass	pass	pass	There are twenty-seven recipients and two cupcakes each. Planting twenty-eight recipients yields fifty-six cupcakes.
+gsm-test-1154	pass	pass	pass	pass	pass	The weekday and weekend amounts are twenty and ten. Planting eleven for the weekend gives thirty-one.
+gsm-test-0132	pass	pass	pass	pass	pass	The pair takes six coaster rides and four luge rides. Planting eleven rides at six tickets gives sixty-six.
+gsm-test-0274	pass	pass	pass	pass	pass	Tomato packets cost 800 and celery packets cost 2400. Inflating the celery charge by one gives 3201.
+gsm-test-0388	pass	pass	pass	pass	pass	One third of sixty-six is twenty-two for the second teacher. Using twenty-three raises the combined count to eighty-nine.
+gsm-test-1188	pass	pass	pass	pass	pass	John was eight at release twenty years earlier, so Jim was four. Planting Jim at five then gives twenty-five now.
+gsm-test-0523	pass	pass	pass	pass	pass	Sales remove 132 from 200, leaving 68 before the six returns. Planting 69 as the preshipment remainder gives 75.
+gsm-test-1312	pass	pass	pass	pass	pass	Each reservation yields fifteen dollars, making ninety per night. A planted ninety-one over two nights yields 182.
+gsm-test-1248	pass	pass	pass	pass	pass	Fifteen sales require thirty visits on average. Using a planted thirty-one visits at twenty-five calls each yields 775 calls.
+gsm-test-0738	pass	pass	pass	pass	pass	Steven has ten and Alice has sixteen. Planting seventeen for Alice reduces Clara's lead to three.
+gsm-test-0877	pass	pass	pass	pass	pass	The 180 chickens sell for 9000, with 2000 as profit. Inflating revenue by one at fixed profit gives a hypothetical purchase cost of 7001.
+gsm-test-0063	pass	pass	pass	pass	pass	The first six months cost 840 and the discounted six cost 756. Planting 757 for the latter yields 1597.
+gsm-test-0566	pass	pass	pass	pass	pass	In seven years Shiloh will be fifty-one and the nephew seventeen. A planted age of eighteen at that time gives eleven today.
+gsm-test-1008	pass	pass	pass	pass	pass	The drives cover 220 and 450 miles. Planting 451 for the second drive makes the difference 231.
+gsm-test-0992	pass	pass	pass	pass	pass	There are twelve electric, twelve gas, twenty-four church and four quarterly checks. A planted fifth quarterly check gives 53.
+gsm-test-0335	pass	pass	pass	pass	pass	The eight sucker batches use 240 ounces before adding seventy for fudge. Planting 241 makes 311 ounces total.
+gsm-test-0249	pass	pass	pass	pass	pass	Sue eats forty-six and her sister eighteen, a gap of twenty-eight. Planting twenty-nine for the gap gives 5800 calories.
+gsm-test-0922	pass	pass	pass	pass	pass	Five years at twelve shells per year gives sixty. Planting six years yields seventy-two.
+gsm-test-0139	pass	pass	pass	pass	pass	Four times twelve is forty-eight. Adding the stated twenty-two to a planted forty-nine gives seventy-one.
+gsm-test-1237	pass	pass	pass	pass	pass	Sixty-nine regular teachers attend and nine substitutes join them. A planted seventy regulars yields seventy-nine.
+gsm-test-0382	pass	pass	pass	pass	pass	Axel has 130 and Anna 220 after applying the separate silver and gold relationships. Planting 221 for Anna makes 351.
+gsm-test-1186	pass	pass	pass	pass	pass	Three runs total nine miles and two other runs total ten. Using eleven for the latter gives twenty.
+gsm-test-1167	pass	pass	pass	pass	pass	Sophia gives twenty. Using the planted twenty-one instead adds to Jack's hundred to give 121.
+gsm-test-1046	pass	pass	pass	pass	pass	Each painter works nine hours a day over twenty-one days. Planting twenty-two days yields 198 hours per painter.
+gsm-test-0199	pass	pass	pass	pass	pass	The two publishers pay 2500 and 5000 cents weekly. One extra planted cent from the second yields 7501.
+gsm-test-0262	pass	pass	pass	pass	pass	The boxes hold 250 marbles. Planting 251 and adding the twenty received gives 271.
+gsm-test-0022	pass	pass	pass	pass	pass	The first and second groups buy three and four, and the last group buys none. One extra planted sale in the second group gives eight.
+gsm-test-0264	pass	pass	pass	pass	pass	Samantha has 125 and Daisy 175, in addition to Carmen's hundred. Planting 176 for Daisy gives 401 together.
+gsm-test-0422	pass	pass	pass	pass	pass	The three price periods cost 48, 96 and 140. Inflating the final period's cost by one gives 285.
+gsm-test-0074	pass	pass	pass	pass	pass	The rounded unit prices are three, two and two, giving 36, eighteen and 34 dollars. Planting 35 for the last group gives eighty-nine.
+gsm-test-0190	pass	pass	pass	pass	pass	Three hours are 180 minutes. Planting 181 minutes at two fruit per minute gives 362.
+gsm-test-1246	pass	pass	pass	pass	pass	Four seasons contain 160 games. One extra planted game adds twenty-one points, yielding 3381.
+gsm-test-1129	pass	pass	pass	pass	pass	Arnold has thirteen and Camden twenty-one after solving the two paired totals. Planting twenty for Camden gives a difference of seven.
+gsm-test-0124	pass	pass	pass	pass	pass	Jennie stamps twenty new letters. Subtracting a planted twenty-one from the final thirty leaves nine initially stamped.
+gsm-test-0703	pass	pass	pass	pass	pass	The eight men eat four each and six women three each. Inflating the latter subtotal by one gives fifty-one.
+gsm-test-1016	pass	pass	pass	pass	pass	The fixed yearly increase is six dollars based on the original price. Planting a total rise of nineteen instead of eighteen gives 139.
+gsm-test-0485	pass	pass	pass	pass	pass	Three times eighty is 240. Subtracting twenty from a planted 241 gives 221.
+gsm-test-0326	pass	pass	pass	pass	pass	Reverse the second stop's boarding and exit, then subtract the five first-stop arrivals. A planted nineteen-plus-one before undoing that stop gives fifteen at the terminal.
+gsm-test-0843	pass	pass	pass	pass	pass	The purchases cost twelve and nine. Planting a total of twenty-two spent from forty gives eighteen left.
+gsm-test-0620	pass	pass	pass	pass	pass	The two remaining play counts are 644 and 865. A planted 866 gives 1510 total plays.
+gsm-test-0887	pass	pass	pass	pass	pass	Four fly overhead, twenty-four are feeding and six nest. Planting twenty-five for the feeding groups gives 35.
+gsm-test-0103	pass	pass	pass	pass	pass	The city spans fourteen three-mile increments. A planted fifteen at ten minutes each yields 150.
+gsm-test-0370	pass	pass	pass	pass	pass	The saving is eighty dollars. Using eighty-one and subtracting from 400 gives a planted cost of 319.
+gsm-test-0634	pass	pass	pass	pass	pass	Darren catches eleven and Tommy three more. Planting twelve for Darren yields fifteen for Tommy.
+gsm-test-0355	pass	pass	pass	pass	pass	The first two heights total seventeen. Doubling a planted eighteen gives thirty-six feet.
+gsm-test-0204	pass	pass	pass	pass	pass	The initial 32 pens plus 54 blue and twelve red gives 98. One extra planted red pen increases the result to 99.
+gsm-test-0251	pass	pass	pass	pass	pass	Deleting nine from sixty-one leaves 52. Using 53 and adding eighteen yields 71.
+gsm-test-0286	pass	pass	pass	pass	pass	The coins are worth 145 cents. After the purchase a planted balance of 146 before payment gives ninety-one cents left.
+gsm-test-0834	pass	pass	pass	pass	pass	The cycling segments are 32 and 48 miles. Inflating the second to forty-nine gives eighty-one.
+gsm-test-0774	pass	pass	pass	pass	pass	The two-way distance is 300, taking four hours. Planting five hours on the road gives eleven total including the visit.
+gsm-test-0398	pass	pass	pass	pass	pass	Millipedes number thirty, and stink bugs forty-eight. Planting forty-nine for stink bugs gives 169 when including the ninety spiders.
+gsm-test-0643	pass	pass	pass	pass	pass	The two sites contribute 560 and 280 articles in a 28-day month at their averages. Inflating the second subtotal yields 841.
+gsm-test-0082	pass	pass	pass	pass	pass	Alex weighs four times 125 less two, or 498. Planting 499 raises the combined weight to 624.
+gsm-test-0651	pass	pass	pass	pass	pass	Green sales are eight hundred in the first month. The shop total starts at 1200 and the next month adds 900, or the planted 901, giving 2101.
+gsm-test-0130	pass	pass	pass	pass	pass	A third of sixty is twenty. Using a planted 41 left before the final ten departures gives 31.
+gsm-test-0179	pass	pass	pass	pass	pass	Thirteen hours across two weeks earn 130 dollars. Planting fourteen hours yields 140.
+gsm-test-0839	pass	pass	pass	pass	pass	Three cows produce fifteen liters and ten more are needed. Using a planted deficit of five gives one additional cow at five liters per cow.
+gsm-test-0401	pass	pass	pass	pass	pass	The stated work pattern gives twenty-four days a month and 1200 dollars per month. Planting 1201 yields 14412 in twelve months.
+gsm-test-1198	pass	pass	pass	pass	pass	The two days have oak totals of twenty and thirty and pine totals of forty and fifty. One extra planted pine on day two yields 141.
+gsm-test-0468	pass	pass	pass	pass	pass	The new fifty pairs add one hundred shoes. Using a planted 301 before removing 180 yields 121.
+gsm-test-0428	pass	pass	pass	pass	pass	Fifty-four are available for forty first portions and fourteen seconds. A planted demand for eighty-one portions changes the second-portion shortage to twenty-seven against the same supply.
+gsm-test-0003	pass	pass	pass	pass	pass	Nine sprints at sixty meters yield 540. A planted tenth sprint increases the distance to 600.
+gsm-test-0565	pass	pass	pass	pass	pass	The two people eat four and three sandwiches. Confusing the planted combined consumption of twelve with seven leaves zero instead of five.
+gsm-test-0366	pass	pass	pass	pass	pass	The prior scores sum to 33. Using the planted 34 makes eight the minimum third score to reach 42.
+gsm-test-0391	pass	pass	pass	pass	pass	The eleven shares put Betty at seventy-five and Sam at ninety. Planting ninety-one for Sam gives a gap of sixteen.
+gsm-test-0439	pass	pass	pass	pass	pass	The drive lengths differ by twelve minutes and she wants to arrive five minutes before him. Planting a thirteen-minute drive difference requires an eighteen-minute head start.
+gsm-test-0780	pass	pass	pass	pass	pass	The enemy and berry advantages give Ava 95 points, less than her 120-point time disadvantage. Planting a 121-point loss makes the difference 26.
+gsm-test-1301	pass	pass	pass	pass	pass	The remaining eleven cookies are joined by twelve new ones. Planting thirteen fresh cookies gives 24.
+gsm-test-0197	pass	pass	pass	pass	pass	The given adults total 17509. Increasing the adult subtotal by one leaves 6276 children.
+gsm-test-0017	pass	pass	pass	pass	pass	The two weekly earnings are 700 and 450, for 1150 a week. Planting 1151 gives 57550 over fifty weeks.
+gsm-test-0636	pass	pass	pass	pass	pass	The colleagues serve fifty and one hundred each day. Using a planted daily total of 151 results in 1057 weekly.
+gsm-test-1085	pass	pass	pass	pass	pass	The stated initial growth is two inches per year. Planting three inches per year gives 39 over thirteen years.
+gsm-test-0942	pass	pass	pass	pass	pass	Two and a quarter hours round up to three billable hours. Planting a labor charge of 106 yields 206 including visit and parts.
+gsm-test-0447	pass	pass	pass	pass	pass	The updated scores are 240 and 235. Planting 236 for Marcy reduces Joey's lead to four.
+gsm-test-0906	pass	pass	pass	pass	pass	Using three of the seven blue and a third of nine red leaves four blue and six red. Planting seven red left gives eleven.
+gsm-test-0980	pass	pass	pass	pass	pass	The mother gives twenty, sister thirty and friend forty. Planting forty-one for the friend gives ninety-one.
+gsm-test-0967	pass	pass	pass	pass	pass	The ages are eight, sixteen and six. A planted age of seven for the sister yields thirty-one.
+gsm-test-0188	pass	pass	pass	pass	pass	Each bag costs twenty-two delivered and returns thirty, an eight-dollar profit. A planted margin of ten yields forty bags for the same total profit.
+gsm-test-0442	pass	pass	pass	pass	pass	Heating raises the starting value to 55 and three ten-minute intervals cool it by six. Planting seven degrees of cooling yields 48.
+gsm-test-0375	pass	pass	pass	pass	pass	Six of twelve rolls remain after serving the children. Planting seven leftovers at eight pieces each gives fifty-six.
+gsm-test-0316	pass	pass	pass	pass	pass	The purchase and existing stock total seventy marbles. A gift of eight gives seventy-eight, and the planted seventy-nine weighs 158 kilograms.
+gsm-test-0837	pass	pass	pass	pass	pass	After the exchange and remaining shortfall the covered amount is 350. Removing the gift leaves 270 from earnings and savings. Planting 271 before removing earnings yields 121.
+gsm-test-1209	pass	pass	pass	pass	pass	The settings remove three, six and twenty liters over their respective intervals. One planted extra liter on high gives thirty.
+gsm-test-0851	pass	pass	pass	pass	pass	Two purchases per month make twenty-four per year. A planted twenty-two pairs makes the average 120 dollars.
+gsm-test-0480	pass	pass	pass	pass	pass	Jasper has two blue and nine yellow tubes. Using ten yellow gives twelve.
+gsm-test-0741	pass	pass	pass	pass	pass	Four leave from the original twelve. The planted nine remaining plus twenty arrivals gives twenty-nine.
+gsm-test-0848	pass	pass	pass	pass	pass	There are twenty white shirts without collars and thirty floral ones without buttons. Inflating the second category by one gives an eleven-shirt difference.
+gsm-test-1287	pass	pass	pass	pass	pass	The sisters account for 48 years, the younger brother twelve and the older 24. Planting twenty-five years for the latter gives eighty-five.
+gsm-test-0665	pass	pass	pass	pass	pass	Ninety history teachers leave sixty math teachers. One planted extra math teacher at six sleeping hours yields 366 hours.
+gsm-test-1253	pass	pass	pass	pass	pass	Each shift lasts 360 minutes and fits 24 calls. Planting 25 calls per day yields 125 in five days.
+gsm-test-0223	pass	pass	pass	pass	pass	The second year costs a third of 15000, or 5000. A planted 5001 raises the two-year total to 20001.
+gsm-test-0893	pass	pass	pass	pass	pass	The weekly hours total forty and hourly pay rises to twelve. A planted rate of thirteen gives 520.
+gsm-test-0797	pass	pass	pass	pass	pass	The two repeats total 300 seconds and the last song 240. Planting 301 for the repeats gives 541 seconds of singing.
+gsm-test-0379	pass	pass	pass	pass	pass	The two sources give sixty-five cookies. Using a planted sixty-six before taking away forty-four gives twenty-two.
+gsm-test-0632	pass	pass	pass	pass	pass	The counts are sixteen snowflake, nineteen truck and ten rose. Planting eleven rose stamps gives forty-six.
+gsm-test-0131	pass	pass	pass	pass	pass	June spending is 440 after taking sixty from May's 500. Planting 441 gives a two-month total of 941.
+gsm-test-1018	pass	pass	pass	pass	pass	Eighteen pages make six three-page intervals. Planting seven intervals yields seventy minutes.
+gsm-test-0145	pass	pass	pass	pass	pass	The stated schedule gives four harvests at 1000 fruit each. Planting five harvests yields 5000.
+gsm-test-0055	pass	pass	pass	pass	pass	Twenty-eight lollipops remain. Planting thirty at the bagging step gives fifteen bags.
+gsm-test-1039	pass	pass	pass	pass	pass	The expanded dimensions are eight by ten. A planted 81 square feet rather than eighty per layer gives 162 for both layers.
+gsm-test-0667	pass	pass	pass	pass	pass	The quarters total forty-eight and the extension five. Planting forty-nine for regulation gives fifty-four.
+gsm-test-1276	pass	pass	pass	pass	pass	The rectangular sides contribute forty plus thirty feet around the fence. Planting thirty-one for both short sides gives seventy-one.
+gsm-test-0097	pass	pass	pass	pass	pass	Thirty-two cooked ounces require sixty-four uncooked, or four cans. Planting five cans gives fifteen tomatoes.
+gsm-test-0150	pass	pass	pass	pass	pass	Steve's distance and speed give thirty-six minutes and Tim's give forty. Using a planted forty-one for Tim gives a five-minute wait.
+gsm-test-0011	pass	pass	pass	pass	pass	The three purchases cost 204, 160 and 330. Planting 331 for the last gives 695.
+gsm-test-0134	pass	pass	pass	pass	pass	Four washes a month gives forty-eight in a year. Planting forty-nine makes the yearly cost 735.
+gsm-test-0294	pass	pass	pass	pass	pass	The children wash eight and four, leaving three from fifteen. A planted fourteen washed leaves one.
+gsm-test-0354	pass	pass	pass	pass	pass	After savings the gap is 320 and the jobs pay 200 and 75. Adding one planted dollar to the second payment leaves forty-four.
+gsm-test-1300	pass	pass	pass	pass	pass	Five operating days yield fifteen cars and sixty dollars weekly. Planting sixty-one weekly yields 122 over two weeks.
+gsm-test-0320	pass	pass	pass	pass	pass	Ten leave the forty initial attendees, with 22 men among the thirty left. Planting 31 guests left gives nine women.
+gsm-test-0603	pass	pass	pass	pass	pass	The hourly rates are sixty and ninety. One planted extra pound in Marissa's twelve-hour production yields 1801 together.
+gsm-test-0372	pass	pass	pass	pass	pass	First two sessions take three hours combined. Treating Saturday as three rather than two gives six hours.
+gsm-test-0153	pass	pass	pass	pass	pass	Six remain before the ant, so eighteen were present before the raccoon. Planting nineteen there increases the starting portion count to forty-nine.
+gsm-test-0389	pass	pass	pass	pass	pass	Nine four-dollar rides cost 36 when paid individually. Planting a cost of 37 gives a seven-dollar pass saving.
+gsm-test-0516	pass	pass	pass	pass	pass	The five three-minute rounds take fifteen minutes. A planted sixteen active minutes at twenty-five per minute yields 400.
+gsm-test-0752	pass	pass	pass	pass	pass	Jenna and her four roommates share 1200 dollars annually. Planting 1205 split five ways gives 241 each.
+gsm-test-0016	pass	pass	pass	pass	pass	Each train travels eighty plus 150 miles. Inflating the total across both trains to 462 gives 231 per train.
+gsm-test-0762	pass	pass	pass	pass	pass	Half the allowance is forty-five and available funds total 115. A planted balance of 116 leaves eighty-four needed.
+gsm-test-0990	pass	pass	pass	pass	pass	The two settings cool by six and twelve degrees before four degrees of warming. Planting five degrees of warming leaves thirteen below the start.
+gsm-test-0625	pass	pass	pass	pass	pass	The plot holds 200 flowers and four fifths have bloomed. Planting 205 as the total gives 164 blooms.
+gsm-test-0679	pass	pass	pass	pass	pass	Six hash browns per potato follow from the given batch. Using seven as the planted rate gives 672 with ninety-six potatoes.
+gsm-test-0178	pass	pass	pass	pass	pass	Monic has thirty-six, Rani forty-six and Bo forty. Planting forty-seven for Rani yields 123.
+gsm-test-0102	pass	pass	pass	pass	pass	Twenty weekday glasses and six on weekend days yield 26. Inflating the weekend count by one gives 27.
+gsm-test-0064	pass	pass	pass	pass	pass	The measured efficiency is twenty-five miles per gallon. A planted twenty-six applied to twelve gallons gives 312.
+gsm-test-1157	pass	pass	pass	pass	pass	Ned is five feet and Carl six. The altered eight-foot height for Carl makes the half-height cane four feet.
+gsm-test-1187	pass	pass	pass	pass	pass	There are eight melts per hour, leaving a net twelve. Planting a net rate of ten per hour yields six hours.
+gsm-test-0773	pass	pass	pass	pass	pass	Brandon receives twenty-five and Charlie fifteen. Planting forty-one for the combined gifts leaves nine.
+gsm-test-0859	pass	pass	pass	pass	pass	Rafaela receives 800 and Julieta 720 after the ten percent reduction. Planting 721 yields 1521 in all.
+gsm-test-0329	pass	pass	pass	pass	pass	The gift from her mother raises Erin's count to seventeen. Using eighteen before giving three away leaves fifteen.
+gsm-test-0310	pass	pass	pass	pass	pass	The expenses and reserve total 3950. Inflating the flight by one makes 2049 available for gifts.
+gsm-test-0346	pass	pass	pass	pass	pass	Twenty go to the lunches and seven to her husband. Planting six consumed by the husband leaves ten.
+gsm-test-0358	pass	pass	pass	pass	pass	Four lollipops cost one dollar, leaving four saved daily. Planting a three-dollar daily saving yields fifteen in five days.
+gsm-test-0001	pass	pass	pass	pass	pass	Half of two gives one white bolt, added to two blue. Using two white yields four bolts.
+gsm-test-0299	pass	pass	pass	pass	pass	The mileage costs 30000 over fifty weeks and monthly bonuses total 1800. Planting 1801 yields 31801.
+gsm-test-0817	pass	pass	pass	pass	pass	The two groups give forty-eight available. Planting forty-nine reduces the additional purchase to fourteen.
+gsm-test-0548	pass	pass	pass	pass	pass	The total loss was thirty. Planting thirty-one added back to seventy gives 101 as the original weight.
+gsm-test-1037	pass	pass	pass	pass	pass	The two cheese costs sum to forty. Planting forty-one leaves nine dollars from fifty.
+gsm-test-1273	pass	pass	pass	pass	pass	Dallas initially had twenty-five before losing four. Planting twenty-four yields twenty-eight for Darla.
+gsm-test-0429	pass	pass	pass	pass	pass	Half of six plus four gives seven letters for the sister. Planting eight for her yields fourteen together.
+gsm-test-0804	pass	pass	pass	pass	pass	The cars share a position at passing and then go 120 and 140 miles. Planting 141 for the second car gives a separation of twenty-one.
+gsm-test-1069	pass	pass	pass	pass	pass	Five trucks fail and fifteen deliver. Using a planted sixteen operational trucks at twenty tons each gives 320 tons.
+gsm-test-1232	pass	pass	pass	pass	pass	One quarter of the initial twenty remains, or five. Planting six left gives fourteen given away.
+gsm-test-0240	pass	pass	pass	pass	pass	Robert has twenty-seven and James thirty-three. Planting thirty-four for James reduces John's lead to twenty.
+gsm-test-0006	pass	pass	pass	pass	pass	Charleston has eighty and Toulouse 160. Inflating the latter to 161 gives 261 together with Seattle's twenty.
+gsm-test-0148	pass	pass	pass	pass	pass	The tickets cost twenty-two and change is eight. A planted total charge of twenty-three gives thirty-one dollars tendered.
+gsm-test-0295	pass	pass	pass	pass	pass	Activity counts total 170 the first day and 200 the second. Planting 201 on day two gives 371.
+gsm-test-0071	pass	pass	pass	pass	pass	The second recipe has forty instructions, plus twenty from the first. Planting forty-one gives sixty-one overall.
+everyday-9f5c191295a3	pass	pass	pass	pass	pass	The opposing tips grasp the splinter. Treating the goal as abrasion directs the choice to the file.
+everyday-738826c27b88	pass	pass	pass	pass	pass	Shearing shortens the fibers. Confusing removal with joining points to the stapler.
+everyday-796bcdf6c35d	pass	pass	pass	pass	pass	Gravity determines the horizontal reference. Confusing alignment with distance points to length measurement.
+everyday-84ea9f09a5ed	pass	pass	pass	pass	pass	Individual threads need to be cut. Switching to continuous fabric cutting favors the rolling blade.
+everyday-adc448cf0c68	pass	pass	pass	pass	pass	Shredding uses cutting teeth. Substituting juice extraction as the operation points to the press.
+everyday-8fcc0f600b01	pass	pass	pass	pass	pass	Graphite removal calls for lifting it from the surface. Hiding it with pigment points to the brush.
+everyday-a7933aa15445	pass	pass	pass	pass	pass	A field-sensitive needle works in darkness. Mistakenly using a sunlight-dependent time reference points to the shadow instrument.
+everyday-faae2ba48ed1	pass	pass	pass	pass	pass	An optical lens enlarges the print. Confusing enlargement with a reflected view selects the other tool.
+everyday-32f0dd031aaa	pass	pass	pass	pass	pass	Inward pressure holds the boards together. Reversing the force separates them and favors the taper.
+everyday-8a50be39a856	pass	pass	pass	pass	pass	The mesh separates by particle size. Confusing separation with flattening selects the solid roller.
+everyday-bf7ff629b0c3	pass	pass	pass	pass	pass	The tapered path guides the stream. Mistaking transfer for serving a portion favors the ladle.
+everyday-7a1959f92ce3	pass	pass	pass	pass	pass	The soil must be scooped intact. Mistaking the target for the stem favors shears.
+everyday-7b33d20634c0	pass	pass	pass	pass	pass	Mass is distinct from spatial extent. Switching the measured quantity to length selects the ruler.
+everyday-69376154636a	pass	pass	pass	pass	pass	This is an elapsed interval. Treating temperature as the target selects the thermometer.
+everyday-b0294580c7c2	pass	pass	pass	pass	pass	A recessed cross needs a matching driver. Mistaking recess for external faces favors a socket.
+everyday-684ad339890f	pass	pass	pass	pass	pass	Positioning the light at the gaze direction works on the move. Switching to the support of a stationary candle selects the holder.
+everyday-7def8a1fe029	pass	pass	pass	pass	pass	Rays bend upon crossing an interface. Treating crossing as a bounce suggests reflection.
+everyday-6b764d6af465	pass	pass	pass	pass	pass	A brief flow of accumulated charge explains the noise. Treating the sound as a chemical energy release suggests combustion.
+everyday-6cdc4c5562c4	pass	pass	pass	pass	pass	Warmed gas requires greater volume under the stated pressure. Mistaking the change for liquid droplet formation favors condensation.
+everyday-c02e4d29d97f	pass	pass	pass	pass	pass	Persistence of velocity accounts for the motion. Substituting a pulling field favors magnetic attraction.
+everyday-bb96aec026a2	pass	pass	pass	pass	pass	Adhesion within fine channels explains entry. Treating the motion as driven only by descent selects the gravity option.
+everyday-41cf47c1b2ad	pass	pass	pass	pass	pass	Visual angle changes while width remains fixed. Treating the width itself as changing points to shrinkage.
+everyday-5b02566c7323	pass	pass	pass	pass	pass	A new oxide is formed. Mistaking the flakes for mechanically removed substrate selects abrasion.
+everyday-69ea7403e039	pass	pass	pass	pass	pass	The travel delay signals a reflection from a distant surface. Assigning the delayed sound to continued vibration inside the speaker selects the alternative.
+everyday-dff9560539dc	pass	pass	pass	pass	pass	Leaving molecules carry energy away. Confusing liquid-to-vapor with liquid-to-solid points to freezing.
+everyday-d1316dae6530	pass	pass	pass	pass	pass	Frosted irregularities redistribute the propagation directions. Mistaking redistribution for convergence points to focusing.
+everyday-598cf60b05a9	pass	pass	pass	pass	pass	The grains disperse into a solvent. Confusing solvation with a pure phase change points to melting.
+everyday-8c693dbfa8b2	pass	pass	pass	pass	pass	Trapped gas occupies a decreased volume. Mistaking the pressure change for removal of exterior air points to suction.
+everyday-80e878b82718	pass	pass	pass	pass	pass	Fluid pressure yields a net upward force. Treating it as a field between solids selects magnetic repulsion.
+everyday-0aae4aeda6ef	pass	pass	pass	pass	pass	Water enters the vapor phase and leaves solid solute. Confusing this with separation at a barrier points to filtration.
+everyday-3de1f3fda0bc	pass	pass	pass	pass	pass	A sampling interval approaching a spoke advance can reverse apparent motion. Treating the filmed reversal as mechanical suggests a slipping joint.
+everyday-0060a4f363df	pass	pass	pass	pass	pass	Increasing friction addresses the slip. Mistakenly smoothing the surface points to wax.
+everyday-1eb67870476f	pass	pass	pass	pass	pass	A bolt anchors the door to the frame. Mistaking anchoring for limiting travel selects the doorstop.
+everyday-dd2ebe4c4fd6	pass	pass	pass	pass	pass	Holes permit draining while retaining pasta. Confusing draining with serving points to a closed vessel.
+everyday-97eab97c52b8	pass	pass	pass	pass	pass	Friction resists sliding. Mistakenly lowering friction selects the polished layer.
+everyday-fa2b7389f852	pass	pass	pass	pass	pass	A continuous seal excludes water. Confusing a seal with a point attachment selects the clip.
+everyday-d9e78478a37c	pass	pass	pass	pass	pass	Local outlets avoid wetting leaves. Switching the delivery point above the canopy favors the spray.
+everyday-7284868e5d81	pass	pass	pass	pass	pass	A yielding flat edge avoids damaging the coating. Switching from sliding to piercing favors the pointed tool.
+everyday-ee9f1ee7fc36	pass	pass	pass	pass	pass	An erasable pigment is required. Reversing the persistence requirement selects permanent dye.
+everyday-26e42afeb51e	pass	pass	pass	pass	pass	The needed measurement concerns acidity. Substituting airborne moisture favors the humidity sensor.
+everyday-8bd60f42788c	pass	pass	pass	pass	pass	Adding gas raises pressure. Confusing measurement with inflation points to the gauge.
+everyday-9a4212a7d411	pass	pass	pass	pass	pass	A point joint preserves rotation. Treating rotation as undesirable selects adhesion over the surface.
+everyday-6404c92537de	pass	pass	pass	pass	pass	A line permits lowering from the ground. Confusing load movement with raising a person selects the stool.
+everyday-f3304030352f	pass	pass	pass	pass	pass	Travel through the opening swaps the rays' relative heights. Treating the opening as a diffuse reflector points to the alternative.
+everyday-865259c0120c	pass	pass	pass	pass	pass	The materials are at the same temperature but heat leaves skin at different rates. Assigning the effect to ambient conditions selects the air-temperature distractor.
+everyday-f3253d9a608f	pass	pass	pass	pass	pass	The component of weight points downhill. Mistaking an opposing drag for the driving term selects the resistance distractor.
+everyday-9d527bb6d0f3	pass	pass	pass	pass	pass	At fixed length, increasing the restoring force raises frequency. Confusing tension with a length change leads to the alternative.
+everyday-ca7819d2f36f	pass	pass	pass	pass	pass	Retaining more incident energy gives greater heating. Treating the dark surface as rejecting light selects reflection.
+everyday-c03852f31bda	pass	pass	pass	pass	pass	Molecular mixing spreads the dye through the volume. Confusing mixing with downward concentration selects settling.
+everyday-b8879238119d	pass	pass	pass	pass	pass	The pressure imbalance pushes the cup toward the glass. Mistaking the cause for a field coupling favors magnetism.
+everyday-99ebac608f8b	pass	pass	pass	pass	pass	Less light is returned toward the eye. Inverting the optical direction points to the brighter alternative.
+everyday-e0cc6332fead	pass	pass	pass	pass	pass	The change in velocity is inward. Mistaking the turn for straight motion selects the linear alternative.
+auth-l140	pass	pass	pass	pass	pass	Seven appearances include one repeated person. Ignoring the overlap gives seven distinct names.
+auth-l202	pass	pass	pass	pass	pass	Neither branch passes. Removing the role filter admits the form.
+auth-l137	pass	pass	pass	pass	pass	The arrival is too early relative to registration. Reversing that comparison lets it pass.
+auth-l135	pass	pass	pass	pass	pass	Eight minutes is below the threshold. An extra five would put it in the other class.
+auth-l112	pass	pass	pass	pass	pass	A longer door pause increases stop time. Moving the delay into the travel segment changes the answer.
+auth-l163	pass	pass	pass	pass	pass	The original operations give twelve minus four plus two. Reversing the addition yields six.
+auth-l117	pass	pass	pass	pass	pass	Yesterday misses the required date even though its hour qualifies. Omitting the date would make it eligible.
+auth-l164	pass	pass	pass	pass	pass	Regular dates are Wednesday and Friday. If Wednesday is postponed by one day, Thursday becomes first.
+auth-l141	pass	pass	pass	pass	pass	Nine minus two and three leaves four. Removing two more leaves insufficient capacity.
+auth-l145	pass	pass	pass	pass	pass	The confirmation is the last requirement. Switching from both to either makes departure possible at the label time.
+auth-l171	pass	pass	pass	pass	pass	The choices cannot coexist. Replacing exclusive options with independent options admits inspection in the cabinet.
+auth-l173	pass	pass	pass	pass	pass	A side closure does not remove the archive visit, which is second. Misapplying the closure shifts the gallery to second.
+auth-l146	pass	pass	pass	pass	pass	The actual exclusions leave D. Misassigning the width restriction leaves C.
+auth-l169	pass	pass	pass	pass	pass	The two backs give two complete pairs. Dropping that requirement yields three.
+auth-l162	pass	pass	pass	pass	pass	The output is plum, pear, apple. Reversing the tie-break makes the apple second.
+auth-l21	pass	pass	pass	pass	pass	Either color is feasible. Confusing most likely with necessary gives yellow alone.
+auth-l72	pass	pass	pass	pass	pass	Melons rank above apples, followed by pears and the empty crate. Swapping the top pair leaves melons second.
+auth-l54	pass	pass	pass	pass	pass	Three days after Monday is Thursday. Advancing one additional day gives Friday.
+auth-l56	pass	pass	pass	pass	pass	Dividing 27 by three and taking four away gives five. Adding four instead gives thirteen.
+auth-l01	pass	pass	pass	pass	pass	The antecedent is given. Flipping its implication selects the explicit exemption.
+auth-l168	pass	pass	pass	pass	pass	Only motion with a north component changes that displacement. Misreading east as north adds one.
+auth-l196	pass	pass	pass	pass	pass	Four original plus four additions gives eight. Adding ten instead gives fourteen.
+auth-l07	pass	pass	pass	pass	pass	Red tops the chain. Reversing red-blue makes blue heaviest.
+auth-l111	pass	pass	pass	pass	pass	The priority sends it lower. Reversing priority sends it upper.
+auth-l17	pass	pass	pass	pass	pass	An open route remains feasible, and the suspended route does not. Inverting its status makes both feasible.
+auth-l23	pass	pass	pass	pass	pass	Half of the total time is 12. Starting the remaining leg at one quarter leaves three quarters of 24.
+auth-l58	pass	pass	pass	pass	pass	Equality does not meet the less-than trigger. Treating equality as sufficient sets off the warning.
+auth-l136	pass	pass	pass	pass	pass	The scan occurred at 10:03. Ignoring the clock offset places the recorded pickup first.
+auth-l08	pass	pass	pass	pass	pass	From east, left points north and right points south.
+auth-l106	pass	pass	pass	pass	pass	Two flips restore the initial side. Adding a third instead leaves the opposite side.
+auth-l147	pass	pass	pass	pass	pass	The second later chime is at eleven. Including the initial chime shifts the interval one hour earlier.
+auth-l167	pass	pass	pass	pass	pass	Urs holds the role at 13:00. Ignoring its transfer leaves Tess.
+auth-l20	pass	pass	pass	pass	pass	The forward implication allows other discounted purchases. Reversing it selects Thursday.
+auth-l165	pass	pass	pass	pass	pass	Two hundred divided by four is fifty. A half of it is one hundred.
+auth-l118	pass	pass	pass	pass	pass	History occupies the only assignment for Oak. Ignoring room exclusivity permits Music.
+auth-l37	pass	pass	pass	pass	pass	Chen then Asha come before Boram and Davi. Reversing the top pair leaves Chen second.
+auth-l71	pass	pass	pass	pass	pass	Arrival is within fourteen hundred to fourteen forty-five. Substituting fourteen fifteen moves it past the endpoint.
+auth-l84	pass	pass	pass	pass	pass	The original implication excludes damage on an unflagged record. Making the indication optional leaves damage undetermined.
+auth-l199	pass	pass	pass	pass	pass	Nested containment puts the dot inside all three. Reversing the outer relation makes it outside the largest.
+auth-l113	pass	pass	pass	pass	pass	Six less three and one leaves two. Allocating a single participant to each prior workshop leaves four.
+auth-l166	pass	pass	pass	pass	pass	The main entrance is five and two further is seven. Referencing four gives six.
+auth-l99	pass	pass	pass	pass	pass	Storage follows the vacated room under the given cascade. Suppressing the triggered reassignment leaves it in Y.
+auth-l203	pass	pass	pass	pass	pass	Ten people form five pairs. Using nine allows four complete pairs.
+auth-l130	pass	pass	pass	pass	pass	The third position has index two. Dropping the offset gives three.
+auth-l04	pass	pass	pass	pass	pass	The veto rules out passage despite sufficient yes votes. Dropping the second conjunct yields passage.
+auth-l161	pass	pass	pass	pass	pass	A missing red label rules out locking under the original rule. Switching its subject removes that restriction on locked drawers.
+auth-l73	pass	pass	pass	pass	pass	Presence fails the actual gate. Inverting the state and treating it as authorizing points to permission.
+auth-l174	pass	pass	pass	pass	pass	Each of three people needs one ticket for both trips. Misapplying the coverage to one person adds a fourth.
+auth-l19	pass	pass	pass	pass	pass	The effective count is even. Including the blocked press makes it odd.
+auth-l170	pass	pass	pass	pass	pass	Mid still directly precedes East. Misplacing the detour before the destination makes Bend the predecessor.
+auth-l36	pass	pass	pass	pass	pass	One absent approval blocks release under conjunction. Replacing it with disjunction permits release.
+auth-l144	pass	pass	pass	pass	pass	The net position is one east and the target three east. A planted net two leaves one.
+auth-l18	pass	pass	pass	pass	pass	The blue bowl excludes all glass. Making the prohibition depend on opacity wrongly admits transparent glass.
+auth-l06	pass	pass	pass	pass	pass	Bea has fewest penalties. Reversing criteria puts Cai first.
+auth-l114	pass	pass	pass	pass	pass	The 41 exceeds 40. Misreading it as 40 removes the only higher rank.
+auth-l92	pass	pass	pass	pass	pass	The signed sum is five. Counting all movements as north gives thirteen.
+auth-l87	pass	pass	pass	pass	pass	The universal statement gives eligibility. Replacing it with a merely existential statement leaves this individual case open.
+auth-l139	pass	pass	pass	pass	pass	Section order puts history first. Prioritizing date puts the older science book first.
+auth-l109	pass	pass	pass	pass	pass	Negative three plus eight is positive five. A sign error reports the same magnitude on the other side.
+auth-l50	pass	pass	pass	pass	pass	The landing is 2+5-3+1. Adding two at the last step instead gives six.
+auth-l143	pass	pass	pass	pass	pass	Exactly thirty days fails the strict condition. Making it inclusive selects the record.
+auth-l194	pass	pass	pass	pass	pass	Starting at minus two and adding three gives plus one. Reversing the terminal sign gives one below.
+auth-l86	pass	pass	pass	pass	pass	The initial token moves from Lila to Mira, then Nara. Suppressing its second transfer leaves it with Mira.
+auth-l115	pass	pass	pass	pass	pass	There are 38 usable, and 33 occupied. Counting all usable places gives 38.
+auth-l53	pass	pass	pass	pass	pass	The permission covers two brushes. Treating all items as shared admits all three.
+auth-l76	pass	pass	pass	pass	pass	The instrument excludes singers. Since the member is in the group, the other category is required. Flipping the exclusion to a direct requirement selects the vocal category.
+auth-l33	pass	pass	pass	pass	pass	The original inclusion rule excludes the drum. Reversing both the implication direction and its qualifying property makes an uninsured object sufficient.
+auth-l70	pass	pass	pass	pass	pass	The second task must be incorrect. Mistaking that criterion for correctness awards the bonus.
+auth-l55	pass	pass	pass	pass	pass	The outer digits match. Flipping the comparison admits the code.
+auth-l116	pass	pass	pass	pass	pass	The original first appendix becomes second, hence B. Never renaming would keep A.
+auth-l52	pass	pass	pass	pass	pass	An offset of two makes the first digit five. An offset of three makes it six.
+auth-l35	pass	pass	pass	pass	pass	The permitted integers are 26 and 27. Mistaking the excluded endpoint for a required endpoint gives 28.
+auth-l195	pass	pass	pass	pass	pass	Five minutes fails at least ten while fifteen passes. Treating ten as the maximum flips the choice.
+auth-l105	pass	pass	pass	pass	pass	The cancellation stamp removes the reservation. Omitting it leaves the default.
+auth-l34	pass	pass	pass	pass	pass	Both intervals must be subtracted. Omitting registration shifts departure fifteen minutes later.
+auth-l69	pass	pass	pass	pass	pass	With a connected cord and charged battery only the bulb remains. Reversing the charge reading makes the battery fault definitive under the exactly-one rule.
+auth-l05	pass	pass	pass	pass	pass	A needs a witness inside the restricted set. Counting a frameless witness permits D.
+auth-l172	pass	pass	pass	pass	pass	The gate closes sixty-five minutes after midnight and the shift begins ten minutes before, giving seventy-five. Reducing the second interval by fifteen gives sixty.
+auth-l38	pass	pass	pass	pass	pass	With three exclusions only the square is left. Switching the empty location from circle to square leaves circle.
+auth-l197	pass	pass	pass	pass	pass	The original is Friday. Moving later gives Saturday, while moving earlier gives Thursday.
+auth-l57	pass	pass	pass	pass	pass	Twenty-four is the first positive common multiple of eight and twelve. Replacing twelve by sixteen moves the overlap to sixteen.
+auth-l49	pass	pass	pass	pass	pass	With insertion before Faisal, Hugo is first after Ema exits. Inserting behind Faisal instead leaves Faisal first.
+auth-l201	pass	pass	pass	pass	pass	Forty-eight exceeds forty-four and forty-two does not. Inverting the test selects the narrow gate.
+auth-l93	pass	pass	pass	pass	pass	The adjacent pair reduces the count by one. Inverting the adjacency criterion leaves all six.
+auth-l95	pass	pass	pass	pass	pass	The alternate destination applies. Reversing the meaning of the check selects the archive.
+auth-l198	pass	pass	pass	pass	pass	Six will remain, so two more are needed. Ignoring the departure leaves one missing.
+auth-l200	pass	pass	pass	pass	pass	The swap moves Y into the first slot. Reading the stale log leaves X there.
+auth-l90	pass	pass	pass	pass	pass	The unpaid fee condition activates the smaller allowance. Omitting it yields the ordinary allowance.
+auth-l138	pass	pass	pass	pass	pass	Holding a necessary credential does not prove access. Applying the converse gives definite access.
+auth-l82	pass	pass	pass	pass	pass	An odd number swaps the orientation. Counting all changes as paired leaves the initial state.
+auth-l66	pass	pass	pass	pass	pass	Eight meets neither free group as written. Including the endpoint makes it free.
+auth-l148	pass	pass	pass	pass	pass	The second code begins with the larger endpoint. Reversing comparison selects the first.
+auth-l193	pass	pass	pass	pass	pass	The remaining prerequisite is unmet. Conflating the two records mistakenly makes it complete.
+auth-l134	pass	pass	pass	pass	pass	The exception overrides availability. Omitting it admits the group.
+auth-l03	pass	pass	pass	pass	pass	Modulo four gives the second entry. Starting the next cycle one position late yields the third.
+auth-l02	pass	pass	pass	pass	pass	The two allowed locations are exhaustive. Inverting the search result selects the checked location.
+auth-l103	pass	pass	pass	pass	pass	Adding six and halving yields ten. Subtracting six again and halving yields four.
+auth-l40	pass	pass	pass	pass	pass	The load is under the limit and the container is sealed. Flipping the exception makes it prohibit entry.
+auth-l107	pass	pass	pass	pass	pass	Only the rental category maps to the observed folder. Swapping destinations selects the utility category.
+auth-l94	pass	pass	pass	pass	pass	Matching the ticket selects the later service. Prioritizing departure sequence instead selects the first.
+auth-l133	pass	pass	pass	pass	pass	Presence on shelf two blocks an order. Replacing both-absence with some-absence permits one.
+auth-l39	pass	pass	pass	pass	pass	Equipment priority leaves three. Reversing priority funds all five training credits.
+auth-l142	pass	pass	pass	pass	pass	The conflict rule gives Legal. Prioritizing the receipt classification sends it to Accounting.
+auth-l22	pass	pass	pass	pass	pass	A shared destination maps to the same bag. Switching the key to the differing return addresses yields separate bags.
+auth-l108	pass	pass	pass	pass	pass	Six minutes exceeds the five-minute gap, making 09:20 first. Four minutes fits the earlier connection.
+auth-l24	pass	pass	pass	pass	pass	Reversing the precedence rule switches the applicable destination.
+auth-l89	pass	pass	pass	pass	pass	The morning restriction puts Toni there, leaving Vik for evening. Switching the restriction swaps their assignments.
+auth-l96	pass	pass	pass	pass	pass	The actual comparison is three against four. Treating the nonred count as three would make the two counts equal.
+auth-l61	pass	pass	pass	pass	pass	Adding four to two and subtracting one from three yields (6,2). Flipping the vertical sign gives (6,4).
+auth-l127	pass	pass	pass	pass	pass	The exclusive rule selects Lee. Making it inclusive admits both.
+auth-l180	pass	pass	pass	pass	pass	One of two street doors closes. Putting the closure elsewhere leaves two open on the street.
+auth-l16	pass	pass	pass	pass	pass	Four times three is the largest allowable multiple. Fourteen minus twelve is two. Two packs of five leave four.
+auth-l149	pass	pass	pass	pass	pass	The fixed boxes carry eighteen, leaving two. A planted combined box count of sixteen leaves four, requiring two envelopes.
+auth-l177	pass	pass	pass	pass	pass	The nondefective branch selects stock. Changing its destination gives inspection.
+auth-l65	pass	pass	pass	pass	pass	Only R lies strictly between Q and S. Moving the endpoints back one landmark makes Q the only interior checkpoint.
+auth-l126	pass	pass	pass	pass	pass	A distant claim needs a sponsor. Removing that prerequisite grants priority.
+auth-l104	pass	pass	pass	pass	pass	The sequence ends with Noor followed by Pia. Reversing the adjacent pair puts Omar immediately before Pia.
+auth-l47	pass	pass	pass	pass	pass	Under the stated scope Ivo is excluded. Dropping the exception includes Ivo.
+auth-l68	pass	pass	pass	pass	pass	Fifteen liters leave, giving nine. Reversing the flow adds fifteen instead and gives 39.
+auth-l09	pass	pass	pass	pass	pass	Capacity is five minus two. Miscounting reserved places gives four.
+auth-l28	pass	pass	pass	pass	pass	The exception admits the visitor. Omitting it treats the lack of registration as disqualifying.
+auth-l43	pass	pass	pass	pass	pass	Contraposition excludes tower visibility. Mistaking the two views for complementary sets gives visibility there.
+auth-l25	pass	pass	pass	pass	pass	Inclusive counting gives six. Omitting the occupied chair yields five.
+auth-l209	pass	pass	pass	pass	pass	Ten less two gives eight. Reversing the operation gives twelve.
+auth-l63	pass	pass	pass	pass	pass	The actual gap grows by three per click, giving nine. Replacing five with four gives a gap of six.
+auth-l75	pass	pass	pass	pass	pass	The final command wins. Dropping the third update leaves the second.
+auth-l178	pass	pass	pass	pass	pass	Two units is less deviation than six. Confusing signed value with magnitude selects minus six.
+auth-l210	pass	pass	pass	pass	pass	Two increments give ten. Including the invalid pulse adds another increment.
+auth-l124	pass	pass	pass	pass	pass	The rates sum to eight plus eight plus twelve. Applying the higher rate twice adds four.
+auth-l207	pass	pass	pass	pass	pass	Green alone remains after excluding red and reuse of blue. Excluding green instead leaves red.
+auth-l189	pass	pass	pass	pass	pass	Only desk three is in the listed set below five. Counting all numerical labels yields four.
+auth-l45	pass	pass	pass	pass	pass	The positive multiples of six reach 24 after twenty. Multiples of seven first reach 21.
+auth-l155	pass	pass	pass	pass	pass	Two rightward steps reach four. Including the starting slot reaches three.
+auth-l80	pass	pass	pass	pass	pass	Touching excludes it under the stated convention. Including the boundary changes the classification.
+auth-l154	pass	pass	pass	pass	pass	Symmetric removal preserves the old fourth. Removing the first two leaves original seats three through seven, centered at five.
+auth-l122	pass	pass	pass	pass	pass	The earlier second check occurred out of order. Removing the sequencing requirement would make it sufficient.
+auth-l27	pass	pass	pass	pass	pass	Role exclusivity leaves Ben. Replacing exclusivity with role identity gives Anya.
+auth-l60	pass	pass	pass	pass	pass	The third arrival completes the first cycle. Skipping the first arrival makes the fourth complete the counter.
+auth-l184	pass	pass	pass	pass	pass	The actual shared downstream component is the checkpoint. Replacing that component with the first branch location gives the hall.
+auth-l158	pass	pass	pass	pass	pass	The last digit is odd. Reversing the parity classification chooses the upper shelf.
+auth-l12	pass	pass	pass	pass	pass	Opposite velocity signs increase separation. Mistaking the directions for equal gives no change.
+auth-l185	pass	pass	pass	pass	pass	The remaining twenty-five minutes leave the end at 14:25. Spending an extra five before the hour gives 14:20.
+auth-l48	pass	pass	pass	pass	pass	Twelve plus eleven minus five yields eighteen. Deducting four gives nineteen.
+auth-l183	pass	pass	pass	pass	pass	Sunday fails the weekday rule. Omitting it removes the only obstacle.
+auth-l132	pass	pass	pass	pass	pass	Nine were clean and three change category, making twelve. Suppressing the transfer leaves nine.
+auth-l182	pass	pass	pass	pass	pass	The second gains three per second, or nine. Swapping the rate assignment reverses who is ahead.
+auth-l100	pass	pass	pass	pass	pass	The joint requirements identify the wooden circle. Changing one material predicate identifies the metal circle.
+auth-l192	pass	pass	pass	pass	pass	Thursday and Friday are covered. Excluding activation shifts coverage to Friday and Saturday.
+auth-l15	pass	pass	pass	pass	pass	The original count gives A27. Swapping counts admits AB2.
+auth-l150	pass	pass	pass	pass	pass	The only two users must be the two blue users. Reversing the eligible subset selects the other two names.
+auth-l215	pass	pass	pass	pass	pass	A surrounding border contains the box. Reversing that containment makes outside placement compatible with being in the box.
+auth-l191	pass	pass	pass	pass	pass	The last request opens it. Omitting that request leaves the previous closed state.
+auth-l176	pass	pass	pass	pass	pass	Q moves to desk one in the swap. Following the initial location instead sends Q to desk three.
+auth-l131	pass	pass	pass	pass	pass	Two meet both requirements. Ignoring the material includes all five disks.
+auth-l79	pass	pass	pass	pass	pass	Three increments give 116. Inclusive counting uses two increments and gives 115.
+auth-l157	pass	pass	pass	pass	pass	The count stays fifty. Misclassifying the transfer as departure leaves forty-four.
+auth-l125	pass	pass	pass	pass	pass	Running alone remains visible. Treating the changed flag as unchanged leaves a second visible flag.
+auth-l123	pass	pass	pass	pass	pass	The new row puts the star after the triangle. Using the original direction gives the square.
+auth-l62	pass	pass	pass	pass	pass	The three actual abbreviations qualify. Incorrectly adding the familiar entries gives six.
+auth-l128	pass	pass	pass	pass	pass	The intersection is 10 to 12. Substituting the union yields 9 to 13.
+auth-l44	pass	pass	pass	pass	pass	The unused letter is K. Ignoring one-to-one assignment and copying the left assignment would give L.
+auth-l46	pass	pass	pass	pass	pass	Doubling eight yields sixteen. Doubling five before adding three yields thirteen.
+auth-l31	pass	pass	pass	pass	pass	Clockwise traversal then reaches Sun. Reversing the direction reaches Cloud.
+auth-l85	pass	pass	pass	pass	pass	The digit is terminal. Reversing the block order puts it first.
+auth-l32	pass	pass	pass	pass	pass	Ten minus two gives eight. Counting a single surface as removed leaves nine.
+auth-l159	pass	pass	pass	pass	pass	Jae takes the other role at noon. Ignoring the swap leaves Rui there.
+auth-l51	pass	pass	pass	pass	pass	The exception cancels this requirement. Ignoring the exception retains it.
+auth-l97	pass	pass	pass	pass	pass	The original interval excludes Saturday. Extending the endpoint through Saturday includes it.
+auth-l152	pass	pass	pass	pass	pass	One enters and one leaves among passengers. Dropping the passenger departure gives four.
+auth-l26	pass	pass	pass	pass	pass	With office on one, studio remains on three. Reversing the comparison puts office on three.
+auth-l187	pass	pass	pass	pass	pass	Only ten to eleven is common. Ignoring the later start permits nine.
+auth-l211	pass	pass	pass	pass	pass	Two decreases of three yield six. Reversing the direction yields eighteen.
+auth-l120	pass	pass	pass	pass	pass	The activated detour omits N. Checking only the first link leaves no bypass.
+auth-l160	pass	pass	pass	pass	pass	The stated rank selects Bela. Switching to highest score favors Ana.
+auth-l129	pass	pass	pass	pass	pass	The forward cycle gives green, blue, red. The reverse cycle gives blue, red, green.
+auth-l181	pass	pass	pass	pass	pass	The reservation is present and the ID absent. Combining the checks incorrectly makes neither fail.
+auth-l151	pass	pass	pass	pass	pass	The mapping gives upward. Swapping the vertical pair gives downward.
+auth-l102	pass	pass	pass	pass	pass	Only sixty meets a minimum of forty-five. Only thirty meets the altered maximum.
+auth-l156	pass	pass	pass	pass	pass	The operator receives during the transit. Substituting a response for the middle handoff makes that response the sole interval event in the altered route.
+auth-l188	pass	pass	pass	pass	pass	Going south by six crosses the station and continues for two. Reversing the side gives two north.
+auth-l212	pass	pass	pass	pass	pass	The notebook occupies the center and the clock the right. Reversing that pair moves the clock to center.
+auth-l14	pass	pass	pass	pass	pass	Labels permit four kits. Requiring only one label leaves clips as the bottleneck at six.
+auth-l208	pass	pass	pass	pass	pass	The actual free period admits the later slot. Shifting its start to nine and end to noon admits only the earlier slot.
+auth-l119	pass	pass	pass	pass	pass	Six minus four identifies two doubles. Subtracting three instead makes it look like three.
+auth-l91	pass	pass	pass	pass	pass	No large box leaves, so twelve remain. Applying the five departures to that category yields seven.
+auth-l101	pass	pass	pass	pass	pass	The dual submission fails the exclusive condition. Switching to inclusive disjunction gives one prize.
+auth-l88	pass	pass	pass	pass	pass	Seventeen supports form four complete sets of four. Requiring three supports per unit instead permits five tables.
+auth-l29	pass	pass	pass	pass	pass	The indirect journey requires a change. Closing the network under direct reachability wrongly makes every trip direct.
+auth-l175	pass	pass	pass	pass	pass	It passes five, six and seven and stops at eight. Confusing passing with stopping gives seven.
+auth-l13	pass	pass	pass	pass	pass	The witnesses give opposite locations. Swapping the truth assignment switches the implied location.
+auth-l121	pass	pass	pass	pass	pass	The final disposal count is three, leaving fourteen. Using the old count gives twelve.
+auth-l153	pass	pass	pass	pass	pass	Tuesday afternoon is between the two. Reversing the first requirement makes Monday afternoon feasible.
+auth-l41	pass	pass	pass	pass	pass	Six minus three minus two leaves one. Starting from seven leaves two.
+auth-l30	pass	pass	pass	pass	pass	Monday precedes Wednesday. Inverting the tie-break selects the other applicant.
+auth-l74	pass	pass	pass	pass	pass	The textured six minus four leaves two. Using five for the textured group leaves one.
+auth-l64	pass	pass	pass	pass	pass	Six tags and three labels give a gap of three. Equal per-crate use gives zero.
+auth-l179	pass	pass	pass	pass	pass	Quiet does not imply a test. The unsupported converse claims it does.
+auth-l213	pass	pass	pass	pass	pass	Two exclusive Y and four shared give six. Treating Y as exclusive retains two.
+auth-l98	pass	pass	pass	pass	pass	The coordinates become five and seven. The sign flip in the vertical component gives five and one.
+auth-l11	pass	pass	pass	pass	pass	No box meets incompatible inequalities. Flipping bounds allows 28.
+auth-l81	pass	pass	pass	pass	pass	The repeated title adds no new class. Counting raw entries instead yields five.
+auth-l78	pass	pass	pass	pass	pass	The Saturday branch gives 10:00. Applying the weekday branch produces 08:00.
+auth-l83	pass	pass	pass	pass	pass	Removing one middle entry leaves Iris first. Expanding the removal to the prefix puts Kay first.
+auth-l214	pass	pass	pass	pass	pass	Only four meet both conditions. Ignoring submission counts six.
+auth-l186	pass	pass	pass	pass	pass	Twenty-seven loses to thirty after adjustment. Ranking raw scores favors Ina.
+auth-l42	pass	pass	pass	pass	pass	One person appears on both lists. Replacing intersection with union admits everyone.
+auth-l67	pass	pass	pass	pass	pass	The numbers are nineteen and twenty. Reversing the requested side yields nineteen.
+auth-l205	pass	pass	pass	pass	pass	The union has ten, leaving two. Miscounting the overlap as two produces a union of twelve, leaving nobody outside.
+auth-l190	pass	pass	pass	pass	pass	The leading dot excludes it. Dropping the exception accepts it.
+auth-l77	pass	pass	pass	pass	pass	The scanner preserves the card's status. Mistaking the saved field for time selects C.
+auth-l10	pass	pass	pass	pass	pass	Inclusive bounds admit Sunday. Making the upper bound strict excludes it as late.
+auth-l204	pass	pass	pass	pass	pass	Nine minus six gives three elapsed. Confusing remaining with elapsed yields six.
+auth-l206	pass	pass	pass	pass	pass	The rule places blue first. Reversing it puts green first despite the unchanged question.
+auth-l110	pass	pass	pass	pass	pass	Three repeated entries reduce the unique total to 22. Counting raw entries gives 25.
+auth-l59	pass	pass	pass	pass	pass	The shown color is orange. Reversing its mapping with purple makes it identify Friday.
+auth-c71	pass	pass	pass	pass	pass	Optical magnification fills more of the image. Reversing field-of-view scaling selects wide angle.
+auth-c102	pass	pass	pass	pass	pass	Physical clearance depends on dimensions. Substituting naming for measurement favors the labels.
+auth-c76	pass	pass	pass	pass	pass	The stop value measures duration. Confusing time of day with duration favors the wall clock.
+auth-c72	pass	pass	pass	pass	pass	Map positions establish proximity. Substituting lexical order selects A-to-Z sorting.
+auth-c133	pass	pass	pass	pass	pass	The armrests determine clearance. Ignoring protruding parts favors measuring only the seat.
+auth-c132	pass	pass	pass	pass	pass	A moving token identifies the active participant. Replacing a selective cue with equal cues favors giving everyone one.
+auth-c81	pass	pass	pass	pass	pass	Separating parcels gives air paths. Reversing the circulation condition favors a denser stack.
+auth-c60	pass	pass	pass	pass	pass	A range request fills the gap. Resetting progress unnecessarily starts from the beginning.
+auth-c131	pass	pass	pass	pass	pass	Scoring guides the bend. Confusing a shallow crease with a cut selects full separation.
+auth-c03	pass	pass	pass	pass	pass	The relationships are sequential. Confusing this with length organization favors sorting.
+auth-c09	pass	pass	pass	pass	pass	Text size addresses distance. Confusing visibility with carrying effort favors thinner stock.
+auth-c134	pass	pass	pass	pass	pass	A close acoustic comparison traces the source. Confusing device age with direct localization favors the oldest one.
+auth-c57	pass	pass	pass	pass	pass	Closer placement favors the interviewee during capture. Applying equal gain later raises noise along with the interview.
+auth-c33	pass	pass	pass	pass	pass	A mark on the inserted tool tracks depth. Switching the direction of measurement favors row spacing.
+auth-c84	pass	pass	pass	pass	pass	Changing orientation moves the glare. Confusing brightness with direction favors making the source brighter.
+auth-c15	pass	pass	pass	pass	pass	Damping preserves closure. Treating closure as undesirable favors holding it open.
+auth-c59	pass	pass	pass	pass	pass	A single orientation of a straight guide keeps the lines parallel. Mistaking a direction for a curved outline favors the circle template.
+auth-c11	pass	pass	pass	pass	pass	An expanded opening addresses clearance. Reversing the thickness constraint leads to adding paper.
+auth-c52	pass	pass	pass	pass	pass	A removable graphite mark meets the need. Switching to permanent marking selects the paint marker.
+auth-c82	pass	pass	pass	pass	pass	A level tray preserves clearance around the rim. Inverting the clearance effect favors steep tilt.
+auth-c16	pass	pass	pass	pass	pass	Bubble formation shows where air exits. Replacing flow detection with a visual pigment cue selects color comparison.
+auth-c14	pass	pass	pass	pass	pass	The scale compares loads directly. Confusing load with seam length favors D.
+auth-c135	pass	pass	pass	pass	pass	Clearance prevents unwanted actuation. Inverting contact and separation favors increasing interference.
+auth-c106	pass	pass	pass	pass	pass	A backing barrier catches seepage. Reversing the contact requirement favors putting the page directly on the table.
+auth-c39	pass	pass	pass	pass	pass	Lower heat controls the boil. Reversing the heating effect favors maximum heat.
+auth-c01	pass	pass	pass	pass	pass	Locating a session uses the program. Mistaking room information for presenter information favors the biography.
+auth-c110	pass	pass	pass	pass	pass	A sealed container limits drying. Reversing exposure favors leaving it open.
+auth-c34	pass	pass	pass	pass	pass	Watching the current surface reveals when it changes. Replacing direct evidence with perfect timing repeatability makes a preset alarm sufficient.
+auth-c56	pass	pass	pass	pass	pass	The backing blocks the view from behind. Reversing the visibility requirement favors the two-sided printing.
+auth-c35	pass	pass	pass	pass	pass	Connecting power supplies energy. Confusing consumption with replenishment selects brightness.
+auth-c137	pass	pass	pass	pass	pass	Rescaling can fit the lines. Confusing space savings with deletion favors removing the ending.
+auth-c114	pass	pass	pass	pass	pass	A level surface gives consistency. Mistaking random excess for a fixed measure favors making heaps.
+auth-c69	pass	pass	pass	pass	pass	A dry textured grip improves friction. Reversing that relationship favors the slick wrap.
+auth-c10	pass	pass	pass	pass	pass	Near-ear output serves privacy. Replacing localized sound with room-wide output favors the loudspeaker.
+auth-c129	pass	pass	pass	pass	pass	Contrast identifies the edge. Reversing its effect favors matching colors.
+auth-c42	pass	pass	pass	pass	pass	Open exposure lets air carry away moisture. Reversing the exposure requirement favors tight enclosure.
+auth-c113	pass	pass	pass	pass	pass	A narrow profile reduces drag. Reversing the exposed-area relationship favors pushing the broad face forward.
+auth-c37	pass	pass	pass	pass	pass	Changing to an unobstructed position helps. Mistaking distance for visibility favors the nearer obstructed seat.
+auth-c105	pass	pass	pass	pass	pass	An explicit title identifies the source. Relying on identical typography cannot distinguish it.
+auth-c06	pass	pass	pass	pass	pass	Local moisture can trigger the detector. Confusing wetness sensing with light sensing favors B.
+auth-c79	pass	pass	pass	pass	pass	Level rails remove the downhill component. Reversing gravity's effect favors increasing the slope.
+auth-c108	pass	pass	pass	pass	pass	Lighting opposite the writing hand clears the obstruction. Reversing the placement favors moving farther right.
+auth-c54	pass	pass	pass	pass	pass	A support prevents camera shake. Mistaking subject distance for camera stability favors the handheld distant setup.
+auth-c08	pass	pass	pass	pass	pass	Firmness gives direct physical evidence. Replacing the signal with origin selects the sign.
+auth-c36	pass	pass	pass	pass	pass	A soft separator protects the frames. Inverting protection into abrasion favors gravel.
+auth-c13	pass	pass	pass	pass	pass	Preventing transfer requires isolation. Inverting the goal favors direct wet contact.
+auth-c104	pass	pass	pass	pass	pass	Aiming toward the listener improves delivery. Inverting the direction selects turning away.
+auth-c107	pass	pass	pass	pass	pass	Lubricating the joint affects its friction. Mislocating the friction on the panel favors surface polish.
+auth-c58	pass	pass	pass	pass	pass	The corresponding marker identifies the route. Replacing identification with efficiency favors the short branch.
+auth-c112	pass	pass	pass	pass	pass	Page and paragraph identify the passage. Confusing approximation with exact location favors the rough indication.
+auth-c73	pass	pass	pass	pass	pass	Removing the obstruction frees the queue. Reversing the queue effect favors duplicating it.
+auth-c05	pass	pass	pass	pass	pass	Ridge spacing is pitch. Reflectance instead measures gloss.
+auth-c02	pass	pass	pass	pass	pass	Mechanical failure is direct evidence. Substituting a packaging cue selects the color.
+auth-c38	pass	pass	pass	pass	pass	Distinct names encode routing. Confusing shared appearance with identification favors blank tags.
+auth-c130	pass	pass	pass	pass	pass	Duplicate access works across homes. Confusing sequential sharing with simultaneous sharing favors passing the sheet.
+auth-c77	pass	pass	pass	pass	pass	Softening the adhesive preserves the surface. Mistaking removal of the substrate for removal of the adhesive favors cutting.
+auth-c78	pass	pass	pass	pass	pass	A rigid full-size enclosure protects against folds. Reversing that requirement favors creasing the drawing.
+auth-c55	pass	pass	pass	pass	pass	Warmth softens a heat-sensitive coating. Reversing the temperature effect favors freezing.
+auth-c07	pass	pass	pass	pass	pass	Attachment resists wind. Substituting a change in shape favors folding.
+auth-c80	pass	pass	pass	pass	pass	Ventilation removes residual odor. Inverting dilution into confinement favors closing every opening.
+auth-c103	pass	pass	pass	pass	pass	Covering intercepts falling dust. Inverting exposure versus protection favors leaving the shelf open.
+auth-c04	pass	pass	pass	pass	pass	A removable insert is suitable. Treating a lasting color mark as acceptable points to the highlighter.
+auth-c138	pass	pass	pass	pass	pass	Removable tabs avoid punctures. Reversing the attachment constraint favors staples.
+auth-c136	pass	pass	pass	pass	pass	Deflection shows local motion of air. Confusing finish with airflow favors inspecting the paint.
+auth-c83	pass	pass	pass	pass	pass	Keeping humidity away preserves crispness. Reversing the moisture effect favors leaving it open near steam.
+auth-c41	pass	pass	pass	pass	pass	A borrowing note supplies status. Confusing reduced information with improved tracking favors removing the label.
+auth-c70	pass	pass	pass	pass	pass	Removing the dust prevents it from being incorporated. Misclassifying it as preparation favors direct application.
+auth-c74	pass	pass	pass	pass	pass	A serial number disambiguates individual units. Mistaking shared appearance for identity favors guessing visually.
+auth-c12	pass	pass	pass	pass	pass	The operator's notice addresses temporary closures. Mistaking the transit stop for a trail information query favors the hiking map.
+auth-c101	pass	pass	pass	pass	pass	Opening a gap relieves pressure. Reversing clearance favors pushing the table toward the wall.
+auth-c40	pass	pass	pass	pass	pass	The stated internal date directly identifies version. Confusing it with filename length selects B.
+auth-c109	pass	pass	pass	pass	pass	A grippy underlayer keeps the mat in place. Inverting contact friction favors a polished layer.
+auth-c75	pass	pass	pass	pass	pass	Preparation dates give the order directly. Replacing a date with an unrelated visual attribute favors the ladle color.
+auth-c111	pass	pass	pass	pass	pass	Direct temperature readings exclude material effects. Substituting how the walls feel favors touch.
+auth-c53	pass	pass	pass	pass	pass	Unloaded storage avoids crushing. Reversing the effect of compression favors placing more weight on top.
+auth-c86	pass	pass	pass	pass	pass	Shallow portions expose more surface. Inverting this relationship favors a deep sealed container.
+auth-c145	pass	pass	pass	pass	pass	Insulation changes heat-transfer rate. Reversing that effect favors conductive tile.
+auth-c122	pass	pass	pass	pass	pass	Separate controls permit silent calls with an alarm. Confusing them favors disabling the alarm itself.
+auth-c120	pass	pass	pass	pass	pass	A compatible cleaner targets residue. Mistaking a new coating for removal favors retracing.
+auth-c116	pass	pass	pass	pass	pass	A contrasting flag is easier to locate. Reversing contrast favors matching the foliage.
+auth-c21	pass	pass	pass	pass	pass	Distance at fixed flight time increases with horizontal velocity. Reversing that relation selects decreasing launch speed.
+auth-c20	pass	pass	pass	pass	pass	Delivery evidence confirms a particular event. Substituting a rate estimate points to advertising.
+auth-c68	pass	pass	pass	pass	pass	A gentle sawing action cuts with less compression. Reversing the stress requirement favors forcing a blunt blade down.
+auth-c43	pass	pass	pass	pass	pass	Direction-indicating marks communicate the upright position. Mistaking a centered symmetric marking for a directional one favors the stripe.
+auth-c47	pass	pass	pass	pass	pass	Gentle supported handling limits stress. Reversing the tension requirement favors a sharp pull.
+auth-c88	pass	pass	pass	pass	pass	Use the identifier at the door. Confusing appearance with identity favors treating both as interchangeable.
+auth-c48	pass	pass	pass	pass	pass	A labeled layout retains mapping. Confusing count with mapping favors pooling.
+auth-c31	pass	pass	pass	pass	pass	Headspace accommodates expansion. Inverting the sign of the change favors filling completely.
+auth-c50	pass	pass	pass	pass	pass	Available seats are the direct capacity. Substituting a count of topics selects the agenda.
+auth-c90	pass	pass	pass	pass	pass	A common graduated vessel supports comparison. Ignoring cross-section favors original fill heights.
+auth-c64	pass	pass	pass	pass	pass	Moving closer shrinks the image under the given optics. Reversing the distance effect favors moving farther.
+auth-c124	pass	pass	pass	pass	pass	Fitted lids and upright carrying reduce spill risk. Inverting the containment effect favors open bowls filled to the edge.
+auth-c30	pass	pass	pass	pass	pass	A maintained dated page provides discoverability and version clarity. Mistaking redundancy for version clarity favors old repeated entries.
+auth-c17	pass	pass	pass	pass	pass	The receipt records actual charges. Substituting advertised pricing points to the catalog.
+auth-c146	pass	pass	pass	pass	pass	A low-light marker provides a local cue. Inverting visibility favors dark concealment.
+auth-c87	pass	pass	pass	pass	pass	Separate secured coils avoid overlap. Reversing that requirement favors loosely mixing them.
+auth-c127	pass	pass	pass	pass	pass	The index gives direct lookup. Confusing visual appearance with indexing favors the gallery.
+auth-c85	pass	pass	pass	pass	pass	A shorter broad base gives stability. Reversing support geometry favors the tall narrow design.
+auth-c147	pass	pass	pass	pass	pass	Turning can present the smaller crosswise size. Inverting clearance favors the widest face.
+auth-c142	pass	pass	pass	pass	pass	A resilient layer damps contact noise. Reversing damping versus rigidity favors a metal plate.
+auth-c28	pass	pass	pass	pass	pass	The low centered load improves stability. Reversing both directions favors the high sided load.
+auth-c24	pass	pass	pass	pass	pass	Reducing competing illumination restores contrast. Reversing the effect of competing light favors adding it.
+auth-c61	pass	pass	pass	pass	pass	A supported side keeps the flower upright. Mistaking added top load for support favors a hanging weight.
+auth-c126	pass	pass	pass	pass	pass	Separate facing copies keep each view correct. Ignoring mirror reversal favors one copy viewed through the back.
+auth-c119	pass	pass	pass	pass	pass	A shorter elastic under extension supplies tension. Reversing length versus extension favors a longer loop.
+auth-c46	pass	pass	pass	pass	pass	A rolling carrier lowers effort. Reversing the role of friction favors the abrasive wrap.
+auth-c125	pass	pass	pass	pass	pass	Drying first prevents transfer. Reversing contact timing favors pressing wet ink.
+auth-c139	pass	pass	pass	pass	pass	Covering and level support preserve layout. Inverting containment favors open tilt.
+auth-c144	pass	pass	pass	pass	pass	Separation removes the snag. Reversing the overlap condition favors carrying it closer.
+auth-c49	pass	pass	pass	pass	pass	A dry insulated layer limits transfer. Inverting the material requirement points to foil.
+auth-c97	pass	pass	pass	pass	pass	Closing the window limits a moisture source. Reversing the direction of transfer favors opening it.
+auth-c44	pass	pass	pass	pass	pass	Securing an alternate route removes the obstruction. Inverting the effect of exposed length favors an extra loop.
+auth-c128	pass	pass	pass	pass	pass	A longer thin tool can reach it. Reversing the length requirement favors a tool too short.
+auth-c148	pass	pass	pass	pass	pass	Aligning left and right identifies the horizontal midpoint. Swapping axes yields the other fold.
+auth-c89	pass	pass	pass	pass	pass	A mount frees the hands. Confusing grip comfort with hands-free use favors the larger handle.
+auth-c67	pass	pass	pass	pass	pass	A head-on view minimizes the offset. Reversing the angle effect favors greater sideways displacement.
+auth-c100	pass	pass	pass	pass	pass	Securing the fabric reduces overlap with the chairs. Reversing that contact effect favors increasing the overhang.
+auth-c26	pass	pass	pass	pass	pass	Selective emphasis distinguishes titles. Removing selectivity favors marking the whole page.
+auth-c93	pass	pass	pass	pass	pass	A sealed impermeable layer prevents exposure. Confusing absorption with waterproofing favors a sheet touching the notebook.
+auth-c29	pass	pass	pass	pass	pass	A matte finish reduces glare. Inverting the reflection requirement points to polishing.
+auth-c66	pass	pass	pass	pass	pass	A closed insulated vessel slows cooling. Reversing the exposure effect favors the uncovered bowl.
+auth-c63	pass	pass	pass	pass	pass	Still contact lets it set. Confusing inspection with bonding favors repeatedly separating it.
+auth-c51	pass	pass	pass	pass	pass	Fitted padding limits movement. Reversing the free-motion requirement favors empty space.
+auth-c92	pass	pass	pass	pass	pass	A shallow slope reduces the uphill force component. Inverting the rise-over-run relationship favors the steeper path.
+auth-c91	pass	pass	pass	pass	pass	A photograph preserves access. Mistaking possession of the source for duplication favors removing it.
+auth-c32	pass	pass	pass	pass	pass	Directed illumination meets the scope of the task. Reversing the coverage requirement favors broad lighting.
+auth-c19	pass	pass	pass	pass	pass	The base-to-tip span changes as the sun moves. Mistaking length for material composition points to D.
+auth-c141	pass	pass	pass	pass	pass	Tracing continuity identifies the end. Confusing color with continuity favors choosing a similar end.
+auth-c115	pass	pass	pass	pass	pass	Clearing the openings restores flow. Inverting obstruction leads to covering them further.
+auth-c123	pass	pass	pass	pass	pass	Lower placement ensures later use. Reversing feed order favors putting separators first.
+auth-c22	pass	pass	pass	pass	pass	Reproduction retains the original. Mistaking removal for duplication favors erasure.
+auth-c117	pass	pass	pass	pass	pass	A reflection gives a view without alteration. Ignoring the intact constraint favors breaking open the gap.
+auth-c98	pass	pass	pass	pass	pass	Changing only one orientation can restore matching. Rotating both equally preserves the mismatch.
+auth-c95	pass	pass	pass	pass	pass	A translucent selective cue meets both needs. Reversing the visibility requirement favors opaque paint.
+auth-c140	pass	pass	pass	pass	pass	Freeing the inlet increases available flow. Inverting the clearance requirement favors moving closer.
+auth-c27	pass	pass	pass	pass	pass	Wetness and active drops locate leakage. Confusing this with appearance favors the color check.
+auth-c65	pass	pass	pass	pass	pass	Status is the relevant distinction. Replacing it with text shape favors the vowel count.
+auth-c121	pass	pass	pass	pass	pass	Stowing the panel reduces width. Reversing the geometry favors full deployment.
+auth-c143	pass	pass	pass	pass	pass	Drying restricts flow. Reversing the effect of moisture favors working on a saturated edge.
+auth-c96	pass	pass	pass	pass	pass	Taring removes the bowl weight. Including it gives the total load.
+auth-c118	pass	pass	pass	pass	pass	Blotting lifts water at its location. Confusing relocation with removal favors a wide swipe.
+auth-c99	pass	pass	pass	pass	pass	A common reference supports alignment. Ignoring origin changes favors unrelated edge references.
+auth-c62	pass	pass	pass	pass	pass	The basin walls can catch low splash. Reversing the containment requirement favors moving the plate upward.
+auth-c25	pass	pass	pass	pass	pass	The attached handling instructions address drying. Substituting a sales schedule selects opening time.
+auth-c45	pass	pass	pass	pass	pass	Resewing restores the link. Confusing appearance with attachment points to polishing.
+auth-c23	pass	pass	pass	pass	pass	A permeable enclosure permits evaporation into flowing air. Inverting the airflow requirement favors a sealed vessel.
+auth-c18	pass	pass	pass	pass	pass	Mechanical compatibility requires geometry. Replacing dimensions with artwork points to A.
+auth-c94	pass	pass	pass	pass	pass	Fine grit reduces scratch depth. Reversing the particle-size relationship favors coarse grit.
+cs-p010	pass	pass	pass	pass	pass	Dimensions decide fit. Replacing them with appearance selects irrelevant visual cues.
+cs-p089	pass	pass	pass	pass	pass	Route length is nonzero and displacement cancels. Confusing the quantities gives the wrong one.
+cs-p054	pass	pass	pass	pass	pass	Visual contrast helps detection. Reversing contrast favors a matching background.
+cs-p046	pass	pass	pass	pass	pass	A clip works regardless of magnetic material. Overgeneralizing from iron favors the magnet.
+cs-p086	pass	pass	pass	pass	pass	Selective reporting preserves privacy. Confusing verification with disclosure favors showing the list.
+cs-p047	pass	pass	pass	pass	pass	A dry path avoids the surface. Reversing the overlap criterion favors crossing it.
+cs-p094	pass	pass	pass	pass	pass	A return envelope uses its designated destination. Reusing the inbound direction sends it back to the student.
+cs-p085	pass	pass	pass	pass	pass	Removing the obstacle restores travel, supporting contact. Substituting appearance gives no causal account.
+cs-p082	pass	pass	pass	pass	pass	A confirmation targets the disputed order. A property of the speaker does not.
+cs-p041	pass	pass	pass	pass	pass	Toggling the suspected source tests its role. Confusing labeling with a causal test points to appearance.
+cs-p093	pass	pass	pass	pass	pass	Thirteen precedes fourteen in the stated order. Inversion selects a later number.
+cs-p049	pass	pass	pass	pass	pass	Turning clearance is a separate constraint. Substituting appearance gives the wrong measurement.
+cs-p044	pass	pass	pass	pass	pass	An outer barrier blocks rain. Reversing the role of moisture favors wrapping with a wet layer.
+cs-p034	pass	pass	pass	pass	pass	A cover catches settling dust. Reversing shielding favors open storage.
+cs-p007	pass	pass	pass	pass	pass	Edge sealing blocks the actual path. Confusing appearance with leakage favors tinting the pane.
+cs-p057	pass	pass	pass	pass	pass	Low transmission conceals printed contents. Reversing transparency points to a clear envelope.
+cs-p060	pass	pass	pass	pass	pass	Separating the load protects the fruit. Inverting compression favors putting it underneath.
+cs-p003	pass	pass	pass	pass	pass	Returning headlight illumination makes the patch visible. Confusing absorption with return favors dark cloth.
+cs-p043	pass	pass	pass	pass	pass	A thin gripper fits. Reversing clearance favors the wider hand.
+cs-p087	pass	pass	pass	pass	pass	The later time fits the window. Confusing earliest with latest imposes a false deadline.
+cs-p008	pass	pass	pass	pass	pass	The keyboard legend locates the input. Substituting cable appearance points to an unrelated attribute.
+cs-p083	pass	pass	pass	pass	pass	Old-room arrivals see a notice there. Misplacing it elsewhere misses that group.
+cs-p056	pass	pass	pass	pass	pass	External cooling preserves volume. Confusing energy transfer with matter transfer favors adding ice inside.
+cs-p095	pass	pass	pass	pass	pass	A signature completes the record. Confusing template with authorization favors the blank copy.
+cs-p090	pass	pass	pass	pass	pass	The condition is unmet. Changing opt-in to assumed permission favors publishing.
+cs-p002	pass	pass	pass	pass	pass	Bubble origin localizes a leak. Inverting local proximity selects a distant point.
+cs-p050	pass	pass	pass	pass	pass	Inward alignment catches the lip. Reversing contact conditions favors outward folding.
+cs-p018	pass	pass	pass	pass	pass	Mass distinguishes the closed tins. Substituting a known identical property cannot do so.
+cs-p059	pass	pass	pass	pass	pass	A separate shelf carries the load. Reversing the effect of weight favors adding more.
+cs-p013	pass	pass	pass	pass	pass	Counting stock directly addresses capacity. Confusing storage appearance with inventory favors tray color.
+cs-p055	pass	pass	pass	pass	pass	Outward smoothing clears air to an open edge. Inverting the escape requirement seals it in.
+cs-p091	pass	pass	pass	pass	pass	Summing equal units gives the total. Confusing unit and bundle measurements favors one listed weight.
+cs-p098	pass	pass	pass	pass	pass	An alternative cause defeats proof. Confusing possible with exclusive makes rain seem certain.
+cs-p096	pass	pass	pass	pass	pass	Fixed geometry controls confounding. Reversing the experimental logic favors changing distance.
+cs-p097	pass	pass	pass	pass	pass	A version label distinguishes the final. Confusing topic with state favors the shared heading.
+cs-p053	pass	pass	pass	pass	pass	Inside width controls fit. Confusing axial length with crosswise clearance gives the wrong match.
+cs-p048	pass	pass	pass	pass	pass	Separate capture from private playback. Confusing private and public output favors a loudspeaker.
+cs-p088	pass	pass	pass	pass	pass	The current notice supersedes the ordinary schedule. Reversing priority favors the usual hours.
+cs-p004	pass	pass	pass	pass	pass	Masking intercepts paint. Reversing the placement protects the intended painted strip instead.
+cs-p012	pass	pass	pass	pass	pass	Vent orientation redirects the plume. Reversing it favors aiming toward the person.
+cs-p001	pass	pass	pass	pass	pass	A half volume is directly marked. Confusing full and partial calibration favors the brim.
+cs-p011	pass	pass	pass	pass	pass	A clip is reversible. Inverting permanence favors glue.
+cs-p042	pass	pass	pass	pass	pass	Height relative to the mark indicates volume change. Substituting color does not.
+cs-p019	pass	pass	pass	pass	pass	A tray is a barrier. Reversing contact favors placing the boots directly on the carpet.
+cs-p016	pass	pass	pass	pass	pass	Pulling the plug body directs force to the joint. Reversing the stress distinction favors pulling the cord.
+cs-p009	pass	pass	pass	pass	pass	Opening the light path increases exposure. Reversing its effect favors closing the curtain.
+cs-p052	pass	pass	pass	pass	pass	Reducing outside light preserves distinctions. Reversing contrast effects favors more glare.
+cs-p006	pass	pass	pass	pass	pass	Physical pressure spreads the dough. Treating motion in air as contact favors the raised roller.
+cs-p020	pass	pass	pass	pass	pass	Turning may fit a shorter cross-section. Confusing orientations favors leaving it upright.
+cs-p092	pass	pass	pass	pass	pass	Comparing amounts checks the transaction. Replacing a numerical identity with color does not.
+cs-p045	pass	pass	pass	pass	pass	Early visibility is useful. Reversing event order makes a late warning seem useful.
+cs-p015	pass	pass	pass	pass	pass	Free space protects the icing. Inverting the contact requirement favors putting weight directly on top.
+cs-p027	pass	pass	pass	pass	pass	A gravity reference determines level. Confusing agreement with a sloped edge for absolute level favors the floor line.
+cs-p081	pass	pass	pass	pass	pass	Elimination gives the other recipient. Duplicating the known assignment gives the wrong one.
+cs-p051	pass	pass	pass	pass	pass	The attached part carries the load. Confusing proximity with attachment favors the lid.
+cs-p014	pass	pass	pass	pass	pass	Larger text gives larger symbols. Inverting size versus legibility selects the reduction.
+cs-p084	pass	pass	pass	pass	pass	The return date ends the borrowing period. Swapping boundaries gives the opening date.
+cs-p058	pass	pass	pass	pass	pass	The printed direction indicates motion toward the user. Inverting it favors continuing to push.
+cs-p069	pass	pass	pass	pass	pass	Liquid identifies its own bowl. Substituting an unrelated dimension favors rim height.
+cs-p099	pass	pass	pass	pass	pass	Position determines which stop is next. Confusing inclusion with adjacency gives the wrong reply.
+cs-p111	pass	pass	pass	pass	pass	The sun's position changes shadow geometry. Confusing projection with true size favors a changing tree.
+cs-p017	pass	pass	pass	pass	pass	Uniform scale preserves shape. Ignoring the ratio favors unequal resizing.
+cs-p103	pass	pass	pass	pass	pass	The post-change map gives the current state. Reversing temporal applicability selects the earlier one.
+cs-p071	pass	pass	pass	pass	pass	A soft cloth blots or wipes safely. Inverting the scratch constraint favors the abrasive pad.
+cs-p104	pass	pass	pass	pass	pass	Keeping it nearby and wrapped serves both constraints. Reversing inventory retention favors disposal.
+cs-p070	pass	pass	pass	pass	pass	A tray catches drainage. Confusing drainage with retention favors sealing the holes.
+cs-p026	pass	pass	pass	pass	pass	A shared tool repeats the dimensions. Inverting size comparison selects the larger guide.
+cs-p080	pass	pass	pass	pass	pass	Water moves downslope. Reversing the grade favors lifting the edge beside the drain.
+cs-p030	pass	pass	pass	pass	pass	Low gradual pouring limits airborne scatter. Reversing impact effects favors a higher, faster pour.
+cs-p078	pass	pass	pass	pass	pass	Filling the gap gives support. Reversing the contact goal favors shortening another foot.
+cs-p107	pass	pass	pass	pass	pass	The two materials have distinct handling instructions. Overgeneralizing the base's permission gives the wrong method.
+cs-p074	pass	pass	pass	pass	pass	Separate slots isolate the bristles. Reversing contact requirements favors pressing them together.
+cs-p031	pass	pass	pass	pass	pass	The date carries ordering information. Replacing it with appearance gives the wrong selection rule.
+cs-p025	pass	pass	pass	pass	pass	Away from sun reduces local bias. Reversing the bias effect favors more sunlight.
+cs-p021	pass	pass	pass	pass	pass	Mixing distributes pigments. Reversing the mixing requirement favors untouched layers.
+cs-p072	pass	pass	pass	pass	pass	Sloping toward the back makes downhill motion inward. Reversing the component gives the wrong tilt.
+cs-p116	pass	pass	pass	pass	pass	At fixed total price the larger denominator yields lower unit cost. Inverting the relation favors the smaller package.
+cs-p038	pass	pass	pass	pass	pass	Aligned holes preserve circulation. Reversing blocking versus access favors a panel over the vents.
+cs-p039	pass	pass	pass	pass	pass	The cutout defines the illuminated area. Reversing transparency favors opening it elsewhere.
+cs-p109	pass	pass	pass	pass	pass	The named tray matches the request. Inverting the role of labels selects the untagged one.
+cs-p040	pass	pass	pass	pass	pass	An attachment holds the blanket. Inverting restraint favors increasing slickness.
+cs-p023	pass	pass	pass	pass	pass	Eighteen hours is past noon. Flipping the day period yields the morning alternative.
+cs-p108	pass	pass	pass	pass	pass	The two sources have different roles. Conflating timing with readiness treats the cue as proof.
+cs-p066	pass	pass	pass	pass	pass	The opening allows airflow. Inverting connectivity favors the closed wall.
+cs-p033	pass	pass	pass	pass	pass	An eye-level view minimizes parallax. Reversing the angle effect favors looking from farther above.
+cs-p079	pass	pass	pass	pass	pass	Diameter determines passage. Replacing geometry with appearance gives the wrong cue.
+cs-p024	pass	pass	pass	pass	pass	Fitting support removes travel room. Reversing the gap function favors more empty space.
+cs-p110	pass	pass	pass	pass	pass	Seventeen is odd. Ignoring the side convention favors remaining by the even houses.
+cs-p076	pass	pass	pass	pass	pass	The joint is the route to block. Misidentifying the path favors applying the strip elsewhere.
+cs-p073	pass	pass	pass	pass	pass	Matching the year ensures the weekday mapping. Substituting typography chooses the wrong cue.
+cs-p063	pass	pass	pass	pass	pass	Two reversals restore readability. Assuming none is needed favors ordinary writing.
+cs-p115	pass	pass	pass	pass	pass	Verifying file identity protects the editable original. Misclassifying the two copies favors deleting the wrong one.
+cs-p113	pass	pass	pass	pass	pass	Water contact defines the start. Confusing preparation with brewing moves it too early.
+cs-p064	pass	pass	pass	pass	pass	A holder isolates the ends. Reversing the contact requirement favors mixing with coins.
+cs-p035	pass	pass	pass	pass	pass	Clearing the indicator restores the viewing path. Inverting opacity favors covering it further.
+cs-p101	pass	pass	pass	pass	pass	The excess is one. Confusing total with surplus counts both.
+cs-p028	pass	pass	pass	pass	pass	An opaque cover restricts viewing. Inverting exposure favors displaying the pages.
+cs-p068	pass	pass	pass	pass	pass	Raising the boundary gives more clearance. Reversing the spatial relation favors moving lower.
+cs-p105	pass	pass	pass	pass	pass	A refrigerator can satisfy both bounds. Ignoring the minimum selects the freezer.
+cs-p036	pass	pass	pass	pass	pass	Outward orientation exposes the code. Inverting access favors pushing it farther in.
+cs-p106	pass	pass	pass	pass	pass	Position three follows the first two. Reversing retrieval priority puts it last.
+cs-p112	pass	pass	pass	pass	pass	A closed path reduces exchange. Reversing that relationship gives the other explanation.
+cs-p062	pass	pass	pass	pass	pass	Restoring power enables operation. Confusing the desired duration with the power source selects a longer setting.
+cs-p075	pass	pass	pass	pass	pass	Observing the surface controls filling. Substituting cap appearance supplies no volume cue.
+cs-p061	pass	pass	pass	pass	pass	A prop resists closure. Reversing the supporting direction favors an added weight.
+cs-p029	pass	pass	pass	pass	pass	Higher opacity limits bleed-through. Reversing transmission favors a more see-through sheet.
+cs-p077	pass	pass	pass	pass	pass	Rotation restores the intended orientation. Confusing color with direction favors a darker backing.
+cs-p100	pass	pass	pass	pass	pass	A zone conversion preserves the instant. Confusing labels with moments schedules a different one.
+cs-p022	pass	pass	pass	pass	pass	A cap contains small waves. Reversing closure favors the open vessel.
+cs-p065	pass	pass	pass	pass	pass	Local light exposes the entry orientation. Misplacing illumination favors the opposite wall.
+cs-p037	pass	pass	pass	pass	pass	Shortening raises it. Inverting the length relationship favors lengthening.
+cs-p102	pass	pass	pass	pass	pass	Ending times answer the question directly. Swapping start and end uses a different criterion.
+cs-p067	pass	pass	pass	pass	pass	A gentle trial may remove the line. Confusing covering with removal favors tracing.
+cs-p005	pass	pass	pass	pass	pass	Matching identifies the suitable product family. Inverting the selection rule favors a mismatch.
+cs-p032	pass	pass	pass	pass	pass	Interior lighting reaches the batch. Confusing light directed into the room with target illumination favors exterior brightness.
+cs-p114	pass	pass	pass	pass	pass	Captions preserve information in a silent format. Confusing channel and volume favors a louder speaker.
+logic-gen-001	pass	pass	pass	pass	pass	Reverse Measure before Trim. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-002	pass	pass	pass	pass	pass	Reverse Pot before Water. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-003	pass	pass	pass	pass	pass	Reverse Frame before Store. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-004	pass	pass	pass	pass	pass	Reverse Sort before File. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-005	pass	pass	pass	pass	pass	Reverse Light before Mark. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-006	pass	pass	pass	pass	pass	Reverse Capture before Mix. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-007	pass	pass	pass	pass	pass	Reverse Disassemble before Clean. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-008	pass	pass	pass	pass	pass	Reverse Dress before Launch. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-009	pass	pass	pass	pass	pass	Reverse Cure before Shape. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-010	pass	pass	pass	pass	pass	Reverse Close before Verify. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-011	pass	pass	pass	pass	pass	Reverse Lilac before Copper. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-012	pass	pass	pass	pass	pass	Reverse Weigh before Wipe. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-013	pass	pass	pass	pass	pass	Reverse Update before Index. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-014	pass	pass	pass	pass	pass	Reverse Crest before Hollow. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-015	pass	pass	pass	pass	pass	Reverse Calibrate before Proof. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-016	pass	pass	pass	pass	pass	Reverse Place before Trace. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-017	pass	pass	pass	pass	pass	Change the exclusion between Atlas and Memoir to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-018	pass	pass	pass	pass	pass	Change the exclusion between Stationery and Spices to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-019	pass	pass	pass	pass	pass	Change the exclusion between Callers and Calendar to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-020	pass	pass	pass	pass	pass	Change the exclusion between Compass and Poster to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-021	pass	pass	pass	pass	pass	Change the exclusion between August and March to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-022	pass	pass	pass	pass	pass	Change the exclusion between Orchid and Lichen to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-023	pass	pass	pass	pass	pass	Change the exclusion between Talk and Workshop to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-024	pass	pass	pass	pass	pass	Change the exclusion between Orchard and Shed to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-025	pass	pass	pass	pass	pass	Change the exclusion between Sketch and Notebook to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-026	pass	pass	pass	pass	pass	Change the exclusion between Track and Station to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-027	pass	pass	pass	pass	pass	Change the exclusion between Song and Dance to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-028	pass	pass	pass	pass	pass	Change the exclusion between Plum and Fig to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-029	pass	pass	pass	pass	pass	Change the exclusion between Square and Arc to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-030	pass	pass	pass	pass	pass	Change the exclusion between Linen and Wool to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-031	pass	pass	pass	pass	pass	Change the exclusion between Depot and Tower to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-032	pass	pass	pass	pass	pass	Change the exclusion between Pier and Ridge to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-033	pass	pass	pass	pass	pass	Reverse Receive before Count. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-034	pass	pass	pass	pass	pass	Reverse Race before Swim. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-035	pass	pass	pass	pass	pass	Reverse Pantry before Oven. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-036	pass	pass	pass	pass	pass	Reverse Saturn before Jupiter. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-037	pass	pass	pass	pass	pass	Reverse Crop before Fade. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-038	pass	pass	pass	pass	pass	Reverse Meadow before Birch. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-039	pass	pass	pass	pass	pass	Reverse Grade before Fold. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-040	pass	pass	pass	pass	pass	Reverse Card before Wash. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-041	pass	pass	pass	pass	pass	Reverse Celery before Fennel. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-042	pass	pass	pass	pass	pass	Reverse Center before East. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-043	pass	pass	pass	pass	pass	Reverse Heron before Wren. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-044	pass	pass	pass	pass	pass	Reverse Index before Series. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-045	pass	pass	pass	pass	pass	Reverse Pond before Shed. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-046	pass	pass	pass	pass	pass	Reverse Paper before Needle. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-047	pass	pass	pass	pass	pass	Reverse Clipboard before Glove. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-048	pass	pass	pass	pass	pass	Reverse Acorn before Cedar. The two satisfiable graphs imply different unique offered multistep precedence relations.
+logic-gen-049	pass	pass	pass	pass	pass	Change the exclusion between Scope and Camera to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-050	pass	pass	pass	pass	pass	Change the exclusion between Biscuit and Brownie to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-051	pass	pass	pass	pass	pass	Change the exclusion between Housing and Finance to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-052	pass	pass	pass	pass	pass	Change the exclusion between Red and Green to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-053	pass	pass	pass	pass	pass	Change the exclusion between Weather and Terminology to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-054	pass	pass	pass	pass	pass	Change the exclusion between Games and Stories to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-055	pass	pass	pass	pass	pass	Change the exclusion between Foam and Acrylic to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-056	pass	pass	pass	pass	pass	Change the exclusion between Railway and Mills to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-057	pass	pass	pass	pass	pass	Change the exclusion between Plum and Fig to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-058	pass	pass	pass	pass	pass	Change the exclusion between Ball and Oar to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-059	pass	pass	pass	pass	pass	Change the exclusion between Pump and Filter to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-060	pass	pass	pass	pass	pass	Change the exclusion between Lemon and Salad to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-061	pass	pass	pass	pass	pass	Change the exclusion between Peak and Lake to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-062	pass	pass	pass	pass	pass	Change the exclusion between Bell and Siren to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-063	pass	pass	pass	pass	pass	Change the exclusion between Kyoto and Oslo to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-064	pass	pass	pass	pass	pass	Change the exclusion between Trowel and Sprayer to a co-selection link. Exhaustive subset enumeration verifies a unique minimum in each system.
+logic-gen-065	pass	pass	pass	pass	pass	Substitute Post for Send as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-066	pass	pass	pass	pass	pass	Substitute Pause for Tone as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-067	pass	pass	pass	pass	pass	Substitute Faro for Bello as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-068	pass	pass	pass	pass	pass	Substitute Red for Gold as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-069	pass	pass	pass	pass	pass	Substitute Sound for Mask as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-070	pass	pass	pass	pass	pass	Substitute Ferry for Tram as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-071	pass	pass	pass	pass	pass	Substitute Oak for Ash as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-072	pass	pass	pass	pass	pass	Substitute Mist for Wind as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-073	pass	pass	pass	pass	pass	Substitute Stone for Copper as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-074	pass	pass	pass	pass	pass	Substitute History for Drama as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-075	pass	pass	pass	pass	pass	Substitute Aqua for Ivory as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-076	pass	pass	pass	pass	pass	Substitute Mango for Grape as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-077	pass	pass	pass	pass	pass	Substitute Meadow for Pier as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-078	pass	pass	pass	pass	pass	Substitute Swan for Dove as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-079	pass	pass	pass	pass	pass	Substitute Shoal for Tide as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-080	pass	pass	pass	pass	pass	Substitute Shelf for Bowl as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-081	pass	pass	pass	pass	pass	Substitute Twine for Bag as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-082	pass	pass	pass	pass	pass	Substitute Publish for Review as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-083	pass	pass	pass	pass	pass	Substitute Lower for Upper as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-084	pass	pass	pass	pass	pass	Substitute Gear for Axle as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-085	pass	pass	pass	pass	pass	Overstate the first link cost from 6 to 11. Enumerating every available route gives different unique least-cost paths.
+logic-gen-086	pass	pass	pass	pass	pass	Overstate the first link cost from 4 to 7. Enumerating every available route gives different unique least-cost paths.
+logic-gen-087	pass	pass	pass	pass	pass	Overstate the first link cost from 8 to 10. Enumerating every available route gives different unique least-cost paths.
+logic-gen-088	pass	pass	pass	pass	pass	Overstate the first link cost from 8 to 13. Enumerating every available route gives different unique least-cost paths.
+logic-gen-089	pass	pass	pass	pass	pass	Overstate the first link cost from 5 to 7. Enumerating every available route gives different unique least-cost paths.
+logic-gen-090	pass	pass	pass	pass	pass	Overstate the first link cost from 6 to 15. Enumerating every available route gives different unique least-cost paths.
+logic-gen-091	pass	pass	pass	pass	pass	Overstate the first link cost from 6 to 14. Enumerating every available route gives different unique least-cost paths.
+logic-gen-092	pass	pass	pass	pass	pass	Overstate the first link cost from 7 to 16. Enumerating every available route gives different unique least-cost paths.
+logic-gen-093	pass	pass	pass	pass	pass	Overstate the first link cost from 5 to 14. Enumerating every available route gives different unique least-cost paths.
+logic-gen-094	pass	pass	pass	pass	pass	Overstate the first link cost from 10 to 16. Enumerating every available route gives different unique least-cost paths.
+logic-gen-095	pass	pass	pass	pass	pass	Overstate the first link cost from 5 to 13. Enumerating every available route gives different unique least-cost paths.
+logic-gen-096	pass	pass	pass	pass	pass	Overstate the first link cost from 4 to 13. Enumerating every available route gives different unique least-cost paths.
+logic-gen-097	pass	pass	pass	pass	pass	Overstate the first link cost from 6 to 11. Enumerating every available route gives different unique least-cost paths.
+logic-gen-098	pass	pass	pass	pass	pass	Overstate the first link cost from 1 to 10. Enumerating every available route gives different unique least-cost paths.
+logic-gen-099	pass	pass	pass	pass	pass	Overstate the first link cost from 6 to 15. Enumerating every available route gives different unique least-cost paths.
+logic-gen-100	pass	pass	pass	pass	pass	Overstate the first link cost from 6 to 11. Enumerating every available route gives different unique least-cost paths.
+logic-gen-101	pass	pass	pass	pass	pass	Overstate the first link cost from 11 to 17. Enumerating every available route gives different unique least-cost paths.
+logic-gen-102	pass	pass	pass	pass	pass	Overstate the first link cost from 1 to 6. Enumerating every available route gives different unique least-cost paths.
+logic-gen-103	pass	pass	pass	pass	pass	Overstate the first link cost from 5 to 14. Enumerating every available route gives different unique least-cost paths.
+logic-gen-104	pass	pass	pass	pass	pass	Overstate the first link cost from 10 to 19. Enumerating every available route gives different unique least-cost paths.
+logic-gen-105	pass	pass	pass	pass	pass	Substitute Signoff for Data as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-106	pass	pass	pass	pass	pass	Substitute Gasket for Flap as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-107	pass	pass	pass	pass	pass	Substitute Arch for Wall as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-108	pass	pass	pass	pass	pass	Substitute Court for Studio as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-109	pass	pass	pass	pass	pass	Substitute December for November as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-110	pass	pass	pass	pass	pass	Substitute Glossy for Smooth as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-111	pass	pass	pass	pass	pass	Substitute Millet for Rice as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-112	pass	pass	pass	pass	pass	Substitute Merge for Hold as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-113	pass	pass	pass	pass	pass	Substitute Schist for Gypsum as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-114	pass	pass	pass	pass	pass	Substitute Sona for Veno as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-115	pass	pass	pass	pass	pass	Substitute Arc for Cube as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-116	pass	pass	pass	pass	pass	Substitute Caller for Reviewer as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-117	pass	pass	pass	pass	pass	Substitute Draw for Rest as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-118	pass	pass	pass	pass	pass	Substitute Form for Type as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-119	pass	pass	pass	pass	pass	Substitute Width for Volume as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-120	pass	pass	pass	pass	pass	Substitute Plain for Forest as the first rule output. Forward closure of the two rule sets gives different unique offered downstream consequences.
+logic-gen-121	pass	pass	pass	pass	pass	Overstate the first link cost from 1 to 7. Enumerating every available route gives different unique least-cost paths.
+logic-gen-122	pass	pass	pass	pass	pass	Overstate the first link cost from 2 to 11. Enumerating every available route gives different unique least-cost paths.
+logic-gen-123	pass	pass	pass	pass	pass	Overstate the first link cost from 4 to 11. Enumerating every available route gives different unique least-cost paths.
+logic-gen-124	pass	pass	pass	pass	pass	Overstate the first link cost from 5 to 15. Enumerating every available route gives different unique least-cost paths.
+logic-gen-125	pass	pass	pass	pass	pass	Overstate the first link cost from 3 to 6. Enumerating every available route gives different unique least-cost paths.
+logic-gen-126	pass	pass	pass	pass	pass	Overstate the first link cost from 2 to 8. Enumerating every available route gives different unique least-cost paths.
+logic-gen-127	pass	pass	pass	pass	pass	Overstate the first link cost from 4 to 11. Enumerating every available route gives different unique least-cost paths.
+logic-gen-128	pass	pass	pass	pass	pass	Overstate the first link cost from 1 to 6. Enumerating every available route gives different unique least-cost paths.
+logic-gen-129	pass	pass	pass	pass	pass	Overstate the first link cost from 4 to 10. Enumerating every available route gives different unique least-cost paths.
+logic-gen-130	pass	pass	pass	pass	pass	Overstate the first link cost from 1 to 9. Enumerating every available route gives different unique least-cost paths.
+logic-gen-131	pass	pass	pass	pass	pass	Overstate the first link cost from 6 to 15. Enumerating every available route gives different unique least-cost paths.
+logic-gen-132	pass	pass	pass	pass	pass	Overstate the first link cost from 3 to 8. Enumerating every available route gives different unique least-cost paths.
+logic-gen-133	pass	pass	pass	pass	pass	Overstate the first link cost from 10 to 13. Enumerating every available route gives different unique least-cost paths.
+logic-gen-134	pass	pass	pass	pass	pass	Overstate the first link cost from 1 to 10. Enumerating every available route gives different unique least-cost paths.
+logic-gen-135	pass	pass	pass	pass	pass	Overstate the first link cost from 4 to 11. Enumerating every available route gives different unique least-cost paths.
+logic-gen-136	pass	pass	pass	pass	pass	Overstate the first link cost from 9 to 15. Enumerating every available route gives different unique least-cost paths.
+cs-valid-920	pass	pass	pass	pass	pass	The venue and performers imply A. Replacing the purpose with worship favors E.
+cs-valid-593	pass	pass	pass	pass	pass	Institutional location favors E. Confusing habitat with authority favors D.
+logic-test-278	pass	pass	pass	pass	pass	Identifying the cause supports B. Treating one candidate cause as established points to C.
+cs-valid-1198	pass	pass	pass	pass	pass	Comprehension selects E. Treating tiredness as the acquisition selects A.
+cs-valid-429	pass	pass	pass	pass	pass	Physical protection implies C. Substituting room assignment favors D.
+cs-valid-264	pass	pass	pass	pass	pass	The older urban architecture implies A. Substituting modern tract development favors B.
+logic-test-271	pass	pass	pass	pass	pass	The family's hope is compatible with every cause. Treating a cost-cutting incentive as mere sentiment instead makes the low-expenditure option look irrelevant.
+cs-valid-570	pass	pass	pass	pass	pass	Rapid inference favors A. Swapping thought for physical speed favors B.
+cs-valid-639	pass	pass	pass	pass	pass	Communicative speech favors A. Mistaking social contact for communication favors B.
+cs-valid-885	pass	pass	pass	pass	pass	The vestibular mechanism supports C. Substituting visual reception supports B.
+cs-valid-627	pass	pass	pass	pass	pass	Street-facing delivery favors B. Reversing the approach favors C.
+cs-valid-347	pass	pass	pass	pass	pass	Decomposition supports D. Restricting the timescale favors E.
+cs-valid-1109	pass	pass	pass	pass	pass	Flower tissue implies D. Treating the main woody axis as the source implies E.
+cs-valid-658	pass	pass	pass	pass	pass	Buying seafood implies E. Changing the goal to observation implies D.
+cs-valid-233	pass	pass	pass	pass	pass	Immersion implies B. Substituting extended sunlight exposure implies A.
+logic-test-71	pass	pass	pass	pass	pass	The stated criterion can serve as the comparative measure if negative errors are constant. Switching to a harm-priority criterion points to D.
+cs-valid-352	pass	pass	pass	pass	pass	Warming supports B. Replacing heating with cutting supports A.
+logic-test-301	pass	pass	pass	pass	pass	H/Y cannot both fit, ruling out B. The invented requirement excludes I from sales.
+logic-test-438	pass	pass	pass	pass	pass	A preservation difference explains the cross-vertebrate comparison. Treating preservation as equal favors count of remains.
+cs-valid-262	pass	pass	pass	pass	pass	Seasonal cold supports D. Replacing it with an equatorial pattern favors C.
+cs-valid-893	pass	pass	pass	pass	pass	The driving offense selects D. Confusing accusation with subsequent enforcement favors B.
+cs-valid-23	pass	pass	pass	pass	pass	Resident-controlled access implies D. Changing the access rule favors B.
+logic-test-330	pass	pass	pass	pass	pass	The account supports D. Mistaking an example about test reform for evidence about expanding scarce capacity favors B.
+cs-valid-872	pass	pass	pass	pass	pass	Grocery-scale distribution points to B. Assuming the destination is a growers' event favors C.
+cs-valid-725	pass	pass	pass	pass	pass	The unit implies E. Changing the dwelling type favors A.
+cs-valid-551	pass	pass	pass	pass	pass	Changing the granularity favors B over E.
+cs-valid-488	pass	pass	pass	pass	pass	Portability selects D. Treating the task as home storage favors A.
+cs-valid-1094	pass	pass	pass	pass	pass	A knowledge deficit favors D. Confusing unfamiliarity with neutrality favors A.
+cs-valid-201	pass	pass	pass	pass	pass	A specific compartment selects A. Shifting to the larger object favors B.
+cs-valid-744	pass	pass	pass	pass	pass	Region-wide hazard favors D. Misidentify it as an air traffic hazard and A follows.
+cs-valid-1166	pass	pass	pass	pass	pass	Function as a crossing implies E. Changing the referent to the entire site implies A.
+logic-test-19	pass	pass	pass	pass	pass	Enumerating both versions of the three-station block gives D in the original. Reversing Fuyi and Haoyun places the contiguous pair first and makes B necessary.
+logic-test-412	pass	pass	pass	pass	pass	A tradeoff supports C. Treating uncertainty as forfeiture favors D.
+cs-valid-757	pass	pass	pass	pass	pass	Near-field magnification implies A. Treating the slide as distant implies E.
+logic-test-285	pass	pass	pass	pass	pass	Two block orders times two orientations give C. Fixing both orientations gives A.
+cs-valid-380	pass	pass	pass	pass	pass	A low-effort goal favors A. Replacing it with excitement favors D.
+logic-test-624	pass	pass	pass	pass	pass	Selection on founder and plan quality weakens the attribution to financing channel. Reinterpreting the contrast as continued investor responsiveness favors C.
+logic-test-474	pass	pass	pass	pass	pass	The original changes the scope of a conclusion. If the scope is mistakenly held fixed and the study type is discounted, the missing-data criticism is selected.
+cs-valid-164	pass	pass	pass	pass	pass	Buying calls for C. Substituting instruction suggests A.
+logic-test-262	pass	pass	pass	pass	pass	A successful intact-route example challenges necessity and points to D. Switching to the sufficiency of a single intervention points to C.
+cs-valid-782	pass	pass	pass	pass	pass	The usual effect on pace supports B. Reversing the direction supports A.
+cs-valid-345	pass	pass	pass	pass	pass	Running increases pace. Inventing pursuit implies escape.
+logic-test-127	pass	pass	pass	pass	pass	The metal-poor source supports B. Assuming equal composition and identical differentiation favors D.
+cs-valid-1097	pass	pass	pass	pass	pass	Customer acquisition implies D. Confusing acquisition with maintenance implies E.
+cs-valid-297	pass	pass	pass	pass	pass	Acquisition by purchase implies B. Substituting preparation implies E.
+cs-valid-916	pass	pass	pass	pass	pass	A cultivation site favors D. Changing the primary function to an indoor container points to E.
+cs-valid-153	pass	pass	pass	pass	pass	Instruction favors D. Substituting equipment for teaching favors E.
+cs-valid-40	pass	pass	pass	pass	pass	A wet climate favors B. Replacing wet with arid favors D among the options.
+cs-valid-902	pass	pass	pass	pass	pass	The intersection supports C. Substituting a recreation site supports B.
+logic-test-625	pass	pass	pass	pass	pass	The true requirement contradicts A. Substituting sufficiency makes D look impossible.
+cs-valid-947	pass	pass	pass	pass	pass	Calm waiting supports E. Swapping the behavioral cue supports D.
+logic-test-641	pass	pass	pass	pass	pass	Enumeration gives O, R and S for week seven. Requiring S before O removes S from that spot while leaving O and R possible.
+cs-valid-133	pass	pass	pass	pass	pass	Appraisal favors D. Substituting the animal's condition favors A.
+cs-valid-531	pass	pass	pass	pass	pass	Accessible storage favors B. Conflating storage with a present grip favors E.
+cs-valid-443	pass	pass	pass	pass	pass	An unexpected event favors E. Anticipation alone favors A.
+cs-valid-508	pass	pass	pass	pass	pass	A competitive score favors B. Substituting a music venue favors C.
+cs-valid-168	pass	pass	pass	pass	pass	The queue position explains impatience in A. Assuming a domestic repair directs attention to C.
+cs-valid-500	pass	pass	pass	pass	pass	The start signal selects D. Inverting its function selects E.
+logic-test-494	pass	pass	pass	pass	pass	Two slots close the second day, excluding A/B/C. Miscounting a free slot permits C.
+cs-valid-950	pass	pass	pass	pass	pass	The specific type of gathering supports A. Removing the family purpose favors E.
+logic-test-277	pass	pass	pass	pass	pass	An alternative way to offset costs explains the attitude in A. Switching to shared preference selects B.
+cs-valid-993	pass	pass	pass	pass	pass	Kindergarten favors B. Moving the encounter to college favors C.
+logic-test-129	pass	pass	pass	pass	pass	The conditional result in D needs no additional factual premise. Treating the injury as already healed yields the categorical inference in B.
+logic-test-142	pass	pass	pass	pass	pass	Tables with legs match the invalid reversal. Misreading the direction as forward favors the Cretan example.
+logic-test-21	pass	pass	pass	pass	pass	Local origin supports A. Confusing burial conditions with growing conditions favors B.
+cs-valid-495	pass	pass	pass	pass	pass	Completion of the initial program implies A. Switching degree level favors B.
+logic-test-267	pass	pass	pass	pass	pass	The quality is surprising under D. Confusing the reader's reaction with a general expectation selects B.
+cs-valid-359	pass	pass	pass	pass	pass	Boarding location implies C. Substituting storage and retrieval implies E.
+cs-valid-1047	pass	pass	pass	pass	pass	Correctly identifying the vehicle gives D. Confusing buying a vehicle with buying passage gives C.
+cs-valid-338	pass	pass	pass	pass	pass	A sleep deficit predicts A. Confusing alertness with posture favors E.
+cs-valid-351	pass	pass	pass	pass	pass	Immediate observation favors B. Replacing observation with recording selects C.
+logic-test-584	pass	pass	pass	pass	pass	Checking net costs directly addresses uptake. Changing the limiting constraint to technical applicability in a particular waste stream favors B.
+cs-valid-337	pass	pass	pass	pass	pass	The region covering both endpoints selects B. Treating the neighboring state as the locus selects A.
+cs-valid-479	pass	pass	pass	pass	pass	The coastline changes from Atlantic to Gulf among the offered states.
+cs-valid-527	pass	pass	pass	pass	pass	Desk storage implies D. Confusing storage with delivery implies C.
+cs-valid-1142	pass	pass	pass	pass	pass	Opposed preferences suggest B. Recasting them as shared enthusiasm favors A.
+cs-valid-548	pass	pass	pass	pass	pass	Vehicle servicing favors A. Changing the object to a household appliance favors C.
+cs-valid-55	pass	pass	pass	pass	pass	An examination implies E. Substituting film spectators implies A.
+cs-valid-350	pass	pass	pass	pass	pass	A general retailer fits E. Confusing a retailer with a checkout surface fits A.
+cs-valid-11	pass	pass	pass	pass	pass	Reconciliation favors D. Reversing the means favors C.
+logic-test-574	pass	pass	pass	pass	pass	A linked sale supports D. Generalizing the profitable minority favors A.
+logic-test-289	pass	pass	pass	pass	pass	An independent basis supports D. Collapsing moral standards into the rules used by decision makers favors C.
+logic-test-436	pass	pass	pass	pass	pass	Predicting a property of the combination from the components supports B. Reversing the transfer direction describes A.
+cs-valid-857	pass	pass	pass	pass	pass	The spectators constitute B. Conflating the people with an instructional space favors D.
+logic-test-167	pass	pass	pass	pass	pass	An association with sports is treated as causal in B. Changing the relevant pattern to extrapolation from an established influence favors D.
+cs-valid-817	pass	pass	pass	pass	pass	Definition supports B. Substituting emotional harm supports C.
+cs-valid-998	pass	pass	pass	pass	pass	The sensory problem shifts from olfactory to visual.
+cs-valid-1217	pass	pass	pass	pass	pass	Purchasing a part favors B. Retrieving existing supplies from the work area instead favors D.
+logic-test-114	pass	pass	pass	pass	pass	The witness transfers from the local group to the broader group. Reversing the occupational sign selects A.

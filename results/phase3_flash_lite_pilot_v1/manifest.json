@@ -1,0 +1,12 @@
+{
+  "files_sha256": {
+    "summary.json": "0c77ed183e1f83332f1c778d85f24a729bcb39af7af2081f6b8b0cf17032f8f1",
+    "responses.jsonl": "ca5996cfaa3ec2414e2791620fcadef33772ceb9884428c859516622acf0dd69",
+    "planned_cells.jsonl": "9cebbbe224c0db94e118f9688fb3f9acc37352f15c8aab5030bcfe3953db9afe",
+    "coverage.json": "3c6e9018525fc3fb9004a0dd9349bec8049dba42cfe04afd855693a5ec07ef52",
+    "preparation_manifest.json": "e7bbca1d57f88b7a3714156e918ac3451607e1135ef755cb9bb7507439d04ab6",
+    "attempts.jsonl": "3cf95d2957eda17371a7b5a0a8b2b0b20f10cce7a7a068b86f7f7b54e45dc3da",
+    "source_snapshot.json": "24af541cadb233855d15bdb4e410c475eee74d8b6d61b566635bd64a3bd47154",
+    "run_spec.json": "91d7bb5cb869dc51a101935fa511a57c049691baaf47a1cc6f9b2fb8f2e821de"
+  }
+}

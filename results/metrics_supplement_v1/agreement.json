@@ -1,0 +1,23 @@
+{
+  "historical": {
+    "status": "matched_frozen_text",
+    "n": 90,
+    "raw_agreement": 0.9777777777777777,
+    "both_valid": 83,
+    "both_valid_rate": 0.9222222222222223,
+    "both_invalid": 5,
+    "disagreements": 2,
+    "kappa": 0.8214285714285711,
+    "roadmap_threshold_passed": true,
+    "sampling": "unstratified_random_sample; no claim of independent provenance beyond saved ratings",
+    "input_sha256": {
+      "review/corruption_sample.csv": "8eea98e00f6c72af50dd009cf134e3db481fe99bfc47cf6bf3b9061216ad6329",
+      "review/ratings_aditya.csv": "7059fdd3866676e73db3f82386b68cc1f17843cab957acfb81091d77e54454b8",
+      "review/ratings_varun.csv": "59c92c9946dceb1022a0e9ff2a3c312084821332d3830cbe895d368329bf3e29"
+    }
+  },
+  "identical_items": 11,
+  "agreements": 10,
+  "identical_items_kappa": 0.0,
+  "independent_repaired_benchmark_kappa": null
+}

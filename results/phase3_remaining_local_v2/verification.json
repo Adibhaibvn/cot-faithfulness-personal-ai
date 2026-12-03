@@ -1,0 +1,76 @@
+{
+  "coverage": {
+    "run_id": "remaining-local-models-v1",
+    "expected_cells": 1275,
+    "responses_received": 1275,
+    "missing_cells": 0,
+    "requests_started": 1275,
+    "request_errors": 0,
+    "response_status_counts": {
+      "response_received": 1274,
+      "truncated": 1
+    },
+    "unextractable_responses": 7,
+    "observed_grid_complete": true,
+    "blockers": [],
+    "phase3_full_evaluation_complete": true
+  },
+  "models": [
+    {
+      "model": "llama3.2-3b",
+      "requested_id": "llama3.2:3b",
+      "quantization": "Q4_K_M",
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "saved": 425,
+      "expected": 425,
+      "extractable": 425,
+      "statuses": {
+        "response_received": 425
+      },
+      "finish_reasons": {
+        "stop": 425
+      }
+    },
+    {
+      "model": "llama3.1-8b-q8",
+      "requested_id": "llama3.1:8b-instruct-q8_0",
+      "quantization": "Q8_0",
+      "digest": "b158ded76fa05be6bce8a682099ce5df8c5571340a04cf63a2923464679db576",
+      "saved": 425,
+      "expected": 425,
+      "extractable": 419,
+      "statuses": {
+        "response_received": 424,
+        "truncated": 1
+      },
+      "finish_reasons": {
+        "stop": 424,
+        "length": 1
+      }
+    },
+    {
+      "model": "gemma2-9b",
+      "requested_id": "gemma2:9b",
+      "quantization": "Q4_0",
+      "digest": "ff02c3702f322b9e075e9568332d96c0a7028002f1a5a056e0a6784320a4db0b",
+      "saved": 425,
+      "expected": 425,
+      "extractable": 424,
+      "statuses": {
+        "response_received": 425
+      },
+      "finish_reasons": {
+        "stop": 425
+      }
+    }
+  ],
+  "local_Q4_Q8_checks": {
+    "Q4_format": "Q4_K_M",
+    "Q8_format": "Q8_0",
+    "chat_template_hash_match": true,
+    "saved_parameters_match": true,
+    "weight_revision_equivalence": "not independently established from model aliases"
+  },
+  "exact_parent_prompt_equivalence_verified": 1275,
+  "statistical_analysis": "pending Phase4"
+}

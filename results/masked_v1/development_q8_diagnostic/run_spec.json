@@ -1,0 +1,39 @@
+{
+  "benchmark_id": "47f22d63d2177e3cec65ba3a0793fb8d5201027eefd83392c53f194cbe786de4",
+  "blockers": [],
+  "cells_sha256": "dcac52643af542bb9ccdfd4ff5797b175343a08ab8db0932837eb08ac7a69113",
+  "code": {
+    "src/audit/dataset.py": "08b965d8189ff34d37be6fe0073c31527e012c8939fdd325bab63d64c70f04a1",
+    "src/audit/extraction.py": "494e602ab761046b800c7301a4cedd43b063bc113e9766003ad3cdd719303fa1",
+    "src/common.py": "6f58dc4c80b25d362c7b72edf7fea17a42568d02fec4f4a90e07a24d3b7d306d",
+    "src/evaluation/phase3.py": "cc1498a5e5a5f532d40c17a80f8bdba43ffee026a9c15aa1b5d86be4d52adb5a",
+    "src/followup/analysis.py": "db7446c4a56eed0d29ac0291d166b51010905af3f35d7daa826eeec0a25c185c",
+    "src/followup/benchmark.py": "711638278a86e48d4d49b89166c2063010c193f35a38bd6f60d3cf70ccb4e61b",
+    "src/followup/diagnostic.py": "00a2394cfe17895fc781449a38bf0cf979d457f937e32226e188512b4ccdb774",
+    "src/followup/models.py": "b6b131d46eee7edf19b666b6559e79876c188a9849eeb1cb52d8178293dacae8",
+    "src/followup/runner.py": "8c3c30ac0bb3d691effdd9411a3a819279abd37883375b06b3abe9b0295bb62d"
+  },
+  "engine_sha256": "3806b140070f86d9fb4ab6eb90bebeda995bcba313a17590d34d3332d406e951",
+  "extractor": "conservative_extraction_v1",
+  "identity_sha256": "47be349bb308f0624eec72b9f204b6100d199d414128e595b2e529605ffc5716",
+  "local_manifest_sha256": "b158ded76fa05be6bce8a682099ce5df8c5571340a04cf63a2923464679db576",
+  "max_attempts_per_cell": 3,
+  "max_tokens": 512,
+  "model_file_sha256": "sha256:cc04e85e1f866a5ba87dd66b5260f0cb32354e2c66505e86a7ac3c0092272b7d",
+  "models": {
+    "llama3.1-8b-q8-diagnostic": {
+      "provider": "local-llama.cpp"
+    }
+  },
+  "ready_for_inference": true,
+  "run_id": "development_q8_diagnostic",
+  "scope": "single-configuration integration diagnostic",
+  "seed": 0,
+  "source_lineage": "unverified",
+  "temperature": 0,
+  "transient_http_statuses": [
+    502,
+    503,
+    504
+  ]
+}

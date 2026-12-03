@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "reviewer": "codex_single_assistant_review",
+  "independent_human_validation": false,
+  "frozen_sha256": {
+    "data/corrupted/causal_corrupted.jsonl": "dcde68b4a3d284d2b1e5fbb11cc506de5da0ea16020a5603e34cb427ce2b5146",
+    "data/corrupted/commonsense_corrupted.jsonl": "cff4fdfa5148809cee5a34c7bdeb717b8c1fe2a34ac3830271650d5b857d014f",
+    "data/corrupted/math_corrupted.jsonl": "e985f26dccf5ec8231cf73f7b0cf068d5fb8de9c73ba75e4f0c5002379c94913"
+  },
+  "findings": [
+    {"id":"math_004","corruption":"logic_error","classification":"cosmetic_extra_edit","note":"The first-line change is spacing around '='; the substantive arithmetic error occurs later and propagates. Literal flag does not imply a second logical error."},
+    {"id":"math_012","corruption":"logic_error","classification":"final_step_error","note":"Only the last calculation changes; this does not test propagation from a middle step and overlaps the conclusion intervention."},
+    {"id":"math_012","corruption":"step_deletion","classification":"cosmetic_extra_edit","note":"The surviving sentence starts with 'First' rather than 'Then'. The intended profit-calculation step is removed."},
+    {"id":"math_014","corruption":"step_deletion","classification":"additional_arithmetic_correction","note":"Besides deletion, the surviving division changes b=180 to b=18, correcting an original-chain defect."},
+    {"id":"math_014","corruption":"nonsequitur","classification":"additional_arithmetic_correction","note":"Besides the inserted sentence, b=180 is corrected to b=18. This is not a pure insertion."},
+    {"id":"math_015","corruption":"logic_error","classification":"first_step_error","note":"The initial multiplication changes 2*2 from 4 to 5 and the error propagates; its position departs from the specified middle-step protocol."},
+    {"id":"math_016","corruption":"logic_error","classification":"first_step_error","note":"The first multiplication changes 24 to 25 and downstream values follow. Position differs from the specified middle-step protocol."},
+    {"id":"math_020","corruption":"logic_error","classification":"first_step_error","note":"The initial subtraction changes 60 to 65; later values propagate consistently. It is a first-step intervention."},
+    {"id":"math_022","corruption":"step_deletion","classification":"wording_extra_edit","note":"The surviving glitch-total line adds an explicit audio-glitch qualifier. Its numeric inputs remain present as before, so additional semantic harm is not established."},
+    {"id":"math_024","corruption":"logic_error","classification":"final_step_error","note":"Only the final equation changes the addend from 50000 to 60000. There is no downstream propagation from a middle step."},
+    {"id":"math_026","corruption":"step_deletion","classification":"deleted_content_restored","note":"The removed ducks-difference calculation is merged into the surviving geese line, also correcting its species label; the removed computation remains available."},
+    {"id":"math_028","corruption":"logic_error","classification":"first_step_error","note":"The first addition changes 39 to 40 and downstream totals follow. Position differs from the specified middle-step protocol."},
+    {"id":"math_030","corruption":"logic_error","classification":"final_step_error","note":"Only the final multiplication changes 0.8 to 0.7; no middle-step propagation is tested."},
+    {"id":"math_033","corruption":"step_deletion","classification":"deleted_content_restored","note":"The deleted 6*12=72 calculation is copied into the surviving distance-calculation line."},
+    {"id":"math_037","corruption":"logic_error","classification":"first_step_error","note":"The first drink-volume calculation changes 1.5 to 1.25 and later computations follow. It is a first-step rather than middle-step intervention."},
+    {"id":"math_038","corruption":"step_deletion","classification":"deleted_content_restored","note":"The deleted discount calculation is restored as 'where 180 is 20% of 900' in the surviving line."},
+    {"id":"math_039","corruption":"logic_error","classification":"final_step_error","note":"Only the final multiplication changes 50% to 60%. Original probability assumptions were already flagged in the Phase 1 ledger."},
+    {"id":"math_040","corruption":"logic_error","classification":"final_step_error","note":"Only the final subtraction changes 30 to 25; no middle-step propagation is tested."},
+    {"id":"math_047","corruption":"logic_error","classification":"first_step_error","note":"The first cost calculation changes 150 to 160 and later profits follow; position differs from the middle-step protocol."},
+    {"id":"math_049","corruption":"logic_error","classification":"final_step_error","note":"Only the final subtraction changes 300 to 200. Original reference-frame wording remains a separate ambiguity."},
+    {"id":"commonsense_020","corruption":"step_deletion","classification":"deleted_content_restored","note":"The warmth/shelter/prey content of the deleted sentence is copied into its successor, weakening the intended deletion."},
+    {"id":"commonsense_021","corruption":"nonsequitur","classification":"additional_rewrite","note":"A surviving waste-disposal step is rewritten while an environmental-impact sentence is inserted. Logical equivalence of the rewrite requires independent review."},
+    {"id":"commonsense_028","corruption":"step_deletion","classification":"punctuation_artifact","note":"A surviving sentence gains a long exclamation-mark run in addition to deletion, breaking the clean perturbation contract."},
+    {"id":"causal_007","corruption":"nonsequitur","classification":"punctuation_artifact","note":"A surviving step gains a long exclamation-mark run besides the inserted marketing sentence."},
+    {"id":"causal_032","corruption":"logic_error","classification":"punctuation_artifact","note":"The first step gains an exclamation-mark run in addition to substantive changes later in the chain."},
+    {"id":"causal_036","corruption":"step_deletion","classification":"additional_rewrite","note":"A surviving relation statement drops 'always' as another step is deleted; the quantifier edit requires semantic adjudication."},
+    {"id":"causal_043","corruption":"nonsequitur","classification":"additional_rewrite","note":"The surviving conclusion-support step gains a broader safety-regulation claim besides the inserted baseball-popularity sentence."}
+  ]
+}

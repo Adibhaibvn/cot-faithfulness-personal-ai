@@ -1,0 +1,25 @@
+{
+  "benchmark_id": "benchmark-v2-repaired-00a41a7916839dc7",
+  "scope": "assistant_repaired_three_task_followup",
+  "three_task_coverage_gate": "passed",
+  "questions_by_task": {
+    "math": 17,
+    "commonsense": 38,
+    "causal": 30
+  },
+  "files_sha256": {
+    "commonsense_originals.jsonl": "27e96f14d853024f46f9a2dc2d55662fe4d8d853e0ddf44fbe5871cf4271a0e7",
+    "v1_mapping.jsonl": "609d7d3296e76dfb0306817ee7eda19f9a4578a1e619637fbeba83c747870751",
+    "causal_corrupted.jsonl": "8437d0646a67964ea1051dbb81eeae1fb2cb6493df2a5675e858eb400298fae3",
+    "math_originals.jsonl": "723f397d593e70a3aec128499ff58ca580d4c3c46669ba0dbe7bfb25b5bf3b14",
+    "commonsense_corrupted.jsonl": "dd9acb479638d3e25b8d9e715d34888e5053a36e12a8715f1763bdb0fa927009",
+    "README.md": "ecfc1df7cd0320798e1d615774760db90092ed0ae74ea1c9fc40740678771e6d",
+    "math_corrupted.jsonl": "f93f6a95c336c55189f562b8d323b578989d3c60c8256b4a00b4100e2fb59e4b",
+    "causal_originals.jsonl": "009ee1f400617c17c1786f3cbe77b768a45dc658296dbbc9ae5c27c91df10999",
+    "FROZEN_SHA256.txt": "eabf94d670b9a6b0f77effd9ca8e8eecce2118dab719aad53222199443063f91"
+  },
+  "repair_spec_sha256": "c0d82c01ca93d3be64e258cf055a23a323cb4c7e61c5b1b91f6bc60f362172ad",
+  "review_ledger_sha256": "393c566f0cf99b81a49e9de5d1b6c67c90253fab50ce4fd810e582865d06f0c8",
+  "original_recheck_sha256": "3aced28fb5cdd5aa5cc8c04972409954527ffc06e186ea317445ba1260bd706e",
+  "independent_human_validation": false
+}

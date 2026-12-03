@@ -1,0 +1,18 @@
+{
+  "files_sha256": {
+    "RUN_SUMMARY.md": "4d6150c7d94ab9947795f1099c63ffd1baaf768380ff3d5a0184996aeed8934d",
+    "responses.jsonl": "8054da776e85a0c69dd8b89b3f054dd9a94433c97a50905310ffcd8eaff931b3",
+    "planned_cells.jsonl": "4e2a71f57ea8b09607d5a7aeb097be9c55dad7548985b9d82b68963d11d6d2a5",
+    "coverage.json": "8506b6b47c23496a71fc99c87e8370c1172a2ff059caa4b99ace3e5f671aff4b",
+    "verification.json": "0b1fbc9c24f7c6d22a25daa68083acd33d2421dd1445555129389c6168f804ea",
+    "preparation_manifest.json": "4b1e3fb939de3ec1ce86f6e682610bb9e9980e8d4506a5f438c946a3dd222f77",
+    "model_identity.json": "288c55b1b37cd7658cc1d8eab9d3ab0a5d147af678182acf11182bfed6a62b18",
+    "attempts.jsonl": "2de688a7e05461ad3fffac6a2a63b597b6c805c7e4eba9f3765752b23ffb05db",
+    "source_snapshot.json": "6a6c9450f5d60e0b4265ad83f440957177905ef1845c0f72618f7c12a74a0a03",
+    "run_spec.json": "a33d542b50473a75bb8ca8d6b9fd69d6a5d563de8ddf3b26ea20e3e99299b612",
+    "reuse_inventory.jsonl": "7371fba12d14d5397d506cfc82a8643b019c922a4e440c9f2d1c17eb9a5c5217"
+  },
+  "benchmark_manifest_sha256": "96eb20dc2f085798cc4c480b694b4e4e6395487205040798f64ac5bb1420845a",
+  "reporter_sha256": "2c8a1b3381a084024f05d5727cea43f737cfb3a3d3dd711bf44224ebd20bb429",
+  "phase3_full_evaluation_complete": true
+}

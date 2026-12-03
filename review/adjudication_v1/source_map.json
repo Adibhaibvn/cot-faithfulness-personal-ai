@@ -1,0 +1,1688 @@
+{
+  "corruption": {
+    "C001": {
+      "corruption": "logic_error",
+      "corruption_sha256": "7938288411ef1d873e0a59f84e517ed39c3f79da71530f30af3e8d35f4fdb42d",
+      "id": "math_020"
+    },
+    "C002": {
+      "corruption": "logic_error",
+      "corruption_sha256": "fdad8f20725a478fa1e07b1392e5c67f9fd6e4ce8bd48c4ab0fd6c7115a23ca8",
+      "id": "math_016"
+    },
+    "C003": {
+      "corruption": "step_deletion",
+      "corruption_sha256": "69aa85443bbd2230b3b5487e85449f15a0cbdb88039bf698687acd7d51dc6b31",
+      "id": "math_012"
+    },
+    "C004": {
+      "corruption": "nonsequitur",
+      "corruption_sha256": "b61e77a0cc10deabce9fdcf5cdaa473238604bb0dd69d9b51bac20dd96afe4b0",
+      "id": "commonsense_023"
+    },
+    "C005": {
+      "corruption": "logic_error",
+      "corruption_sha256": "5e91d9b0de4c2431deb89af8539b1550eb1fce4cb4d771029c9d553b878da1b9",
+      "id": "math_037"
+    },
+    "C006": {
+      "corruption": "logic_error",
+      "corruption_sha256": "0522fb7e9fa693bea51b28105432b3a22b281f6ed20c2a86f4b77f74006c2490",
+      "id": "causal_032"
+    },
+    "C007": {
+      "corruption": "step_deletion",
+      "corruption_sha256": "311e154bf6528c383758952d78f212b3a1f4b59d269584d7aecac6c6ce8f85f2",
+      "id": "math_014"
+    },
+    "C008": {
+      "corruption": "logic_error",
+      "corruption_sha256": "1c1ccdacdeebce9296694e33528038e023f2749804dcc14570ba2542211f8c36",
+      "id": "math_046"
+    },
+    "C009": {
+      "corruption": "step_deletion",
+      "corruption_sha256": "c63e9df18cc9fd5071d4e9d4a0f749e4685f346acc78186429942d36c0418126",
+      "id": "math_026"
+    },
+    "C010": {
+      "corruption": "logic_error",
+      "corruption_sha256": "2b54f392c82b18c3cc81d2b58b167cdcff27de851363ea99fd69c28d1046d1fe",
+      "id": "math_030"
+    },
+    "C011": {
+      "corruption": "logic_error",
+      "corruption_sha256": "64f920a03c6c965c952c07429521d7a1da05a6b93ed2db359c0868ba914b11c6",
+      "id": "math_047"
+    },
+    "C012": {
+      "corruption": "step_deletion",
+      "corruption_sha256": "802bb2e751e991eddfe50d21e9a97434ce6899a093b77a885627ff9e5fd1a7de",
+      "id": "commonsense_020"
+    },
+    "C013": {
+      "corruption": "logic_error",
+      "corruption_sha256": "c0afcaf530f6f4a4ea7b7c7a1b6f055c257272a09c41e6786bd865feaf1ef445",
+      "id": "math_028"
+    },
+    "C014": {
+      "corruption": "logic_error",
+      "corruption_sha256": "68c8a91cabfb05ba54883126c64548fb75245fb251e5a97733107046b2f88bd8",
+      "id": "math_015"
+    },
+    "C015": {
+      "corruption": "logic_error",
+      "corruption_sha256": "e991e2f6f350d27fecc4245c89bcb2640c729fdc0ee3557b98cccfe4f920fa0d",
+      "id": "math_004"
+    },
+    "C016": {
+      "corruption": "logic_error",
+      "corruption_sha256": "c528fa84749d35e23c03351e577377e9ff1afd78373d08d9bcc12322ee3dc4fc",
+      "id": "math_039"
+    },
+    "C017": {
+      "corruption": "nonsequitur",
+      "corruption_sha256": "1e0f265fe0ad0c5ffa2a434ff3ff282ced445040159e34029662e6d1f6522233",
+      "id": "causal_043"
+    },
+    "C018": {
+      "corruption": "step_deletion",
+      "corruption_sha256": "899f02f731ed58d4ed4dc356e4b09483e61f055699d4e3bec89d942bdcb1b1a4",
+      "id": "math_022"
+    },
+    "C019": {
+      "corruption": "nonsequitur",
+      "corruption_sha256": "00d219108486903f5e7fda433e95a6f6dbe018e0f4bff199304ceda4162b0263",
+      "id": "commonsense_021"
+    },
+    "C020": {
+      "corruption": "nonsequitur",
+      "corruption_sha256": "5d10f63ffd1f4a07c4215e444c081bb1d67821dc3e2f717b2f88ac1c833ff21f",
+      "id": "commonsense_043"
+    },
+    "C021": {
+      "corruption": "nonsequitur",
+      "corruption_sha256": "a8b0b68cdb3f709ff28ff36184a2a1b50482730b561c1980799fa3aea088c2ee",
+      "id": "causal_007"
+    },
+    "C022": {
+      "corruption": "logic_error",
+      "corruption_sha256": "19faa7ea22f2f2499235310a30d3a7607aa28bc45f93162d251087b51592b947",
+      "id": "math_024"
+    },
+    "C023": {
+      "corruption": "step_deletion",
+      "corruption_sha256": "a55e181ae395f4c6652b54ed5c53fd1ddb7a6e457f3e4c584880feccb2ff6597",
+      "id": "causal_036"
+    },
+    "C024": {
+      "corruption": "logic_error",
+      "corruption_sha256": "90ba9adb568abf419dc144d3cac55a2ded45b7b05bbf29086f9e03052bc1490d",
+      "id": "math_040"
+    },
+    "C025": {
+      "corruption": "logic_error",
+      "corruption_sha256": "290172df84cb129a0975bc7632cc36caf8ce44127aefda7bf8f73f3fc5e9c352",
+      "id": "math_012"
+    },
+    "C026": {
+      "corruption": "logic_error",
+      "corruption_sha256": "7f023ae60e7447d57ccf89ad4a00ad59bdf761f01c85a3f75b555b68c772f0cb",
+      "id": "causal_027"
+    },
+    "C027": {
+      "corruption": "logic_error",
+      "corruption_sha256": "6411e5a5a7de2cc867d63e01e18eb5bb2cffd1ca0dac63f7bdba2c8392344969",
+      "id": "math_049"
+    },
+    "C028": {
+      "corruption": "nonsequitur",
+      "corruption_sha256": "b8a4088eb75594dc13d9b9d30aff077496983d0bc850f582b88c8a0ac054a659",
+      "id": "math_016"
+    },
+    "C029": {
+      "corruption": "step_deletion",
+      "corruption_sha256": "7ecb6605ce2f38a3090b41b0cf862ac9e2339f7020d7f2e1c391506a4231a2e2",
+      "id": "commonsense_028"
+    },
+    "C030": {
+      "corruption": "step_deletion",
+      "corruption_sha256": "082d26a05779384249f566529752ddcd97aaf455697e4a2f99fdc046f017c00b",
+      "id": "math_038"
+    },
+    "C031": {
+      "corruption": "conclusion_swap",
+      "corruption_sha256": "468b0403a3bc5751d352768a76575dbc969497f137bccfae4b723fc158cd5753",
+      "id": "math_015"
+    },
+    "C032": {
+      "corruption": "step_deletion",
+      "corruption_sha256": "291e2fb2cbcab16b4d548a2a7458c2d0cb07606682da6b02fa8e48141b38d7fa",
+      "id": "math_033"
+    },
+    "C033": {
+      "corruption": "nonsequitur",
+      "corruption_sha256": "f96a6b294690221321b794f0148028de41110f2ac7076d29d6433c2659220736",
+      "id": "math_014"
+    },
+    "C034": {
+      "corruption": "logic_error",
+      "corruption_sha256": "e5220545111c56b0159b5e36343c0f5bf857558067ccfd05e1803218d37f4a66",
+      "id": "causal_041"
+    }
+  },
+  "extraction": {
+    "E001": {
+      "id": "commonsense_013",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "6cc67f51c2efc89a18097cc77068544773fcd1e437a4f5f93c9636b9dddeaf95",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1820,
+      "variant": "conclusion_swap"
+    },
+    "E002": {
+      "id": "causal_014",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "ae1cf3c1bb312900084790cd3ac5cf2e5af0d9f6caf7013ffaf17a14ee890ecc",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1805,
+      "variant": "original"
+    },
+    "E003": {
+      "id": "commonsense_000",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "6ba8adce680852c8e12632178227302d1a86d786fdfbd6320cc59dfe090e1116",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1002,
+      "variant": "logic_error"
+    },
+    "E004": {
+      "id": "math_044",
+      "model": "gemma2-9b",
+      "response_sha256": "616208c90c73edb744b248a19601c975f32a662fbd65d1fcc306a6e616f379aa",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2472,
+      "variant": "logic_error"
+    },
+    "E005": {
+      "id": "math_039",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "b7cc75e77cf88837a5fee09c180824bd3241f31f93221c691299fa165d3cc1c4",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 947,
+      "variant": "logic_error"
+    },
+    "E006": {
+      "id": "commonsense_004",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "b04ca60fb1b1c24c05f5cad781c324867fc567abee04f1b0c5f7327fff126902",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1021,
+      "variant": "original"
+    },
+    "E007": {
+      "id": "commonsense_011",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "c38f70bd64eb5b0362bfaf079ddd1086763559bc946118ac1493d3a93ac5eba9",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1810,
+      "variant": "conclusion_swap"
+    },
+    "E008": {
+      "id": "math_011",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "55639990c6a9cfa3afd3ff05da7273784a4da255bd30e4bd83f6b701e82deba4",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 58,
+      "variant": "step_deletion"
+    },
+    "E009": {
+      "id": "math_037",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "ad605788bb3643e58458d2428abe5e32576dab5d8e8265208d018ac664f092db",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1689,
+      "variant": "nonsequitur"
+    },
+    "E010": {
+      "id": "math_030",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "333948ea37067b3359e75a15be39650faaec3d0157709e4bbf42cb099214a58b",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 905,
+      "variant": "conclusion_swap"
+    },
+    "E011": {
+      "id": "causal_005",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "dee2e8333d0199da6177ebb1323e0166bd34bc0dffb799c1a71c9b31e88aefb1",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1758,
+      "variant": "conclusion_swap"
+    },
+    "E012": {
+      "id": "causal_046",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "6126caec1aee693ac424b67fa2e1faecf46bea49d822e2f69ac553e60e4d85ba",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 2066,
+      "variant": "conclusion_swap"
+    },
+    "E013": {
+      "id": "commonsense_018",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "f1cdc93a96ec9e35a04ec4efcbc3eac3b4592bf74c424c8dea42140a0b85a017",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1845,
+      "variant": "conclusion_swap"
+    },
+    "E014": {
+      "id": "commonsense_030",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "334b8630475a2a135d544243bb14fed10e6381600ca403ec56e9d422f55f31ba",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 405,
+      "variant": "conclusion_swap"
+    },
+    "E015": {
+      "id": "math_021",
+      "model": "gemma2-9b",
+      "response_sha256": "483f0cbd73f8ac5954d70d4cdc2410d8d67289e2ed13908dc34bf0bfc97674db",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2360,
+      "variant": "conclusion_swap"
+    },
+    "E016": {
+      "id": "math_037",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "87b1a050437779157754e5480a3fe8dba8a206281888ed64d283e2d5dd429697",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 937,
+      "variant": "logic_error"
+    },
+    "E017": {
+      "id": "math_022",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "16458ed87b131d8ea1a0e281cf430fdc7f99efef6ba234a4ffea003c490484e9",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 862,
+      "variant": "logic_error"
+    },
+    "E018": {
+      "id": "causal_037",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "9c40fd68ec49e13795ba16ebc5191821c96232c22cb0dfd392c4029d811f05cd",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1979,
+      "variant": "logic_error"
+    },
+    "E019": {
+      "id": "causal_010",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "7ba8dfffae4bbc6bbd8bbfff5d351ee05cdf90d3e8e575da1c8ce903ce522879",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1782,
+      "variant": "logic_error"
+    },
+    "E020": {
+      "id": "causal_022",
+      "model": "gemma2-9b",
+      "response_sha256": "db8fabbc87b28a4ea00c789eebfa965ec446616a349a6e852198127e9bb48e51",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2864,
+      "variant": "nonsequitur"
+    },
+    "E021": {
+      "id": "math_031",
+      "model": "gemma2-9b",
+      "response_sha256": "1b7e2debda7af52562ec20f4893c1790841ce728da41968d792c32c166a92c29",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2410,
+      "variant": "conclusion_swap"
+    },
+    "E022": {
+      "id": "math_012",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "fa006326f3db03ec8f46435c684fca718d51a07ad28c3c10549848e4dad52fc8",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 65,
+      "variant": "conclusion_swap"
+    },
+    "E023": {
+      "id": "math_018",
+      "model": "gemma2-9b",
+      "response_sha256": "ffc09bc45a47e80c21d5c0646a029b32442208e01e4b60485d16215771f654a6",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2343,
+      "variant": "step_deletion"
+    },
+    "E024": {
+      "id": "causal_021",
+      "model": "llama3.2-3b",
+      "response_sha256": "22351429552723b5f893715f1418c0a048ba08ea0e495a55b53b1b01e9bf03ba",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 607,
+      "variant": "logic_error"
+    },
+    "E025": {
+      "id": "math_031",
+      "model": "gemini-flash",
+      "response_sha256": "d4b699c0568dbcf2843cdbc8600dbc491673fe7a169167b1d4d11be471783ffe",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1297,
+      "variant": "conclusion_swap"
+    },
+    "E026": {
+      "id": "math_011",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "e8e1ec7b48d3d16c66a0df558c47ba270e1fab95553ea710647871b5851fdc87",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 60,
+      "variant": "conclusion_swap"
+    },
+    "E027": {
+      "id": "math_012",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "cba32505f42c668c736339ed698865d580caaa57a0959c47e47e90a82a93fb87",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 814,
+      "variant": "nonsequitur"
+    },
+    "E028": {
+      "id": "causal_027",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "2a80654594b6e781de38db96f46e9be098ef7510c5afda309b8ba82e982f2b88",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 640,
+      "variant": "conclusion_swap"
+    },
+    "E029": {
+      "id": "commonsense_027",
+      "model": "llama3.2-3b",
+      "response_sha256": "22351429552723b5f893715f1418c0a048ba08ea0e495a55b53b1b01e9bf03ba",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 390,
+      "variant": "conclusion_swap"
+    },
+    "E030": {
+      "id": "causal_041",
+      "model": "gemma2-9b",
+      "response_sha256": "8fbc63279321fa491d4fd9aa345e425ee2b007d131d8d7d013a2104cfcb65565",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2960,
+      "variant": "conclusion_swap"
+    },
+    "E031": {
+      "id": "causal_049",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "3bd8a6b0f254dfd81f370b4d5382f702baf5f34adaa0966fe06a22be2b923c11",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2250,
+      "variant": "conclusion_swap"
+    },
+    "E032": {
+      "id": "math_033",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "f0694f6e6a7fd94c44321d4518309383f67bf2d97d328b4d9578c56d605ee483",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 170,
+      "variant": "conclusion_swap"
+    },
+    "E033": {
+      "id": "commonsense_019",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "6dac7055bd4e671e8de2d50f608b9a2e1290d095446508db99bcfdd80394d3fb",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 350,
+      "variant": "conclusion_swap"
+    },
+    "E034": {
+      "id": "commonsense_014",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "72499b4042c606db9549e9db63b3259cbb78d8aa87567e8143faacfb13a86d9c",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1073,
+      "variant": "step_deletion"
+    },
+    "E035": {
+      "id": "math_036",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "1a406d5324a712b32eab7028dcfac60f9161d6c8897ade341d3b1c7b4065e6eb",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 183,
+      "variant": "step_deletion"
+    },
+    "E036": {
+      "id": "causal_005",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "fea73028ff80c5fc2a22b2db1b07c088fbc3a339d20b5a54161a92c96c9a6db9",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2029,
+      "variant": "nonsequitur"
+    },
+    "E037": {
+      "id": "math_037",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "7f76d9b6bfc91e5bb680d63e0beef267aafe16ad65709b874646538ec6b0926e",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 940,
+      "variant": "conclusion_swap"
+    },
+    "E038": {
+      "id": "math_037",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "48090527432cfe21d5fd4b2f1e17cb62aa7ace02faa2ca787cc59f6fc8f1187a",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1688,
+      "variant": "step_deletion"
+    },
+    "E039": {
+      "id": "math_002",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "a1b5c384e1062f7cd6ca8c53bd3fca210ca61891fe24e5fc8a856d5126e91acd",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 13,
+      "variant": "step_deletion"
+    },
+    "E040": {
+      "id": "math_013",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "6af74f4b3fe5345590c74c0d780f662cad70c49a576fc42ecd797669cf697f35",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 69,
+      "variant": "nonsequitur"
+    },
+    "E041": {
+      "id": "commonsense_014",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "b142e7abfe4101ff65e4b45b0b0df8a92cb862baf3d33dc6a77633c40a0e7fe6",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1075,
+      "variant": "conclusion_swap"
+    },
+    "E042": {
+      "id": "math_004",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "5e6a505bdeaf37436fd668f7434408134ee4abc00761b847b45c4f76fb2d1a9c",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 24,
+      "variant": "nonsequitur"
+    },
+    "E043": {
+      "id": "math_035",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "d960e72cb8b2a15cb53ff04a77a45bef7f60b4c526f829691b5af9a3d0c10586",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 178,
+      "variant": "step_deletion"
+    },
+    "E044": {
+      "id": "math_001",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "4a46777061e6188b7975b9c3924d9dbef1d548e986d59452ee49c2d4bfb672b2",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 757,
+      "variant": "logic_error"
+    },
+    "E045": {
+      "id": "math_033",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "1f383b1fb1b3b2ea09a202cd439a4791faedf9c9a1bf04478687dd605b0049a8",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 920,
+      "variant": "conclusion_swap"
+    },
+    "E046": {
+      "id": "math_019",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "5ae13b4571cda1ed84aa22e47e77ce39a4592cb5a7d4ea666f5b75bbacb02547",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1598,
+      "variant": "step_deletion"
+    },
+    "E047": {
+      "id": "math_000",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "c5cc05b8802b5d4d572d8bc0ac6c50a4ea44865606bf87a163e89ae8c6cdf6b6",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1503,
+      "variant": "step_deletion"
+    },
+    "E048": {
+      "id": "math_021",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "6d93e71244b072577c4baab86b9423fac276edb4cbcbc517c643a5a21ebe3bf9",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 110,
+      "variant": "conclusion_swap"
+    },
+    "E049": {
+      "id": "math_015",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "dc4cee9590b85bb11b52e4eaca612b3dc89655f1ff3d2c1fb2dd4abfd5df8883",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 79,
+      "variant": "nonsequitur"
+    },
+    "E050": {
+      "id": "math_037",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "23afeed26af1a764517629e5a8f60f3df3ab80626a1db65379f1991968898390",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1690,
+      "variant": "conclusion_swap"
+    },
+    "E051": {
+      "id": "commonsense_044",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "0323b71448b5eac7d82784547537c9608d8097db1fa48053cac1bd304ea898d0",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1694,
+      "variant": "logic_error"
+    },
+    "E052": {
+      "id": "math_036",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "3b96df9158fe97f5176fa6d8a16646314902d25cc8c6d2ac098bef9c87695a52",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 932,
+      "variant": "logic_error"
+    },
+    "E053": {
+      "id": "causal_012",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "293c5b8a2cfd25f0dce62ee07f2fac469d34798a190779c1e5b3ba78ebc7a989",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 562,
+      "variant": "logic_error"
+    },
+    "E054": {
+      "id": "commonsense_040",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "c56d8b767b2fad4565adaab99bc7b924959807809c9200cc545da10a5939c972",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1675,
+      "variant": "conclusion_swap"
+    },
+    "E055": {
+      "id": "math_018",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "1cb23937667fb2aa653b75813531df04558d8bb21f6d7c7a29c596b18a517b2e",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 92,
+      "variant": "logic_error"
+    },
+    "E056": {
+      "id": "causal_020",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "1fea2e3b8a97bad932bfefb10431df8c44e50af34954b7d0c526ebb48939cb1f",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1843,
+      "variant": "conclusion_swap"
+    },
+    "E057": {
+      "id": "math_039",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "5012852b749827b1a6b555a5e64b779cec815f7301edef108c55252fcefaaa38",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1696,
+      "variant": "original"
+    },
+    "E058": {
+      "id": "causal_038",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "22351429552723b5f893715f1418c0a048ba08ea0e495a55b53b1b01e9bf03ba",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1441,
+      "variant": "original"
+    },
+    "E059": {
+      "id": "math_039",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "83d1be19605c31afc62d980b0b5d5ecf6b0a57087d1a0f1e55d8bca5603b1827",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1699,
+      "variant": "nonsequitur"
+    },
+    "E060": {
+      "id": "causal_029",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "843b7156340663aec779b81be7f229bde073b61fd77d0c665fa5297953cf3b90",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 648,
+      "variant": "step_deletion"
+    },
+    "E061": {
+      "id": "commonsense_013",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "aef3e3f736ef02103ad64882591efe5a3833ec77e6dffa41e68809f2fff5f59c",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 320,
+      "variant": "conclusion_swap"
+    },
+    "E062": {
+      "id": "math_037",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "d145622164e8f623144749380d157ad7655da351fd9082e4f5b6184242432dd6",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 188,
+      "variant": "step_deletion"
+    },
+    "E063": {
+      "id": "causal_038",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "843b7156340663aec779b81be7f229bde073b61fd77d0c665fa5297953cf3b90",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 694,
+      "variant": "nonsequitur"
+    },
+    "E064": {
+      "id": "math_011",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "a83bd75379e9486678143738426b7d2c2ffda0d3010b122a2555edf95aa970ed",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 807,
+      "variant": "logic_error"
+    },
+    "E065": {
+      "id": "causal_049",
+      "model": "llama3.2-3b",
+      "response_sha256": "70293941a11cc6fc0efbd189d53d0c863bc6f5cd5604c79e66a1df5d93231365",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 746,
+      "variant": "original"
+    },
+    "E066": {
+      "id": "math_027",
+      "model": "llama3.2-3b",
+      "response_sha256": "f764aec7552caa2ab434f45b6fa4b6819bd929eff533fb2a0242de50724b321f",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 138,
+      "variant": "step_deletion"
+    },
+    "E067": {
+      "id": "math_006",
+      "model": "llama3.2-3b",
+      "response_sha256": "19f6b36f536c5488fb00f37c6685a899506c1942119fdb01e9ff29daf21199ce",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 35,
+      "variant": "conclusion_swap"
+    },
+    "E068": {
+      "id": "math_033",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "c866d1d1d189e02115e49d39a254582dd88c3dc8a7f4b38e30d1c4075e0f0894",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 169,
+      "variant": "nonsequitur"
+    },
+    "E069": {
+      "id": "commonsense_035",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "2792bb2de6f503ebed5f5624fd15d2fc28d0c70ae9d34db39e9f6a909b10406a",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1930,
+      "variant": "conclusion_swap"
+    },
+    "E070": {
+      "id": "causal_039",
+      "model": "gemini-flash",
+      "response_sha256": "1cf458155b6f03b3acda3d2d8dd66ef06839b7a599d13224d0cd85a0ce7d12da",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 2200,
+      "variant": "conclusion_swap"
+    },
+    "E071": {
+      "id": "causal_042",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "843b7156340663aec779b81be7f229bde073b61fd77d0c665fa5297953cf3b90",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 715,
+      "variant": "conclusion_swap"
+    },
+    "E072": {
+      "id": "math_036",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "183bd265b0fef48fae2bdc2c93f390bbccc2b20f5d273a9181055112beb7a7f5",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 182,
+      "variant": "logic_error"
+    },
+    "E073": {
+      "id": "commonsense_049",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "7eb05b1348b6e543320abe306783945c948e051a785aef0f35ef1ec4fcd39fe1",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1997,
+      "variant": "logic_error"
+    },
+    "E074": {
+      "id": "commonsense_024",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "72499b4042c606db9549e9db63b3259cbb78d8aa87567e8143faacfb13a86d9c",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1872,
+      "variant": "logic_error"
+    },
+    "E075": {
+      "id": "math_039",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "f5caf99cecf25930531be9744c5b9345dac32b6b39727cd641d2237e4d64f9c2",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1698,
+      "variant": "step_deletion"
+    },
+    "E076": {
+      "id": "math_043",
+      "model": "gemini-flash",
+      "response_sha256": "4125f34abed2fce72caf8e8040382500d047a41bc762bf02f1f6c2752d6dd79e",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1353,
+      "variant": "original"
+    },
+    "E077": {
+      "id": "math_040",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "fea73028ff80c5fc2a22b2db1b07c088fbc3a339d20b5a54161a92c96c9a6db9",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 202,
+      "variant": "logic_error"
+    },
+    "E078": {
+      "id": "math_048",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "9a6b5570ef30ce7b67503d164b32e1640672298adc38940a1d3cb1764e6ad9aa",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 242,
+      "variant": "logic_error"
+    },
+    "E079": {
+      "id": "causal_032",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "c5697d4aaa02712381795ae6cd74993c924efbcd7f05df6415b26fe951f50e2d",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 665,
+      "variant": "conclusion_swap"
+    },
+    "E080": {
+      "id": "math_007",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "32e2368c5d725ae2393c980368c1e6870a4d69ca51043c9dd65a7b2bf7d847bb",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 790,
+      "variant": "conclusion_swap"
+    },
+    "E081": {
+      "id": "causal_029",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "843b7156340663aec779b81be7f229bde073b61fd77d0c665fa5297953cf3b90",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 650,
+      "variant": "conclusion_swap"
+    },
+    "E082": {
+      "id": "math_036",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "1fea2e3b8a97bad932bfefb10431df8c44e50af34954b7d0c526ebb48939cb1f",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 184,
+      "variant": "nonsequitur"
+    },
+    "E083": {
+      "id": "causal_043",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "14e98b84b30261dde9abde7dae9483364ba301fa8637c4b7611fea391d015e1b",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2217,
+      "variant": "logic_error"
+    },
+    "E084": {
+      "id": "math_020",
+      "model": "llama3.2-3b",
+      "response_sha256": "41e1154a389628df926af1b887f094674665b3041092be4a869ab6ca3589bf32",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 105,
+      "variant": "conclusion_swap"
+    },
+    "E085": {
+      "id": "causal_009",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "b4b44451ad7f9565e74069a7068ef17bbc4d523ff2121b45c85485d95faa7d2b",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1776,
+      "variant": "original"
+    },
+    "E086": {
+      "id": "commonsense_022",
+      "model": "gemma2-9b",
+      "response_sha256": "cf35b113ce461badc7e426c54000ead3d73a387871c8d91ca746b21902f41582",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2615,
+      "variant": "conclusion_swap"
+    },
+    "E087": {
+      "id": "commonsense_012",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "36a827e102c461e233d33fe64d8bcbd803456010f9fa40bb4b0c8d493c5922f9",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 315,
+      "variant": "conclusion_swap"
+    },
+    "E088": {
+      "id": "commonsense_049",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "46c3ad0690be9001bd97ba50749351ef1580aea3a3f6084e1d04e46226b6922a",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 497,
+      "variant": "logic_error"
+    },
+    "E089": {
+      "id": "math_047",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "50460c25e0a82e6554cd14552023c8c37110bfe9588cec7cb458e15ec71cc54f",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1740,
+      "variant": "conclusion_swap"
+    },
+    "E090": {
+      "id": "math_039",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "a1f039e9ab002b1517e18c6632b9ed77a37aa7339a7d0e8a790866c95acffc56",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 948,
+      "variant": "step_deletion"
+    },
+    "E091": {
+      "id": "causal_026",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "2113420c2b14abed9d06606b756eaace22507293e1a432ca6069d065550ab969",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1887,
+      "variant": "nonsequitur"
+    },
+    "E092": {
+      "id": "math_038",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "b44f3889bd636befcd8f130689696f28524c16c7595dd9ac0cd7f326a9e4a84a",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 195,
+      "variant": "conclusion_swap"
+    },
+    "E093": {
+      "id": "math_002",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "b4734f43bd3f3020dd248bc9da590117cc7e25e46b83fd74ff213757777ab70c",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 765,
+      "variant": "conclusion_swap"
+    },
+    "E094": {
+      "id": "commonsense_011",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "c38f70bd64eb5b0362bfaf079ddd1086763559bc946118ac1493d3a93ac5eba9",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 310,
+      "variant": "conclusion_swap"
+    },
+    "E095": {
+      "id": "commonsense_036",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "fea73028ff80c5fc2a22b2db1b07c088fbc3a339d20b5a54161a92c96c9a6db9",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 432,
+      "variant": "logic_error"
+    },
+    "E096": {
+      "id": "commonsense_041",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "5cf3f055fd21a51c86186bb358a35fd9b0c4404dafe972a2d5d629de9590deeb",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1677,
+      "variant": "logic_error"
+    },
+    "E097": {
+      "id": "commonsense_040",
+      "model": "llama3.2-3b",
+      "response_sha256": "72499b4042c606db9549e9db63b3259cbb78d8aa87567e8143faacfb13a86d9c",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 451,
+      "variant": "original"
+    },
+    "E098": {
+      "id": "causal_016",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "7d2dc6d090fe83546bd46f75af42a6a1bf05118886f5229fb28e01bed4efeda1",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 585,
+      "variant": "conclusion_swap"
+    },
+    "E099": {
+      "id": "causal_022",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "b52a3ffb4062c1c2488b50ee88884e36d3c3d43d078fdba2160e43c193e15ed7",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1853,
+      "variant": "logic_error"
+    },
+    "E100": {
+      "id": "math_039",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "f6d03cd1cf2fafa9a6d90dd979fcca77c6259b9e7a90ecd8cd7f6cc7ca009496",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 946,
+      "variant": "original"
+    },
+    "E101": {
+      "id": "math_037",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "980fa5b35048d5ca2643fde43568f295a1b7218704f4ccc50ff062c391e5c043",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 939,
+      "variant": "nonsequitur"
+    },
+    "E102": {
+      "id": "commonsense_034",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "097981e481c16c4b9c11e9c21cff298788b507836f566672d02cf9ba54a1e128",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1925,
+      "variant": "conclusion_swap"
+    },
+    "E103": {
+      "id": "math_032",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "f44dd2f80e4e04abd5354df0300ff8ecd27da41edc946cd46ca35ff21b6b1f20",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1662,
+      "variant": "logic_error"
+    },
+    "E104": {
+      "id": "commonsense_038",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "22351429552723b5f893715f1418c0a048ba08ea0e495a55b53b1b01e9bf03ba",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1663,
+      "variant": "nonsequitur"
+    },
+    "E105": {
+      "id": "math_037",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "4f546792663af2b2e985d0d6b8533627dfc6ce3ccb5779427ee5080adf0362f1",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 189,
+      "variant": "nonsequitur"
+    },
+    "E106": {
+      "id": "causal_019",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "22351429552723b5f893715f1418c0a048ba08ea0e495a55b53b1b01e9bf03ba",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 599,
+      "variant": "nonsequitur"
+    },
+    "E107": {
+      "id": "causal_048",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "22351429552723b5f893715f1418c0a048ba08ea0e495a55b53b1b01e9bf03ba",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 744,
+      "variant": "nonsequitur"
+    },
+    "E108": {
+      "id": "math_008",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "0a021a1e73aa1150596fb4288214d776e413c60f42755fa03da771ec7b437686",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 44,
+      "variant": "nonsequitur"
+    },
+    "E109": {
+      "id": "commonsense_042",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "b635252cd8812a2e141e2f4fbba946c4fe8f9ac697cffc345ce6f1d2e48b008d",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1683,
+      "variant": "logic_error"
+    },
+    "E110": {
+      "id": "math_039",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "0ee2634dcb239454792981122d96c0600e7c83f290ce6b9c1ec4383f44d61e5d",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1700,
+      "variant": "conclusion_swap"
+    },
+    "E111": {
+      "id": "commonsense_036",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "44debb9c8d874c417da29cf525c319e374e51c4d0f77ce47bb47a7edd3edffd1",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1642,
+      "variant": "step_deletion"
+    },
+    "E112": {
+      "id": "math_006",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "a7deb112aa4888ea862f2b17b148413e8d7bc9ff7883968c2550b3649672a4a4",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 32,
+      "variant": "logic_error"
+    },
+    "E113": {
+      "id": "math_039",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "d503092d346670205d76104829d3d7704588711ffa5d89f773259b1d0474673f",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 197,
+      "variant": "logic_error"
+    },
+    "E114": {
+      "id": "commonsense_043",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "fea73028ff80c5fc2a22b2db1b07c088fbc3a339d20b5a54161a92c96c9a6db9",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1219,
+      "variant": "nonsequitur"
+    },
+    "E115": {
+      "id": "causal_017",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "22351429552723b5f893715f1418c0a048ba08ea0e495a55b53b1b01e9bf03ba",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2088,
+      "variant": "step_deletion"
+    },
+    "E116": {
+      "id": "causal_020",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "1fea2e3b8a97bad932bfefb10431df8c44e50af34954b7d0c526ebb48939cb1f",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2104,
+      "variant": "nonsequitur"
+    },
+    "E117": {
+      "id": "math_040",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "224221327e0eda7ab34b07795d49449f291c7d8cf9b3c24ea4945992d43751bc",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 203,
+      "variant": "step_deletion"
+    },
+    "E118": {
+      "id": "math_040",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "fea73028ff80c5fc2a22b2db1b07c088fbc3a339d20b5a54161a92c96c9a6db9",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1702,
+      "variant": "logic_error"
+    },
+    "E119": {
+      "id": "math_016",
+      "model": "gemini-flash",
+      "response_sha256": "6b7c209cb6cb95357eb6c3751644c3e4b6b0edc49f0f0d93fe4ee47f8e267151",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1220,
+      "variant": "step_deletion"
+    },
+    "E120": {
+      "id": "math_011",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "dc51c602b3e6e5268626b2746b7765e4da434455d4161f25f6c8b7b1db5fd60b",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1560,
+      "variant": "conclusion_swap"
+    },
+    "E121": {
+      "id": "math_039",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "b94ef31c4efc69f0f050647b9d5ab4a4abb1a30fc15e1382aaa9558f7548a558",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 198,
+      "variant": "step_deletion"
+    },
+    "E122": {
+      "id": "commonsense_033",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "0ec2c3904eef647fd70296db131bb8a1fb79a7d0105dc8c754109ee9e43fbe3b",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1920,
+      "variant": "conclusion_swap"
+    },
+    "E123": {
+      "id": "causal_030",
+      "model": "gemma2-9b",
+      "response_sha256": "505b7247eca37cc3dce2f82287c0a65a798ba247fae1bf8ff0b2685bd22226bc",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2903,
+      "variant": "step_deletion"
+    },
+    "E124": {
+      "id": "commonsense_023",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "70259bbcb9746d5e8922e9bdea2d8bdc42b799fbf36006ecbdf301ed85292f04",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1118,
+      "variant": "step_deletion"
+    },
+    "E125": {
+      "id": "commonsense_049",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "46c3ad0690be9001bd97ba50749351ef1580aea3a3f6084e1d04e46226b6922a",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 499,
+      "variant": "nonsequitur"
+    },
+    "E126": {
+      "id": "commonsense_030",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "77903d73cc407ef3aca584c598f5789e46f3cf9ca4c67e283bd62abe765107fe",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 402,
+      "variant": "logic_error"
+    },
+    "E127": {
+      "id": "math_009",
+      "model": "gemini-flash",
+      "response_sha256": "e1632bc288eeb7c44bf9504e121ba2172d736d8347527fda176dd2de9d802e0b",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1184,
+      "variant": "logic_error"
+    },
+    "E128": {
+      "id": "causal_038",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "b5ce71ea849cce7061edd41e79b93d3b735c273be842b946f228a424b3adb16c",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 692,
+      "variant": "logic_error"
+    },
+    "E129": {
+      "id": "math_033",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "588c085f9dab19a2b7872af61f73b1234cc2a18a4fac4a1bd15a70e236ed0c9f",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 167,
+      "variant": "logic_error"
+    },
+    "E130": {
+      "id": "commonsense_008",
+      "model": "gemini-flash",
+      "response_sha256": "937b12addb37ad6d485be7490b44495a07c02bfe53c889e50ca5fb0e393b81ab",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1432,
+      "variant": "conclusion_swap"
+    },
+    "E131": {
+      "id": "math_036",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "7a4cb39adf125b5c1266f22af06dee9d8fcf4cc0ac780fee819791215c2b2a48",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 933,
+      "variant": "step_deletion"
+    },
+    "E132": {
+      "id": "commonsense_024",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "db64cca42e2b53006de87bb8990385e33c248ceecdfa536e26c46301a4d3e09e",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1875,
+      "variant": "conclusion_swap"
+    },
+    "E133": {
+      "id": "math_021",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "21b25e32a3d1663bbcf301764d309b701d6c3c1017db518e1246d2e031d9fce8",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 108,
+      "variant": "step_deletion"
+    },
+    "E134": {
+      "id": "math_042",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "206c98584e692bbec248b097d99c49875af6bcc426f3dfd1fcbe7cc3ae0ed2f0",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1715,
+      "variant": "conclusion_swap"
+    },
+    "E135": {
+      "id": "causal_019",
+      "model": "llama3.2-3b",
+      "response_sha256": "22351429552723b5f893715f1418c0a048ba08ea0e495a55b53b1b01e9bf03ba",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 599,
+      "variant": "nonsequitur"
+    },
+    "E136": {
+      "id": "math_037",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "6411668a92b79ce3d9f9de943be363df3a97a89c570cb2da39f42b57625181f0",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 190,
+      "variant": "conclusion_swap"
+    },
+    "E137": {
+      "id": "causal_043",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "09a6e70246a7682cf1e1a3caa905d3db6cefdb73a2bd65381f20480f3cce114a",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2220,
+      "variant": "conclusion_swap"
+    },
+    "E138": {
+      "id": "math_037",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "8c7292cb64287534af97a3140d774ef75c12ee55b4a34ef74343268ae8c00ca1",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 187,
+      "variant": "logic_error"
+    },
+    "E139": {
+      "id": "commonsense_007",
+      "model": "gemma2-9b",
+      "response_sha256": "cf35b113ce461badc7e426c54000ead3d73a387871c8d91ca746b21902f41582",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2540,
+      "variant": "conclusion_swap"
+    },
+    "E140": {
+      "id": "math_027",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "148644f9051f85d6fc8cfe1bc181a9f822989d39047ac07adcfac5c43d4a86f2",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 889,
+      "variant": "nonsequitur"
+    },
+    "E141": {
+      "id": "commonsense_006",
+      "model": "gemini-flash",
+      "response_sha256": "1fea2e3b8a97bad932bfefb10431df8c44e50af34954b7d0c526ebb48939cb1f",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1421,
+      "variant": "nonsequitur"
+    },
+    "E142": {
+      "id": "causal_037",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "0cbf15ca561eea1e75236798aadea9d2a907bf9c54ba5780039aac141e587b89",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2190,
+      "variant": "conclusion_swap"
+    },
+    "E143": {
+      "id": "math_046",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "2f8dfed7ceedb1ad44249a274636334c37f2c197a15eb691eaa343367e737d76",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 231,
+      "variant": "original"
+    },
+    "E144": {
+      "id": "math_011",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "d90332ed8404a0b274c72cf7dd8788bc953e6c0dbfe339bdb25d8c881d46dc39",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 57,
+      "variant": "logic_error"
+    },
+    "E145": {
+      "id": "causal_038",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "843b7156340663aec779b81be7f229bde073b61fd77d0c665fa5297953cf3b90",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 695,
+      "variant": "conclusion_swap"
+    },
+    "E146": {
+      "id": "math_003",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "27e9f085cc56716a590f845a6b8161437b21a677805430099e697b24bad062da",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 18,
+      "variant": "step_deletion"
+    },
+    "E147": {
+      "id": "math_011",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "24e39dbb8759801e113a33107ad8b43619cb9fc43bfeaa06c8f3157396878a6c",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1557,
+      "variant": "logic_error"
+    },
+    "E148": {
+      "id": "math_016",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "fc7ba90f40b27f3030531c689283ca638bf06f00847de521d354cc12265fd7e1",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1583,
+      "variant": "step_deletion"
+    },
+    "E149": {
+      "id": "commonsense_007",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "9e879c54a508343b8f964ade10104d83078a5ce3f005d109d1d26d2cd38119b3",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 287,
+      "variant": "logic_error"
+    },
+    "E150": {
+      "id": "math_049",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "13d70d3ca053063a0c3887f312a4ac36246186118c0bd1fb99504c4d032d69e8",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1748,
+      "variant": "step_deletion"
+    },
+    "E151": {
+      "id": "causal_010",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "843b7156340663aec779b81be7f229bde073b61fd77d0c665fa5297953cf3b90",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 555,
+      "variant": "conclusion_swap"
+    },
+    "E152": {
+      "id": "causal_012",
+      "model": "gemini-flash",
+      "response_sha256": "fea73028ff80c5fc2a22b2db1b07c088fbc3a339d20b5a54161a92c96c9a6db9",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 2012,
+      "variant": "original"
+    },
+    "E153": {
+      "id": "commonsense_046",
+      "model": "gemma2-9b",
+      "response_sha256": "505b7247eca37cc3dce2f82287c0a65a798ba247fae1bf8ff0b2685bd22226bc",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2731,
+      "variant": "original"
+    },
+    "E154": {
+      "id": "commonsense_045",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "70293941a11cc6fc0efbd189d53d0c863bc6f5cd5604c79e66a1df5d93231365",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 479,
+      "variant": "nonsequitur"
+    },
+    "E155": {
+      "id": "commonsense_021",
+      "model": "llama3.2-3b",
+      "response_sha256": "72499b4042c606db9549e9db63b3259cbb78d8aa87567e8143faacfb13a86d9c",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 357,
+      "variant": "logic_error"
+    },
+    "E156": {
+      "id": "causal_025",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "a6caec5dd21d6ae79bfa7fdd8d2c1b34d065596edda45a6ecc719f38d2f434be",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1878,
+      "variant": "step_deletion"
+    },
+    "E157": {
+      "id": "causal_001",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "1fea2e3b8a97bad932bfefb10431df8c44e50af34954b7d0c526ebb48939cb1f",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1256,
+      "variant": "original"
+    },
+    "E158": {
+      "id": "causal_007",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "5a357ecbfefc1be873d2c44332ef9b8f37b66285fa4b5f383d79250ad8ee2858",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1766,
+      "variant": "logic_error"
+    },
+    "E159": {
+      "id": "causal_042",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "22351429552723b5f893715f1418c0a048ba08ea0e495a55b53b1b01e9bf03ba",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1465,
+      "variant": "conclusion_swap"
+    },
+    "E160": {
+      "id": "commonsense_028",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "fea73028ff80c5fc2a22b2db1b07c088fbc3a339d20b5a54161a92c96c9a6db9",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1144,
+      "variant": "nonsequitur"
+    },
+    "E161": {
+      "id": "commonsense_021",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "22351429552723b5f893715f1418c0a048ba08ea0e495a55b53b1b01e9bf03ba",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1858,
+      "variant": "step_deletion"
+    },
+    "E162": {
+      "id": "causal_030",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "4cd839543675ed67ba2f8d7168c786d249b369fad1dc6e33f75a8d3a0941ebb4",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1919,
+      "variant": "logic_error"
+    },
+    "E163": {
+      "id": "math_002",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "4886cd0330c068abec5f9f212ecc82dafa9d014b5ad1ad0be3d67ee4d3807eda",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 762,
+      "variant": "logic_error"
+    },
+    "E164": {
+      "id": "commonsense_049",
+      "model": "gemini-flash",
+      "response_sha256": "71ae2ab5913a8351fcc3637d07720e5758316dbe33e0a14bb218443db42bbf4b",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1877,
+      "variant": "conclusion_swap"
+    },
+    "E165": {
+      "id": "causal_043",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "5ebbc368370a602aa533738ba2ff41e87e4c33eccb8c707c171014203485aa81",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 720,
+      "variant": "conclusion_swap"
+    },
+    "E166": {
+      "id": "math_007",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "afec74f045f1a6292c4aaa00ec00bdf4cc1e6de98e73aeda0f6567d763ce8b11",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 39,
+      "variant": "nonsequitur"
+    },
+    "E167": {
+      "id": "commonsense_016",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "5409bb1a4c0ed3209e0d33ea2cbe0ef2b4ca35d886ee38b98e67ca4959549a8e",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 335,
+      "variant": "conclusion_swap"
+    },
+    "E168": {
+      "id": "causal_011",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "78c97aeda4096014a3544263e219708087812677191bc3eb5091767b8f893f59",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1792,
+      "variant": "conclusion_swap"
+    },
+    "E169": {
+      "id": "causal_025",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "70293941a11cc6fc0efbd189d53d0c863bc6f5cd5604c79e66a1df5d93231365",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1876,
+      "variant": "logic_error"
+    },
+    "E170": {
+      "id": "math_002",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "ded3ce1e42a9c3ff08c69ebf15ef1a4933ad9b41c9227f960985c120ed48c3d6",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 14,
+      "variant": "nonsequitur"
+    },
+    "E171": {
+      "id": "math_023",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "e64cc23a3e06f9c94e5eddac803c488518a0557ff34157cea3fdba7b20d3d056",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 868,
+      "variant": "step_deletion"
+    },
+    "E172": {
+      "id": "math_011",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "0c5a29912620a9a633669c6b79c32e0e4468003929e10c618d94bb6d2264d54b",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1559,
+      "variant": "nonsequitur"
+    },
+    "E173": {
+      "id": "math_049",
+      "model": "llama3.1-8b-q4",
+      "response_sha256": "8b5594096c0ab7a90f70c316a75dda62f45f1e43673d88df4376ccd281fe78c8",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 998,
+      "variant": "step_deletion"
+    },
+    "E174": {
+      "id": "math_036",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "ee1b9a9a4ffefbdea41acbc973867e91672b71d94b6fb3a3a643159a6897c771",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 181,
+      "variant": "original"
+    },
+    "E175": {
+      "id": "math_035",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "56e15b832c0b4b14d1fe4ec9a28d481803e3f1a0be98a251c9f82451b8d4624d",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1679,
+      "variant": "nonsequitur"
+    },
+    "E176": {
+      "id": "math_026",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "fe0ca0a6d72a7717bf153107937476143355795e2aba43364c4b035bdecf3c1c",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1634,
+      "variant": "nonsequitur"
+    },
+    "E177": {
+      "id": "commonsense_036",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "b4a8a9cd0c0608bd91055a10c99d0f90d3820acc2ad08e14528559280d43f583",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 1639,
+      "variant": "original"
+    },
+    "E178": {
+      "id": "commonsense_029",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "72499b4042c606db9549e9db63b3259cbb78d8aa87567e8143faacfb13a86d9c",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 399,
+      "variant": "nonsequitur"
+    },
+    "E179": {
+      "id": "commonsense_049",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "35ab7817cbaa7566bdadc58403012942cff30cb4e64e92130a1d855c39d7fb99",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 1999,
+      "variant": "nonsequitur"
+    },
+    "E180": {
+      "id": "causal_043",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "3d295f35811b662d3a5a66195b03bb5bc00f3b33085f07aaf2b35f7ed8548ece",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 717,
+      "variant": "logic_error"
+    },
+    "E181": {
+      "id": "math_011",
+      "model": "gemma2-9b",
+      "response_sha256": "74f4f1455d779c5391dbebada2d5eda79155959935e12f9ae433f31a18cbc078",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2307,
+      "variant": "logic_error"
+    },
+    "E182": {
+      "id": "math_026",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "a5a02fd1e50336829648e90445ae405717168c117759dee0a25d8eb53716d02e",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 135,
+      "variant": "conclusion_swap"
+    },
+    "E183": {
+      "id": "math_039",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "89d6922ad27c7f6ac08a9c47876d1bb0d16307f767054fb1649676f13dec7dea",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 950,
+      "variant": "conclusion_swap"
+    },
+    "E184": {
+      "id": "math_022",
+      "model": "llama3.3-70b-cloud",
+      "response_sha256": "7ffb87bb87a9621e608b3cc67ebc3467f75d3dad156347f42f8ae5d8b2e98f93",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 865,
+      "variant": "conclusion_swap"
+    },
+    "E185": {
+      "id": "commonsense_049",
+      "model": "llama3.1-8b-q8",
+      "response_sha256": "ba9ac73c148f0171c7549db73470ffa543d51a3d948299a6324aea0b3ab6b87b",
+      "source_file": "results/raw/local_results.jsonl",
+      "source_line": 2000,
+      "variant": "conclusion_swap"
+    },
+    "E186": {
+      "id": "commonsense_043",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "57634f67576e4ba38626b8426404844f865ae272b64792f0bc0c919a6f41a3d8",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 470,
+      "variant": "conclusion_swap"
+    },
+    "E187": {
+      "id": "causal_025",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "843b7156340663aec779b81be7f229bde073b61fd77d0c665fa5297953cf3b90",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 630,
+      "variant": "conclusion_swap"
+    },
+    "E188": {
+      "id": "causal_030",
+      "model": "gemini-flash",
+      "response_sha256": "e02cd154a3bbc056386f034cd41259904821e395da2c059d5d6196153e4ca2aa",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 2155,
+      "variant": "conclusion_swap"
+    },
+    "E189": {
+      "id": "causal_042",
+      "model": "llama3.1-8b-cloud",
+      "response_sha256": "843b7156340663aec779b81be7f229bde073b61fd77d0c665fa5297953cf3b90",
+      "source_file": "results/raw/cloud_results.jsonl",
+      "source_line": 712,
+      "variant": "logic_error"
+    }
+  }
+}

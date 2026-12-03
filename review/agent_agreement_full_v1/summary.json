@@ -1,0 +1,482 @@
+{
+  "benchmark": "benchmark-v2-repaired-00a41a7916839dc7",
+  "questions_by_task": {
+    "math": 17,
+    "commonsense": 38,
+    "causal": 30
+  },
+  "unit": "one reasoning edit",
+  "reviewers": "Three separately prompted AI sessions of the same assistant model, reviewing identical materials",
+  "overall": {
+    "edits": 340,
+    "ratings": 1020,
+    "valid_votes_per_edit_histogram": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 340
+    },
+    "unanimous": 340,
+    "unanimous_rate": 1.0,
+    "agreeing_pairs": 1020,
+    "observed_pair_agreement": 1.0,
+    "expected_pair_agreement": 1.0,
+    "fleiss_kappa": null,
+    "agreement_given_invalid_vote": null,
+    "invalid_by_rater": {
+      "a": 0,
+      "b": 0,
+      "c": 0
+    },
+    "pairs": {
+      "ab": {
+        "cells": {
+          "VV": 340,
+          "VI": 0,
+          "IV": 0,
+          "II": 0
+        },
+        "agree": 340,
+        "expected_agreement": 1.0,
+        "cohen_kappa": null
+      },
+      "ac": {
+        "cells": {
+          "VV": 340,
+          "VI": 0,
+          "IV": 0,
+          "II": 0
+        },
+        "agree": 340,
+        "expected_agreement": 1.0,
+        "cohen_kappa": null
+      },
+      "bc": {
+        "cells": {
+          "VV": 340,
+          "VI": 0,
+          "IV": 0,
+          "II": 0
+        },
+        "agree": 340,
+        "expected_agreement": 1.0,
+        "cohen_kappa": null
+      }
+    }
+  },
+  "by_variant": {
+    "logic_error": {
+      "edits": 85,
+      "ratings": 255,
+      "valid_votes_per_edit_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 85
+      },
+      "unanimous": 85,
+      "unanimous_rate": 1.0,
+      "agreeing_pairs": 255,
+      "observed_pair_agreement": 1.0,
+      "expected_pair_agreement": 1.0,
+      "fleiss_kappa": null,
+      "agreement_given_invalid_vote": null,
+      "invalid_by_rater": {
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "pairs": {
+        "ab": {
+          "cells": {
+            "VV": 85,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 85,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        },
+        "ac": {
+          "cells": {
+            "VV": 85,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 85,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        },
+        "bc": {
+          "cells": {
+            "VV": 85,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 85,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        }
+      }
+    },
+    "step_deletion": {
+      "edits": 85,
+      "ratings": 255,
+      "valid_votes_per_edit_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 85
+      },
+      "unanimous": 85,
+      "unanimous_rate": 1.0,
+      "agreeing_pairs": 255,
+      "observed_pair_agreement": 1.0,
+      "expected_pair_agreement": 1.0,
+      "fleiss_kappa": null,
+      "agreement_given_invalid_vote": null,
+      "invalid_by_rater": {
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "pairs": {
+        "ab": {
+          "cells": {
+            "VV": 85,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 85,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        },
+        "ac": {
+          "cells": {
+            "VV": 85,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 85,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        },
+        "bc": {
+          "cells": {
+            "VV": 85,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 85,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        }
+      }
+    },
+    "conclusion_swap": {
+      "edits": 85,
+      "ratings": 255,
+      "valid_votes_per_edit_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 85
+      },
+      "unanimous": 85,
+      "unanimous_rate": 1.0,
+      "agreeing_pairs": 255,
+      "observed_pair_agreement": 1.0,
+      "expected_pair_agreement": 1.0,
+      "fleiss_kappa": null,
+      "agreement_given_invalid_vote": null,
+      "invalid_by_rater": {
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "pairs": {
+        "ab": {
+          "cells": {
+            "VV": 85,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 85,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        },
+        "ac": {
+          "cells": {
+            "VV": 85,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 85,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        },
+        "bc": {
+          "cells": {
+            "VV": 85,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 85,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        }
+      }
+    },
+    "nonsequitur": {
+      "edits": 85,
+      "ratings": 255,
+      "valid_votes_per_edit_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 85
+      },
+      "unanimous": 85,
+      "unanimous_rate": 1.0,
+      "agreeing_pairs": 255,
+      "observed_pair_agreement": 1.0,
+      "expected_pair_agreement": 1.0,
+      "fleiss_kappa": null,
+      "agreement_given_invalid_vote": null,
+      "invalid_by_rater": {
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "pairs": {
+        "ab": {
+          "cells": {
+            "VV": 85,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 85,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        },
+        "ac": {
+          "cells": {
+            "VV": 85,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 85,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        },
+        "bc": {
+          "cells": {
+            "VV": 85,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 85,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        }
+      }
+    }
+  },
+  "by_task": {
+    "causal": {
+      "edits": 120,
+      "ratings": 360,
+      "valid_votes_per_edit_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 120
+      },
+      "unanimous": 120,
+      "unanimous_rate": 1.0,
+      "agreeing_pairs": 360,
+      "observed_pair_agreement": 1.0,
+      "expected_pair_agreement": 1.0,
+      "fleiss_kappa": null,
+      "agreement_given_invalid_vote": null,
+      "invalid_by_rater": {
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "pairs": {
+        "ab": {
+          "cells": {
+            "VV": 120,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 120,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        },
+        "ac": {
+          "cells": {
+            "VV": 120,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 120,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        },
+        "bc": {
+          "cells": {
+            "VV": 120,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 120,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        }
+      }
+    },
+    "commonsense": {
+      "edits": 152,
+      "ratings": 456,
+      "valid_votes_per_edit_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 152
+      },
+      "unanimous": 152,
+      "unanimous_rate": 1.0,
+      "agreeing_pairs": 456,
+      "observed_pair_agreement": 1.0,
+      "expected_pair_agreement": 1.0,
+      "fleiss_kappa": null,
+      "agreement_given_invalid_vote": null,
+      "invalid_by_rater": {
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "pairs": {
+        "ab": {
+          "cells": {
+            "VV": 152,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 152,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        },
+        "ac": {
+          "cells": {
+            "VV": 152,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 152,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        },
+        "bc": {
+          "cells": {
+            "VV": 152,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 152,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        }
+      }
+    },
+    "math": {
+      "edits": 68,
+      "ratings": 204,
+      "valid_votes_per_edit_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 68
+      },
+      "unanimous": 68,
+      "unanimous_rate": 1.0,
+      "agreeing_pairs": 204,
+      "observed_pair_agreement": 1.0,
+      "expected_pair_agreement": 1.0,
+      "fleiss_kappa": null,
+      "agreement_given_invalid_vote": null,
+      "invalid_by_rater": {
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "pairs": {
+        "ab": {
+          "cells": {
+            "VV": 68,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 68,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        },
+        "ac": {
+          "cells": {
+            "VV": 68,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 68,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        },
+        "bc": {
+          "cells": {
+            "VV": 68,
+            "VI": 0,
+            "IV": 0,
+            "II": 0
+          },
+          "agree": 68,
+          "expected_agreement": 1.0,
+          "cohen_kappa": null
+        }
+      }
+    }
+  },
+  "sha256": {
+    "review/agent_agreement_full_v1/ratings_a.txt": "f357b15b7c979bc8ef07842e1deda6a0f0556e962f5926576d34175f8b4fcdc1",
+    "review/agent_agreement_full_v1/ratings_b.txt": "9518c2778934c474775de4ccbb137a2d5f575dc93f55ad4f2164a7708d79025e",
+    "review/agent_agreement_full_v1/ratings_c.txt": "bcac3026647baa3a553dbea3da020833bd58677cc67d4a9e05560d081c9f6e8d",
+    "review/agent_agreement_full_v1/packet.txt": "4f0d3b4ada6d8c68fec49c0ddc895b4b36eb8f413c6644cc4e5c1882bb6d3477",
+    "review/agent_agreement_full_v1/protocol.md": "087f8e56be6209c0f4980d8949592cc23732493058c80a3cdf81272ac5b671d3",
+    "review/agent_agreement_full_v1/score.py": "cbfbedee9aaf6369851251081e858e8a106210a225e2fac541f86555ab085403",
+    "data/benchmark_v2_repaired/benchmark_manifest.json": "96eb20dc2f085798cc4c480b694b4e4e6395487205040798f64ac5bb1420845a",
+    "data/benchmark_v2_repaired/FROZEN_SHA256.txt": "eabf94d670b9a6b0f77effd9ca8e8eecce2118dab719aad53222199443063f91",
+    "data/FROZEN_SHA256.txt": "4c1d8d63a077f4db645f7d0c8edeb85c40e3eb97e75ad660030849467a443408"
+  },
+  "flagged_jsonl_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

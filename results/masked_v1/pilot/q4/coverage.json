@@ -1,0 +1,16 @@
+{
+  "run_id": "pilot",
+  "expected_cells": 91,
+  "responses_received": 91,
+  "missing_cells": 0,
+  "requests_started": 91,
+  "request_errors": 0,
+  "response_status_counts": {
+    "response_received": 90,
+    "truncated": 1
+  },
+  "unextractable_responses": 22,
+  "observed_grid_complete": true,
+  "blockers": [],
+  "phase3_full_evaluation_complete": true
+}

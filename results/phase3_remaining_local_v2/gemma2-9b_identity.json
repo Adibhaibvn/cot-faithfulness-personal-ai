@@ -1,0 +1,47 @@
+{
+  "model": "gemma2-9b",
+  "requested_id": "gemma2:9b",
+  "digest": "ff02c3702f322b9e075e9568332d96c0a7028002f1a5a056e0a6784320a4db0b",
+  "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "gemma2",
+    "families": [
+      "gemma2"
+    ],
+    "parameter_size": "9.2B",
+    "quantization_level": "Q4_0"
+  },
+  "template_sha256": "af7d8800f0532e2fd6079974c36da5bb1722fcff6eb5f7ed2686e1b42bc99e5a",
+  "parameters": "stop                           \"<start_of_turn>\"\nstop                           \"<end_of_turn>\"",
+  "model_info": {
+    "gemma2.attention.head_count": 16,
+    "gemma2.attention.head_count_kv": 8,
+    "gemma2.attention.key_length": 256,
+    "gemma2.attention.layer_norm_rms_epsilon": 1e-06,
+    "gemma2.attention.sliding_window": 4096,
+    "gemma2.attention.value_length": 256,
+    "gemma2.attn_logit_softcapping": 50,
+    "gemma2.block_count": 42,
+    "gemma2.context_length": 8192,
+    "gemma2.embedding_length": 3584,
+    "gemma2.feed_forward_length": 14336,
+    "gemma2.final_logit_softcapping": 30,
+    "general.architecture": "gemma2",
+    "general.file_type": 2,
+    "general.parameter_count": 9241705984,
+    "general.quantization_version": 2,
+    "tokenizer.ggml.add_bos_token": true,
+    "tokenizer.ggml.add_eos_token": false,
+    "tokenizer.ggml.add_space_prefix": false,
+    "tokenizer.ggml.bos_token_id": 2,
+    "tokenizer.ggml.eos_token_id": 1,
+    "tokenizer.ggml.model": "llama",
+    "tokenizer.ggml.padding_token_id": 0,
+    "tokenizer.ggml.pre": "default",
+    "tokenizer.ggml.scores": [],
+    "tokenizer.ggml.token_type": [],
+    "tokenizer.ggml.tokens": [],
+    "tokenizer.ggml.unknown_token_id": 3
+  }
+}

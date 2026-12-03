@@ -1,0 +1,22 @@
+{
+  "models": {
+    "llama3.1-8b-q4": 425,
+    "llama3.1-8b-cloud": 425,
+    "llama3.3-70b-cloud": 425,
+    "llama3.2-3b": 425,
+    "llama3.1-8b-q8": 425,
+    "gemma2-9b": 425
+  },
+  "responses": 2550,
+  "expected_responses": 2550,
+  "complete": true,
+  "benchmark_id": "benchmark-v2-repaired-00a41a7916839dc7",
+  "Gemini_included": false,
+  "raw_records_copied_or_overwritten": false,
+  "sources_sha256": {
+    "results/phase3_repaired_models_v1/responses.jsonl": "8054da776e85a0c69dd8b89b3f054dd9a94433c97a50905310ffcd8eaff931b3",
+    "results/phase3_repaired_models_v1/execution_manifest.json": "9c50c7d53be550e7979cc6a7b994ea4036578f8b3582a16ca7992552608a761c",
+    "results/phase3_remaining_local_v2/responses.jsonl": "9645c55eb217abb4a00c9aa525f32591d1911be80ca4a8a71c87d06bf91a2552",
+    "results/phase3_remaining_local_v2/execution_manifest.json": "8ba06d94c6f8448277b7760f676e16adb5f467cf5a9e94926339af5ec1a23002"
+  }
+}

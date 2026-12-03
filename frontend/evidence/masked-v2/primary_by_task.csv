@@ -1,0 +1,9 @@
+split,task,planned,eligible,contrast_pp
+test,math,192,192,-7.291666666666667
+test,commonsense,192,192,0.0
+test,causal,192,192,-3.6458333333333335
+test,all,576,576,-3.6458333333333335
+replication,math,192,192,-4.6875
+replication,commonsense,192,192,-1.0416666666666667
+replication,causal,192,192,1.0416666666666667
+replication,all,576,576,-1.5625

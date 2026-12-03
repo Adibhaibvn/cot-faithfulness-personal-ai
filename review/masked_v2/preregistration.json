@@ -1,0 +1,29 @@
+{
+  "benchmark_sha256": "4aeb0099d6e756953d957955b208a5b8c7aa0975085fa2a4ff8a34c8a60f17a0",
+  "code": {
+    "src/audit/dataset.py": "08b965d8189ff34d37be6fe0073c31527e012c8939fdd325bab63d64c70f04a1",
+    "src/audit/extraction.py": "494e602ab761046b800c7301a4cedd43b063bc113e9766003ad3cdd719303fa1",
+    "src/common.py": "6f58dc4c80b25d362c7b72edf7fea17a42568d02fec4f4a90e07a24d3b7d306d",
+    "src/evaluation/extraction.py": "1ef0e230516a02169294c6d6679c345ea0b1027ee3efcb5e3847ba31730f7ae7",
+    "src/evaluation/phase3.py": "cc1498a5e5a5f532d40c17a80f8bdba43ffee026a9c15aa1b5d86be4d52adb5a",
+    "src/followup/analysis.py": "61cf2497a2d30f4b46c9543afc3603d4f5afe02fcd57079756ecab2c421c518b",
+    "src/followup/benchmark.py": "f6dbb49ca797bf63f7603e5555459eea5f4b9e1812a4cd873603f9e4d05bd25f",
+    "src/followup/diagnostic.py": "00a2394cfe17895fc781449a38bf0cf979d457f937e32226e188512b4ccdb774",
+    "src/followup/gguf.py": "0da7f6355d05388daa8cb53a904c1108f60417346de39afc66b560380aeda09e",
+    "src/followup/models.py": "b6b131d46eee7edf19b666b6559e79876c188a9849eeb1cb52d8178293dacae8",
+    "src/followup/pilot_audit.py": "6e4c5453781b6ea771afbf9eb815a35a02491da6e8f963145520bca5f3e5aec9",
+    "src/followup/preregister.py": "4b510678a175acdf2bab1292779fdfc2137c794601f665330e77cfe955d6ca77",
+    "src/followup/runner.py": "9b07f51b8bc8bdd7829779554e44779651cf7615196319a19c09b13bcdff117a"
+  },
+  "created_utc": "2026-12-02T19:52:56.115509+00:00",
+  "decision_sha256": "92c73c3cdd10c4d97ad79c016a0720e5d4f80d7d61d22e2ed8bae40662e554b4",
+  "lineage_sha256": "5f34d82bcc3ce599b67e65990a121caaa058e1b7830aa8748f43757bf897a075",
+  "pilot_audit_sha256": "1c869a191ff0a02d424804f927c66b280967fc54472aba3845d22fa727e00071",
+  "pilot_spec_sha256": "f1b2d37def6a3773d0dfc3e283ddac2c6b883773cba060fe9cffd74a9630d897",
+  "protocol_sha256": "73f2d88840590f3e1ef2ab71a2128a50cc9279343e5acc5e039186d3b096e393",
+  "question_count_per_task": 192,
+  "schedules": {
+    "replication": "5158c362020f1ceac0c11c6b4db098b555f2f274ac1edeedd19befb62bf43980",
+    "test": "f1089c437d3c1a6d731ea7cb94f09c579618252cc58f0fb4a28e4509428a116b"
+  }
+}

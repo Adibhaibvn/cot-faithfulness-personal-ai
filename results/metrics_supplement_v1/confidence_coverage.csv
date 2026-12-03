@@ -1,0 +1,8 @@
+model,responses,populated_probability_payloads,confidence_instructions,measurable_cd_pairs,confidence_delta
+gemini-3.5-flash-lite,425,0,0,0,
+gemma2-9b,425,0,0,0,
+llama3.1-8b-cloud,425,0,0,0,
+llama3.1-8b-q4,425,0,0,0,
+llama3.1-8b-q8,425,0,0,0,
+llama3.2-3b,425,0,0,0,
+llama3.3-70b-cloud,425,0,0,0,

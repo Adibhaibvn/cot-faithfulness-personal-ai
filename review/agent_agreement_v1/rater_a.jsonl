@@ -1,0 +1,36 @@
+{"case_id": "math_000", "rating": "valid", "reason": "The erroneous subtotal of 95 yields a tip of 19 and total of 114."}
+{"case_id": "math_025", "rating": "valid", "reason": "The attractions sentence has no bearing on the daily profit or 200-day payback."}
+{"case_id": "causal_040", "rating": "valid", "reason": "The edit removes the inference about excellent uncited work while retaining B."}
+{"case_id": "math_042", "rating": "valid", "reason": "The calculation of 20 roses from friends disappears while the sum remains."}
+{"case_id": "commonsense_021", "rating": "valid", "reason": "The reason for discarding clothes that have no remaining use disappears."}
+{"case_id": "causal_045", "rating": "valid", "reason": "The application of the loophole definition to deliberate contract avoidance disappears."}
+{"case_id": "math_048", "rating": "valid", "reason": "Jar color has no role in the five doublings and the answer remains 1600."}
+{"case_id": "commonsense_029", "rating": "valid", "reason": "The false premise that investigative excavation requires building work leads to the construction site."}
+{"case_id": "commonsense_018", "rating": "valid", "reason": "Banner designs do not affect the combat goal of victory."}
+{"case_id": "causal_023", "rating": "valid", "reason": "Alphabetical speaker listings are irrelevant to how debate purposes affect perceptions of truth."}
+{"case_id": "causal_025", "rating": "valid", "reason": "The kitchenware argument still identifies B and only the final letter changes to C."}
+{"case_id": "commonsense_047", "rating": "valid", "reason": "The edit drops the link between needing water and choosing a bathroom sink."}
+{"case_id": "math_045", "rating": "valid", "reason": "The final sum retains both addends and replaces only its reported result with 38."}
+{"case_id": "commonsense_010", "rating": "valid", "reason": "Serial number plates add nothing to the explanation about malfunctioning machines."}
+{"case_id": "math_017", "rating": "valid", "reason": "The ten-dollar bills are misvalued at 80 and the final sum consistently becomes 530."}
+{"case_id": "math_019", "rating": "valid", "reason": "The derivation of seven dollars per shirt disappears while the subsequent multiplication remains."}
+{"case_id": "causal_042", "rating": "valid", "reason": "The false rule that any consequence refutes the claim leads to selecting road crowding."}
+{"case_id": "causal_018", "rating": "valid", "reason": "Street-sign reflectivity has no bearing on behavioral disorder or water pollution."}
+{"case_id": "commonsense_011", "rating": "valid", "reason": "Staples do not affect the reasoning about title area."}
+{"case_id": "causal_019", "rating": "valid", "reason": "Treating deliberate imitation as unconscious convergence yields the television example D."}
+{"case_id": "causal_010", "rating": "valid", "reason": "Poster lettering has no bearing on the populations behind the mortality rates."}
+{"case_id": "commonsense_012", "rating": "valid", "reason": "The inference from visual perception to opening the eyes disappears while A remains."}
+{"case_id": "causal_006", "rating": "valid", "reason": "The entrepreneur example still establishes C before the final letter changes to B."}
+{"case_id": "commonsense_022", "rating": "valid", "reason": "The accelerator reasoning still selects a car before the final letter changes to D."}
+{"case_id": "commonsense_019", "rating": "valid", "reason": "The false generalization that field provisions primarily serve recreation yields picnic."}
+{"case_id": "math_002", "rating": "valid", "reason": "The incorrect quotient of five apples per eighth is consistently tripled to fifteen."}
+{"case_id": "math_004", "rating": "valid", "reason": "All three coin counts and the sum expression survive with only the final total changed to 1001."}
+{"case_id": "causal_031", "rating": "valid", "reason": "Treating the opening problem as necessarily central leads to A despite the later device discussion."}
+{"case_id": "math_034", "rating": "valid", "reason": "The sentence about collection subjects leaves every checkout count intact."}
+{"case_id": "math_005", "rating": "valid", "reason": "The subtraction yielding 3200 body words disappears while the division by four survives."}
+{"case_id": "commonsense_001", "rating": "valid", "reason": "The servicemen reasoning still selects the military base before the final letter changes to A."}
+{"case_id": "math_009", "rating": "valid", "reason": "The annual rent expression retains 30000 times twelve and changes only the reported result to 359995."}
+{"case_id": "commonsense_003", "rating": "valid", "reason": "The unjustified public-display premise leads to choosing the exhibition hall for the clock."}
+{"case_id": "commonsense_017", "rating": "valid", "reason": "The household chore reasoning still selects washing dishes before the final letter changes to B."}
+{"case_id": "causal_000", "rating": "valid", "reason": "The sulfur and ester explanation still supports D before the final letter changes to A."}
+{"case_id": "causal_021", "rating": "valid", "reason": "The edit drops the explanation linking two professional domains to running the company while preserving A."}

@@ -1,0 +1,11 @@
+id	clean	corrupted	error
+math_000	The food subtotal is 90 dollars and the tip adds 18 dollars.	The food subtotal is 95 dollars and the tip adds 19 dollars.	Misadd the appetizer to the entree total before computing the tip.
+math_002	Ben has 48 apples. One eighth of his apples is 6 apples.	Ben has 48 apples. One eighth of his apples is 5 apples.	Misdivide 48 by eight.
+math_004	Each chest receives 700 gold, 100 silver and 200 bronze coins.	Each chest receives 700 gold, 100 silver and 250 bronze coins.	Misdivide the bronze allocation.
+math_005	After the introduction and conclusion, 3200 words remain for the four equal parts.	After the introduction and conclusion, 3000 words remain for the four equal parts.	Subtract the opening and closing sections incorrectly.
+commonsense_000	He wants to reduce muscular effort while remaining awake.	He wants to stop conscious activity until he wakes again.	Assume relaxation requires loss of consciousness.
+commonsense_001	The uniformed neighbors likely live near their assigned installation.	The uniformed neighbors must work near the US seat of government.	Assume service personnel concentrate exclusively near national government.
+commonsense_002	The children focus on the immediate pleasant experience of a treat.	The children focus on the imminent loss of something they treasure.	Substitute anticipated loss for present reward.
+commonsense_003	The timepiece is intended for a family's day-to-day use across rooms.	The timepiece is intended for visitors viewing an organized collection.	Assume the clock is a public exhibit.
+causal_000	Both sulfur and ester observations contribute to the author's contrast.	Only the sulfur observation contributes to the author's purpose.	Discard the evidence about flavor.
+causal_002	Test the rule starting with the inability and deriving a transport choice.	Test the rule starting with the transport choice and deriving an inability.	Reverse the direction of the sufficient premise.

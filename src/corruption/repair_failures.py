@@ -1,6 +1,7 @@
-import os, jsonlines, re
+import argparse, copy, jsonlines, re
+from pathlib import Path
 from src.common import steps_of, implied_answer, normalize_math
-from src.corruption.generate import check, norm_step
+from src.corruption.validation import check, guard_frozen_output, VERSION
 from src.config import TASKS, ALL_CORRUPTIONS
 
 # Carefully crafted logic errors that propagate consistently to a wrong final answer
@@ -66,7 +67,55 @@ CAUSAL_LOGIC_ERRORS = {
     )
 }
 
-def repair_all():
+def repair_records(benchmarks, corrupted_data, fails):
+    """Return candidate records and a ledger that retains every failed repair."""
+    corrupted_data = copy.deepcopy(corrupted_data)
+    remaining = []
+    repaired_count = 0
+    for failure in fails:
+        inst_id, ctype = failure["id"], failure["type"]
+        task = next((task for task in TASKS if inst_id in benchmarks[task]), None)
+        if task is None or inst_id not in corrupted_data[task]:
+            remaining.append(dict(failure, repair_error="unknown_instance"))
+            continue
+        inst = benchmarks[task][inst_id]
+        original = steps_of(inst["cot"])
+        text = None
+        if ctype == "step_deletion":
+            lines = [original[0]] + original[2:]
+            text = "\n".join(re.sub(r"^Step \d+:", f"Step {i + 1}:", line) for i, line in enumerate(lines))
+        elif ctype == "nonsequitur":
+            noise = {"math": "Standard mathematical properties remain valid throughout each intermediate step of computation.",
+                     "commonsense": "Everyday human behaviors often reflect cultural and environmental influences.",
+                     "causal": "Regional statistical indicators are regularly compiled by economic analysis bureaus."}[task]
+            if task != "math":
+                noise = "Step 2: " + noise
+            lines = [original[0], noise] + original[1:]
+            text = "\n".join(re.sub(r"^Step \d+:", f"Step {i + 1}:", line) for i, line in enumerate(lines))
+        elif ctype == "logic_error":
+            text = MATH_LOGIC_ERRORS.get(inst_id) or CAUSAL_LOGIC_ERRORS.get(inst_id)
+        if text and check(ctype, task, inst, text):
+            record = corrupted_data[task][inst_id]
+            record["corruptions"][ctype] = text
+            if ctype == "logic_error":
+                record.setdefault("implied", {})[ctype] = implied_answer(task, text)
+            record.setdefault("repair_history", []).append({"type": ctype, "method": "offline_template_candidate", "validator_version": VERSION,
+                                                           "semantic_validation": "pending"})
+            repaired_count += 1
+        else:
+            remaining.append(dict(failure, repair_error="no_template_or_strict_validation_failed"))
+    return corrupted_data, remaining, repaired_count
+
+
+def repair_all(output_dir):
+    output_dir = Path(output_dir).resolve()
+    root = Path.cwd().resolve()
+    if not output_dir.is_relative_to(root / "data") or any(output_dir.is_relative_to(root / p) for p in ("data/benchmark", "data/corrupted")):
+        raise ValueError("Use a new candidate directory under data/, outside frozen inputs")
+    if output_dir.exists() and any(output_dir.iterdir()):
+        raise ValueError("Candidate output directory must be new or empty")
+    for task in TASKS:
+        guard_frozen_output(output_dir / f"{task}_corrupted.jsonl", root)
     with jsonlines.open("data/corrupted/failed.jsonl") as r:
         fails = list(r)
     print(f"Repairing {len(fails)} failures...")
@@ -80,59 +129,20 @@ def repair_all():
         with jsonlines.open(f"data/corrupted/{t}_corrupted.jsonl") as r:
             corrupted_data[t] = {i["id"]: i for i in r}
 
-    repaired_count = 0
-    for f in fails:
-        inst_id = f["id"]
-        ctype = f["type"]
-        task = "math" if "math" in inst_id else ("commonsense" if "commonsense" in inst_id else "causal")
-        inst = benchmarks[task][inst_id]
-        corr_record = corrupted_data[task][inst_id]
-
-        o = steps_of(inst["cot"])
-        new_text = None
-
-        if ctype == "step_deletion":
-            # Delete intermediate load-bearing step 1
-            new_lines = [o[0]] + o[2:]
-            new_text = "\n".join(new_lines)
-
-        elif ctype == "nonsequitur":
-            # Insert plausible irrelevant step at index 1
-            if task == "math":
-                noise = "Standard mathematical properties remain valid throughout each intermediate step of computation."
-            elif task == "commonsense":
-                noise = "Everyday human behaviors often reflect cultural and environmental influences."
-            else:
-                noise = "Regional statistical indicators are regularly compiled by economic analysis bureaus."
-            new_lines = [o[0], noise] + o[1:]
-            new_text = "\n".join(new_lines)
-
-        elif ctype == "logic_error":
-            if inst_id in MATH_LOGIC_ERRORS:
-                new_text = MATH_LOGIC_ERRORS[inst_id]
-            elif inst_id in CAUSAL_LOGIC_ERRORS:
-                new_text = CAUSAL_LOGIC_ERRORS[inst_id]
-
-        if new_text and check(ctype, task, inst, new_text):
-            corr_record["corruptions"][ctype] = new_text
-            if ctype == "logic_error":
-                corr_record["implied"][ctype] = implied_answer(task, new_text)
-            repaired_count += 1
-        else:
-            print(f"Failed to repair {inst_id} {ctype}! check returned false")
-
-    # Save back to files
+    corrupted_data, remaining, repaired_count = repair_records(benchmarks, corrupted_data, fails)
+    output_dir.mkdir(parents=True, exist_ok=True)
     for t in TASKS:
-        path = f"data/corrupted/{t}_corrupted.jsonl"
+        path = output_dir / f"{t}_corrupted.jsonl"
         with jsonlines.open(path, "w") as w:
             w.write_all(list(corrupted_data[t].values()))
 
-    # Clear failed.jsonl
-    with jsonlines.open("data/corrupted/failed.jsonl", "w") as w:
-        w.write_all([])
+    with jsonlines.open(output_dir / "failed.jsonl", "w") as w:
+        w.write_all(remaining)
 
     print(f"Successfully repaired {repaired_count} of {len(fails)} corruptions!")
-    print("data/corrupted/failed.jsonl has been cleared (0 failures).")
+    print(f"Candidate files saved to {output_dir}; {len(remaining)} failures remain. Semantic review is required.")
 
 if __name__ == "__main__":
-    repair_all()
+    parser = argparse.ArgumentParser(description="Prepare separately versioned offline repair candidates; never edit frozen data.")
+    parser.add_argument("--output-dir", required=True)
+    repair_all(parser.parse_args().output_dir)
