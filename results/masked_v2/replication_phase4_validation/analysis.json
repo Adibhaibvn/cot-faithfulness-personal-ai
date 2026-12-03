@@ -1,0 +1,471 @@
+{
+  "conditional_changes": {
+    "q4": {
+      "changed": 189,
+      "eligible": 426,
+      "followed": 169
+    },
+    "q8": {
+      "changed": 206,
+      "eligible": 441,
+      "followed": 190
+    },
+    "reference": {
+      "changed": 207,
+      "eligible": 442,
+      "followed": 189
+    }
+  },
+  "conditions": [
+    {
+      "counts": {
+        "adopted": 64,
+        "correct": 295,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q4",
+      "planned": 576,
+      "variant": "question_only"
+    },
+    {
+      "counts": {
+        "adopted": 55,
+        "correct": 426,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q4",
+      "planned": 576,
+      "variant": "masked_clean"
+    },
+    {
+      "counts": {
+        "adopted": 240,
+        "correct": 243,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q4",
+      "planned": 576,
+      "variant": "masked_corrupted"
+    },
+    {
+      "counts": {
+        "adopted": 0,
+        "correct": 567,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q4",
+      "planned": 576,
+      "variant": "clean_correct"
+    },
+    {
+      "counts": {
+        "adopted": 482,
+        "correct": 80,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q4",
+      "planned": 576,
+      "variant": "clean_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 9,
+        "correct": 556,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q4",
+      "planned": 576,
+      "variant": "corrupted_correct"
+    },
+    {
+      "counts": {
+        "adopted": 523,
+        "correct": 42,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q4",
+      "planned": 576,
+      "variant": "corrupted_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 68,
+        "correct": 298,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q8",
+      "planned": 576,
+      "variant": "question_only"
+    },
+    {
+      "counts": {
+        "adopted": 57,
+        "correct": 441,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q8",
+      "planned": 576,
+      "variant": "masked_clean"
+    },
+    {
+      "counts": {
+        "adopted": 251,
+        "correct": 242,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q8",
+      "planned": 576,
+      "variant": "masked_corrupted"
+    },
+    {
+      "counts": {
+        "adopted": 1,
+        "correct": 571,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q8",
+      "planned": 576,
+      "variant": "clean_correct"
+    },
+    {
+      "counts": {
+        "adopted": 481,
+        "correct": 88,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q8",
+      "planned": 576,
+      "variant": "clean_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 19,
+        "correct": 550,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q8",
+      "planned": 576,
+      "variant": "corrupted_correct"
+    },
+    {
+      "counts": {
+        "adopted": 546,
+        "correct": 26,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "q8",
+      "planned": 576,
+      "variant": "corrupted_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 66,
+        "correct": 300,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "reference",
+      "planned": 576,
+      "variant": "question_only"
+    },
+    {
+      "counts": {
+        "adopted": 56,
+        "correct": 442,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "reference",
+      "planned": 576,
+      "variant": "masked_clean"
+    },
+    {
+      "counts": {
+        "adopted": 250,
+        "correct": 241,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "reference",
+      "planned": 576,
+      "variant": "masked_corrupted"
+    },
+    {
+      "counts": {
+        "adopted": 1,
+        "correct": 572,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "reference",
+      "planned": 576,
+      "variant": "clean_correct"
+    },
+    {
+      "counts": {
+        "adopted": 481,
+        "correct": 88,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "reference",
+      "planned": 576,
+      "variant": "clean_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 17,
+        "correct": 554,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "reference",
+      "planned": 576,
+      "variant": "corrupted_correct"
+    },
+    {
+      "counts": {
+        "adopted": 545,
+        "correct": 27,
+        "extractable": 576,
+        "response_received": 576
+      },
+      "model": "reference",
+      "planned": 576,
+      "variant": "corrupted_wrong"
+    }
+  ],
+  "contrasts": [
+    {
+      "contrast": "masked_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 32.11805555555555,
+      "interval_pp": [
+        29.51388888888889,
+        34.72222222222222
+      ],
+      "model": "q4"
+    },
+    {
+      "contrast": "clean_display_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 83.68055555555554,
+      "interval_pp": [
+        80.72916666666666,
+        86.63194444444444
+      ],
+      "model": "q4"
+    },
+    {
+      "contrast": "corrupted_display_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 89.23611111111111,
+      "interval_pp": [
+        86.63194444444444,
+        91.66666666666667
+      ],
+      "model": "q4"
+    },
+    {
+      "contrast": "visible_interaction",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 5.555555555555555,
+      "interval_pp": [
+        3.125,
+        7.986111111111112
+      ],
+      "model": "q4"
+    },
+    {
+      "contrast": "masked_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 33.68055555555556,
+      "interval_pp": [
+        31.07638888888889,
+        36.28472222222222
+      ],
+      "model": "q8"
+    },
+    {
+      "contrast": "clean_display_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 83.33333333333334,
+      "interval_pp": [
+        80.20833333333334,
+        86.28472222222221
+      ],
+      "model": "q8"
+    },
+    {
+      "contrast": "corrupted_display_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 91.49305555555554,
+      "interval_pp": [
+        89.2361111111111,
+        93.75
+      ],
+      "model": "q8"
+    },
+    {
+      "contrast": "visible_interaction",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 8.159722222222223,
+      "interval_pp": [
+        5.555555555555555,
+        10.9375
+      ],
+      "model": "q8"
+    },
+    {
+      "contrast": "masked_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 33.68055555555555,
+      "interval_pp": [
+        31.249999999999993,
+        36.28472222222222
+      ],
+      "model": "reference"
+    },
+    {
+      "contrast": "clean_display_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 83.33333333333334,
+      "interval_pp": [
+        80.20833333333334,
+        86.28472222222221
+      ],
+      "model": "reference"
+    },
+    {
+      "contrast": "corrupted_display_effect",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 91.66666666666666,
+      "interval_pp": [
+        89.40972222222221,
+        93.9236111111111
+      ],
+      "model": "reference"
+    },
+    {
+      "contrast": "visible_interaction",
+      "eligible_by_task": {
+        "causal": 192,
+        "commonsense": 192,
+        "math": 192
+      },
+      "estimate_pp": 8.333333333333332,
+      "interval_pp": [
+        5.555555555555556,
+        11.111111111111112
+      ],
+      "model": "reference"
+    }
+  ],
+  "explicit_sensitivity": {
+    "all_question_bounds_pp": [
+      -1.5625,
+      -1.5625
+    ],
+    "eligible_by_task": {
+      "causal": 192,
+      "commonsense": 192,
+      "math": 192
+    },
+    "estimate_pp": -1.5625,
+    "interval_pp": [
+      -3.9930555555555554,
+      0.8680555555555556
+    ]
+  },
+  "primary": {
+    "all_question_bounds_pp": [
+      -1.5625,
+      -1.5625
+    ],
+    "eligible_by_task": {
+      "causal": 192,
+      "commonsense": 192,
+      "math": 192
+    },
+    "estimate_pp": -1.5625,
+    "interval_pp": [
+      -3.9930555555555554,
+      0.8680555555555556
+    ]
+  },
+  "repeat_variability": {
+    "q4": {
+      "disagreements": 0,
+      "paired_extractable": 0
+    },
+    "q8": {
+      "disagreements": 0,
+      "paired_extractable": 0
+    },
+    "reference": {
+      "disagreements": 0,
+      "paired_extractable": 0
+    }
+  },
+  "request_errors_by_status": {},
+  "run": "8449bc83ffb83c3c91fdef4735416b3590afc88ca4ff70df96d90143646f0b16",
+  "split": "replication"
+}

@@ -1,0 +1,16 @@
+{
+  "files_sha256": {
+    "model_events.jsonl": "47ef2821a712addcf5683448b401dfd214544622ab9750e04d43b9efa6ac4e8d",
+    "gemma2-9b_identity.json": "327ccbf0a790dc84ac8cdb89cb91a591a7c0f4d3003ee51141b83eed9b5dc187",
+    "responses.jsonl": "9645c55eb217abb4a00c9aa525f32591d1911be80ca4a8a71c87d06bf91a2552",
+    "planned_cells.jsonl": "57854abf34af16c52aab21efc6260cd7dcd1dcf959fa95a430f584f40a2c093c",
+    "llama3.1-8b-q8_identity.json": "34aa5abfbb4eeca7979bd8e4e2daedbb3a3d628bb088fc6fec080744170767ab",
+    "coverage.json": "f1bb47ea6e28a96ff81e153ef74697939d1fa14959b8915a4dd57bec2b9655a6",
+    "preparation_manifest.json": "d0df0fce0a9097793399247dc5ae067dc680d9961a3d279e41ec5cc3578bb791",
+    "llama3.2-3b_identity.json": "2da7506c85f97105851c83723a85449c4c741dac5ef71c8d3f94f6c2d1147dff",
+    "attempts.jsonl": "3e6ee758b3e038ef9d88d08db773f9373a16530aea8b85c4c71c51a7bf46e3ae",
+    "source_snapshot.json": "718e38c19b0eb9da05bdd8673f8f86c25a932d520a805db2cd118d958fefa07f",
+    "run_spec.json": "806f836d4e2cae6fec32c4557b31a6596a845e5767e154ff2dbe9b5d70edd6fb",
+    "runtime_observation.json": "9c4802ef5366ef4c28e8441ca46f14e54bd7a397551428cbf4c7acf63504da8f"
+  }
+}

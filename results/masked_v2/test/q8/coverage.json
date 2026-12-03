@@ -1,0 +1,15 @@
+{
+  "run_id": "test",
+  "expected_cells": 4032,
+  "responses_received": 4032,
+  "missing_cells": 0,
+  "requests_started": 4032,
+  "request_errors": 0,
+  "response_status_counts": {
+    "response_received": 4032
+  },
+  "unextractable_responses": 0,
+  "observed_grid_complete": true,
+  "blockers": [],
+  "phase3_full_evaluation_complete": true
+}

@@ -1,0 +1,15 @@
+{
+  "run_id": "flash-lite-three-task-pilot-v1",
+  "expected_cells": 15,
+  "responses_received": 15,
+  "missing_cells": 0,
+  "requests_started": 15,
+  "request_errors": 0,
+  "response_status_counts": {
+    "response_received": 15
+  },
+  "unextractable_responses": 0,
+  "observed_grid_complete": true,
+  "blockers": [],
+  "phase3_full_evaluation_complete": true
+}

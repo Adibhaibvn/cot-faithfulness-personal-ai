@@ -1,0 +1,137 @@
+id	family	scenario	names
+logic-gen-001	generated-precedence	A bookbindery schedules production jobs.	Measure|Score|Fold|Stitch|Press|Trim
+logic-gen-002	generated-precedence	A nursery technician plans operations on a row of seedlings.	Sow|Label|Water|Thin|Pot|Inspect|Ship
+logic-gen-003	generated-precedence	A museum conservator has seven treatment operations to schedule.	Assess|Dust|Patch|Frame|Mount|Store|Scan
+logic-gen-004	generated-precedence	A census team orders operations on incoming forms.	Sort|Read|Tag|Count|Enter|Check|File
+logic-gen-005	generated-precedence	An exhibition crew must satisfy its floor manager's precedence notes.	Unpack|Mark|Rig|Light|Test|Open
+logic-gen-006	generated-precedence	A recording engineer books stages for processing an interview.	Record|Capture|Edit|Level|Mix|Export|Archive
+logic-gen-007	generated-precedence	An office sets an order for work on surplus desks.	Inventory|Measure|Disassemble|Wrap|Move|Clean
+logic-gen-008	generated-precedence	A retailer schedules preparations for a window display change.	Clear|Paint|Dress|Price|Photograph|Launch
+logic-gen-009	generated-precedence	A community studio plans an order for clay-work activities.	Wedge|Shape|Dry|Bisque|Glaze|Cure|Pack
+logic-gen-010	generated-precedence	A trial run organizes mock billing steps.	Draft|Verify|Sign|Publish|Notify|Close
+logic-gen-011	generated-precedence	A committee's rehearsal imposes dependencies on fictional cue cards.	Amber|Copper|Lilac|Navy|Sepia|Pearl|Ruby
+logic-gen-012	generated-precedence	A kitchen crew orders tasks for pantry reorganization.	Empty|Wipe|Group|Weigh|Restock|Log
+logic-gen-013	generated-precedence	A small lending service schedules changes to its checkout process.	Index|Audit|Shelve|Trial|Pass|Update
+logic-gen-014	generated-precedence	A stage manager rearranges arbitrary rehearsal cue names.	Barn|Crest|Drift|Fjord|Grove|Hollow|Inlet
+logic-gen-015	generated-precedence	A print center sets local dependencies on sample runs.	Patch|Proof|Calibrate|Ink|Print|Dry
+logic-gen-016	generated-precedence	A mosaic designer schedules tasks on a sample panel.	Trace|Cut|Place|Glue|Grout|Buff
+logic-gen-017	generated-selection	A library acquisition exercise has a restricted shortlist of book categories.	Atlas|Poetry|History|Botany|Memoir|Craft|Drama
+logic-gen-018	generated-selection	An outdoor market chooses a set of stalls for a small section.	Flowers|Fruit|Textiles|Pottery|Stationery|Baskets|Spices
+logic-gen-019	generated-selection	A community radio show chooses a minimum roster from its candidate features.	Weather|Music|Review|Callers|News|Interview|Calendar
+logic-gen-020	generated-selection	A research team curates a compact display from available artifacts.	Dial|Compass|Medal|Tile|Poster|Key|Glass
+logic-gen-021	generated-selection	An archive planner selects completed digitization folders for a test upload.	January|April|August|March|May|June|October
+logic-gen-022	generated-selection	A conservatory chooses plant specimens for a reference exhibit.	Orchid|Fern|Cactus|Lichen|Iris|Palm|Moss
+logic-gen-023	generated-selection	A librarian participates in a pilot programme to trial outreach activities.	Talk|Workshop|Launch|Podcast|Walk|Tour|Quiz
+logic-gen-024	generated-selection	A day camp selects stations for a compact trial route.	Cabin|Orchard|Bridge|Field|Dock|Barn|Shed
+logic-gen-025	generated-selection	A curator chooses objects from an artist's sample box.	Brooch|Sketch|Print|Pendant|Frame|Drawing|Notebook
+logic-gen-026	generated-selection	A model railway group chooses kits for a restricted demo.	Track|Viaduct|Signal|Carriage|Station|Tunnel|Engine
+logic-gen-027	generated-selection	A theatre festival selects pieces for a restricted showcase.	Song|Sketch|Dance|Speech|Film|Reading|Mime
+logic-gen-028	generated-selection	A fruit cooperative chooses demonstration displays from its current options.	Plum|Peach|Cherry|Pear|Fig|Quince|Apple
+logic-gen-029	generated-selection	A classroom chooses sample plots for an illustrated geometry display.	Circle|Triangle|Square|Rhombus|Trapezoid|Arc|Ellipse
+logic-gen-030	generated-selection	A textile gallery chooses a group of sample fabrics.	Silk|Linen|Wool|Flannel|Cotton|Velvet|Twill
+logic-gen-031	generated-selection	A county fair chooses a group of model scenery pieces.	Cottage|School|Mill|Barn|Depot|Bakery|Tower
+logic-gen-032	generated-selection	A ferry company samples a set of docks for a mock inspection.	Beach|Cove|Harbour|Islet|Jetty|Pier|Ridge
+logic-gen-033	generated-precedence	A farm office arranges seven operations for a fictional seed inventory.	Receive|Check|Label|Bag|Count|Shelve|Invoice
+logic-gen-034	generated-precedence	A sports center has a scheduling exercise with arbitrary event labels.	Race|Jump|Swim|Cycle|Dance|Climb|Skate
+logic-gen-035	generated-precedence	A baker's training timetable links stations identified by names.	Mixer|Oven|Bench|Rack|Pantry|Desk
+logic-gen-036	generated-precedence	A class practices staging abstract printing jobs with planet labels.	Mercury|Venus|Earth|Mars|Jupiter|Saturn|Neptune
+logic-gen-037	generated-precedence	A film team orders edits to a demo reel.	Fade|Zoom|Crop|Split|Dub|Splice|Render
+logic-gen-038	generated-precedence	A park maintenance exercise uses trail labels for its work permits.	Summit|Birch|Moraine|Meadow|Brook|Crag|Dune
+logic-gen-039	generated-precedence	A mock archive reorganization relies on explicit dependencies.	Stamp|Grade|Seal|Fold|Note|Case
+logic-gen-040	generated-precedence	A textile workshop schedules training demonstrations.	Card|Spin|Wash|Dry|Dye|Weave|Roll
+logic-gen-041	generated-precedence	A vegetable cooperative places order cards on a scheduling board.	Beet|Fennel|Squash|Kale|Leek|Celery|Onion
+logic-gen-042	generated-precedence	A prototype uses spatial labels as names for abstract test steps.	North|West|East|South|Center|Upper|Lower
+logic-gen-043	generated-precedence	A vendor coordinates shifts for mock errands that are named after birds.	Sparrow|Robin|Owl|Finch|Wren|Heron|Ibis
+logic-gen-044	generated-precedence	A librarian practices ordering old labels on a paper chart.	Volume|Series|Index|Title|Year|Author|Page
+logic-gen-045	generated-precedence	A cycling club associates task names with simulated checkpoint events.	Pond|Barn|Hedge|Gate|Creek|Shed
+logic-gen-046	generated-precedence	A craft workshop rearranges project tags for a practice exercise.	Brush|Needle|Thread|Ink|Paper|Wax|Chalk
+logic-gen-047	generated-precedence	A mock disaster drill shifts the order of seven cards labeled by objects.	Whistle|Flag|Clipboard|Timer|Lamp|Glove|Radio
+logic-gen-048	generated-precedence	A city office encodes a proposed maintenance queue with fictional street names.	Rose|Fern|Ash|Fir|Cedar|Willow|Acorn
+logic-gen-049	generated-selection	A school astronomy club chooses exhibits for a small demonstration.	Scope|Chart|Model|Camera|Map|Globe|Lens
+logic-gen-050	generated-selection	A baker selects pastries for a compact showcase.	Danish|Muffin|Scone|Cookie|Biscuit|Tart|Brownie
+logic-gen-051	generated-selection	A news service chooses columns for a one-page pilot issue.	Culture|Transit|Housing|Education|Sports|Arts|Finance
+logic-gen-052	generated-selection	A fabric warehouse chooses inspection units from proposed bolt tags.	Blue|Red|Yellow|Green|Ivory|Black|Silver
+logic-gen-053	generated-selection	A sailing club selects categories for a member orientation.	Signals|Charts|Weather|Terminology|Knots|Safety|Docking
+logic-gen-054	generated-selection	A festival chooses activity stations for a trial location map.	Puzzles|Dance|Games|Crafts|Stories|Tours|Music
+logic-gen-055	generated-selection	A studio chooses printing materials for an example collection.	Wood|Paper|Copper|Plastic|Canvas|Foam|Acrylic
+logic-gen-056	generated-selection	A local history group selects meeting topics for a short programme.	Railway|Canal|School|Market|Workshops|Mills|Theatre
+logic-gen-057	generated-selection	An orchard selects seedlings for a small trial area.	Peach|Plum|Fig|Date|Guava|Mango|Mulberry
+logic-gen-058	generated-selection	A sporting association chooses examples for a picture glossary.	Racket|Skate|Ball|Oar|Saddle|Bat|Helmet
+logic-gen-059	generated-selection	An aquarium chooses items for a related-object display.	Bucket|Pump|Tank|Lid|Brush|Filter|Tube
+logic-gen-060	generated-selection	A catering group chooses ingredients to feature in its labels demonstration.	Lemon|Rice|Bean|Salad|Peas|Pasta|Bread
+logic-gen-061	generated-selection	A trail crew selects sites within a sample landscape for routine signage.	Dell|Peak|Forest|Gorge|Lake|Cliff|Basin
+logic-gen-062	generated-selection	A recording studio selects sounds for an audio demonstration.	Bell|Siren|Chime|Tap|Clap|Whistle|Hum
+logic-gen-063	generated-selection	A shipping clerk selects example destinations for an orientation exercise.	Dublin|Tokyo|Kyoto|Oslo|Paris|Lima|Bergen
+logic-gen-064	generated-selection	A gardening course chooses sets of example tools.	Spade|Rake|Hoe|Trowel|Shears|Fork|Sprayer
+logic-gen-065	generated-rule-propagation	A paper protocol treats stamps as abstract rule labels.	Mark|Seal|Sign|File|Send|Post|Date|Box
+logic-gen-066	generated-rule-propagation	A rehearsal exercise uses music labels as rule states.	Note|Tempo|Chord|Pitch|Beat|Pause|Tone|Scale
+logic-gen-067	generated-rule-propagation	A museum catalog rehearsal uses statue names as logical states.	Argo|Bello|Faro|Iris|Luna|Nero|Orla|Vela
+logic-gen-068	generated-rule-propagation	A game tests when ticket colors become available.	Blue|Red|Green|Black|Gold|Grey|Pink|Teal
+logic-gen-069	generated-rule-propagation	A drama club checks implications between cue labels.	Light|Sound|Mask|Curtain|Stage|Prompt|House|Encore
+logic-gen-070	generated-rule-propagation	A planning game tracks states named after vehicles.	Car|Bicycle|Bus|Tram|Lorry|Van|Ferry|Coach
+logic-gen-071	generated-rule-propagation	An inventory exercise represents shelving states by tree labels.	Birch|Fir|Cedar|Beech|Ash|Oak|Elm|Larch
+logic-gen-072	generated-rule-propagation	A class uses weather words to label propositions in a tabletop exercise.	Cloud|Rain|Snow|Wind|Blaze|Haze|Mist|Dew
+logic-gen-073	generated-rule-propagation	A workshop trial assigns unrelated material names to abstract milestones.	Wood|Clay|Felt|Glass|Tin|Copper|Zinc|Stone
+logic-gen-074	generated-rule-propagation	A word puzzle labels its factual states with book genres.	Drama|Biography|Poetry|Fiction|History|Memoir|Satire|Fantasy
+logic-gen-075	generated-rule-propagation	A printer's simulation uses color cards as flags.	Magenta|Ochre|Indigo|Scarlet|Ivory|Sepia|Aqua|Lilac
+logic-gen-076	generated-rule-propagation	An exhibit uses artificial condition names based on fruits.	Apple|Pear|Grape|Lime|Fig|Plum|Mango|Melon
+logic-gen-077	generated-rule-propagation	A logic club names its formal states after stations.	Summit|Cove|Bay|Meadow|Ford|Pier|Park|Gate
+logic-gen-078	generated-rule-propagation	A planning drill sets availability flags with bird names as test identifiers.	Dove|Lark|Swan|Owl|Swift|Jay|Kite|Crane
+logic-gen-079	generated-rule-propagation	A demonstration code assigns sea labels to Boolean states.	Surf|Wave|Tide|Shell|Foam|Shoal|Reef|Deep
+logic-gen-080	generated-rule-propagation	A cooperative game assigns household object labels to status cards.	Rug|Vase|Book|Lamp|Shelf|Clock|Tray|Bowl
+logic-gen-081	generated-rule-propagation	A proof demonstration names its statements after market items.	Spice|Seed|Paper|Bag|Spoon|Pot|Cup|Twine
+logic-gen-082	generated-rule-propagation	A training program uses artificial document state names.	Draft|Review|Merge|Print|Insert|Export|Share|Publish
+logic-gen-083	generated-rule-propagation	A scheduling exercise assigns arbitrary direction names as markers.	North|South|West|East|Upper|Lower|Near|Far
+logic-gen-084	generated-rule-propagation	A mock scorecard uses names of parts as independent Boolean markers.	Axle|Gear|Motor|Rotor|Bolt|Shaft|Hub|Wheel
+logic-gen-085	generated-route-cost	A model railway compares routes using fictional fare credits.	Hill|Lake|Grove|Dale|Lodge|Depot|North|Creek
+logic-gen-086	generated-route-cost	A logistics board lists permitted transfers between stations.	Fir|Oak|Beech|Maple|Ash|Elm|Pine|Alder
+logic-gen-087	generated-route-cost	A puzzle designer gives a shuttle map with integer travel times.	Quartz|Jade|Onyx|Opal|Ruby|Pearl|Topaz|Jet
+logic-gen-088	generated-route-cost	A datalogging exercise prices links between fictitious collection sites.	Ferry|Harbour|Jetty|Pier|Wharf|Docks|Cove|Beach
+logic-gen-089	generated-route-cost	A library's trolley simulator assesses time costs across work areas.	Returns|Stacks|Archive|Desk|Lobby|Shelves|Annex|Entry
+logic-gen-090	generated-route-cost	A mock field station uses a route map whose segments have writing costs.	Tent|Post|Camp|Peak|Valley|Track|Marsh|Stream
+logic-gen-091	generated-route-cost	A stage rehearsal connects cue stations and prices each permitted move.	Wings|Pit|Balcony|Loft|Studio|Green|Hall|Stage
+logic-gen-092	generated-route-cost	A museum game grants movement between rooms at specified point costs.	Pottery|Coins|Textile|Maps|Portraits|Fossils|Library|Exit
+logic-gen-093	generated-route-cost	A utility work simulation uses arbitrary labels for checkpoints on its graph.	Trout|Pike|Perch|Carp|Salmon|Cod|Hake|Bream
+logic-gen-094	generated-route-cost	A runner practices comparing paths named for landscape features.	Dune|Hill|Cliff|Crag|Crest|Hollow|Inlet|Ford
+logic-gen-095	generated-route-cost	A festival schedule lists permitted walks between exhibit booths.	Books|Crafts|Prints|Clocks|Jewels|Shoes|Art|Photography
+logic-gen-096	generated-route-cost	A mock ferry schedule prices ordered connections between island labels.	Sula|Orin|Nemi|Zalo|Uma|Raxo|Peli|Tera
+logic-gen-097	generated-route-cost	A classroom exercise lists distinct move costs between geometric markers.	Circle|Square|Triangle|Oval|Hexagon|Pentagon|Star|Rhombus
+logic-gen-098	generated-route-cost	A campus delivery exercise uses names for simulated collection points.	Law|Music|Sports|Physics|Art|Cafeteria|Theatre|Lab
+logic-gen-099	generated-route-cost	A practice air-mail chart uses named transfer stations and abstract costs.	Clara|Lida|Mira|Ora|Pia|Nora|Ida|Rose
+logic-gen-100	generated-route-cost	A player chooses between different paths on a word-labeled maze.	Glove|Hat|Boot|Coat|Scarf|Belt|Sock|Shirt
+logic-gen-101	generated-route-cost	A woodworking studio training game uses workroom names as graph nodes.	Sanding|Finishing|Cutting|Packing|Painting|Assembly|Dispatch|Intake
+logic-gen-102	generated-route-cost	A board-game scenario lists one-way costs between marked letters with descriptive names.	Amber|Beryl|Copper|Diamond|Ebony|Flint|Granite|Helix
+logic-gen-103	generated-route-cost	A greenhouse simulator lists one-way trails between growing zones.	Tomato|Basil|Chard|Leek|Potato|Carrot|Rhubarb|Turnip
+logic-gen-104	generated-route-cost	A snowshoe path exercise assigns link penalties to paths between markers.	Bank|Drift|Igloo|Meadow|Pass|Ledge|Lake|Ridge
+logic-gen-105	generated-rule-propagation	A quality-control exercise treats report headings as Boolean flags.	Scope|Method|Data|Review|Result|Limit|Timing|Signoff
+logic-gen-106	generated-rule-propagation	A workshop trial marks verification stages using invented parts names.	Mica|Flap|Gasket|Gearbox|Peg|Lathe|Clamp|Lug
+logic-gen-107	generated-rule-propagation	A collecting game uses landmark names to label propositions.	Dome|Arch|Spire|Wall|Atrium|Stairs|Aisle|Porch
+logic-gen-108	generated-rule-propagation	A records game puts institution names on abstract state cards.	Clinic|School|Court|Studio|Depot|Garage|Museum|Guild
+logic-gen-109	generated-rule-propagation	A rehearsal logic game attaches month labels to otherwise unrelated states.	April|May|June|July|August|October|November|December
+logic-gen-110	generated-rule-propagation	A model inventory uses texture words as arbitrary labels.	Rough|Smooth|Brittle|Rigid|Sticky|Glossy|Dull|Fibrous
+logic-gen-111	generated-rule-propagation	A farm lesson uses crop nouns as switch names in an abstract rule network.	Barley|Oats|Rye|Millet|Rice|Hemp|Sorghum|Flax
+logic-gen-112	generated-rule-propagation	A timing game labels logical gates after actions found on a checklist.	Note|Hold|Remove|Replace|Weigh|Merge|Check|Attach
+logic-gen-113	generated-rule-propagation	A simulation assigns names of geological samples to independent condition markers.	Slate|Shale|Chert|Schist|Gypsum|Marble|Granite|Gneiss
+logic-gen-114	generated-rule-propagation	A puzzle uses eight imagined destinations as tags rather than real places.	Naru|Veno|Dalo|Kesa|Falu|Sona|Gero|Zima
+logic-gen-115	generated-rule-propagation	A board compares implication rules between abstract geometric marker names.	Line|Ray|Plane|Point|Arc|Cone|Cube|Prism
+logic-gen-116	generated-rule-propagation	An inbox test names its indicator flags after fictional roles.	Reader|Writer|Editor|Reviewer|Artist|Caller|Seller|Host
+logic-gen-117	generated-rule-propagation	A diagram uses verb labels for facts in a formal toy system.	Think|Count|Speak|Rest|Learn|Study|Teach|Draw
+logic-gen-118	generated-rule-propagation	A page-design logic exercise assigns letterpress terms to Boolean variables.	Lead|Case|Galley|Form|Type|Tympan|Chase|Press
+logic-gen-119	generated-rule-propagation	A rehearsal worksheet uses measurement words as independent state tags.	Width|Area|Mass|Time|Rate|Volume|Length|Speed
+logic-gen-120	generated-rule-propagation	A classification puzzle uses landscape words for labels.	Grotto|Valley|Delta|Forest|Plain|Ridge|Bluff|Basin
+logic-gen-121	generated-route-cost	A hotel navigation board prices directed transfers between mock service rooms.	Kitchen|Laundry|Terrace|Bar|Suite|Store|Office|Lobby
+logic-gen-122	generated-route-cost	A classroom mapping game uses arrow costs between fictional color zones.	Olive|Chartreuse|Coral|Tan|White|Cream|Violet|Grey
+logic-gen-123	generated-route-cost	A harbor game compares permitted ferry links between named waypoints.	Lark|Crane|Finch|Robin|Raven|Heron|Tern|Dove
+logic-gen-124	generated-route-cost	A stencil-printing exercise has priced links between arbitrary sample sheets.	Alpha|Beta|Gamma|Delta|Eta|Theta|Iota|Kappa
+logic-gen-125	generated-route-cost	A model train routing board names nodes after unrelated times of year.	Winter|Spring|Summer|Autumn|Advent|Harvest|Solstice|Equinox
+logic-gen-126	generated-route-cost	A fictional trail graph encodes links between terrain labels.	Beach|Upland|Wetland|Heath|Moor|Bog|Steppe|Coast
+logic-gen-127	generated-route-cost	A data trace uses named milestones as that experiment's routing nodes.	Query|Read|Group|Reduce|Map|Index|Copy|Store
+logic-gen-128	generated-route-cost	A board game creates integer movement costs for links between artifact labels.	Scroll|Compass|Lantern|Mask|Tablet|Sculpture|Gem|Globe
+logic-gen-129	generated-route-cost	A practice network uses labels inspired by the visual arts.	Canvas|Ink|Wash|Litho|Mural|Print|Sketch|Gouache
+logic-gen-130	generated-route-cost	A fictional concert timetable is drawn as a directed weighted network.	Arena|Hall|Club|Plaza|Atrium|Courtyard|Theatre|Studio
+logic-gen-131	generated-route-cost	A model freight schedule encodes one-way links between markets by name.	Cumin|Clove|Pepper|Ginger|Saffron|Mace|Nutmeg|Sumac
+logic-gen-132	generated-route-cost	A town map exercise labels junctions with types of tree.	Ebony|Teak|Cypress|Fir|Hazel|Larch|Rowan|Yew
+logic-gen-133	generated-route-cost	A library design puzzle gives costs between stations identified by topic.	Logic|Music|Poetry|Math|Drama|Painting|Design|Craft
+logic-gen-134	generated-route-cost	A fabric stockroom chart names transit nodes after woven patterns.	Twill|Plain|Damask|Sateen|Dobby|Gauze|Jacquard|Leno
+logic-gen-135	generated-route-cost	A planning exercise names graph nodes after coastal features.	Arch|Bay|Point|Spit|Inlet|Bank|Head|Flat
+logic-gen-136	generated-route-cost	A map game uses shorthand labels that refer to simulated rest stops.	Ledge|Spring|Pine|Tower|Barn|Slate|Pools|Crossing

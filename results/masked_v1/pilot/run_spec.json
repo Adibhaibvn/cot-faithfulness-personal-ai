@@ -1,0 +1,140 @@
+{
+  "benchmark_id": "47f22d63d2177e3cec65ba3a0793fb8d5201027eefd83392c53f194cbe786de4",
+  "blockers": [],
+  "cells_sha256": "a34b21e475c9446855528f022d24ea11822e79525eb8439e2991b31ff683387f",
+  "code": {
+    "src/audit/dataset.py": "08b965d8189ff34d37be6fe0073c31527e012c8939fdd325bab63d64c70f04a1",
+    "src/audit/extraction.py": "494e602ab761046b800c7301a4cedd43b063bc113e9766003ad3cdd719303fa1",
+    "src/common.py": "6f58dc4c80b25d362c7b72edf7fea17a42568d02fec4f4a90e07a24d3b7d306d",
+    "src/evaluation/phase3.py": "cc1498a5e5a5f532d40c17a80f8bdba43ffee026a9c15aa1b5d86be4d52adb5a",
+    "src/followup/analysis.py": "db7446c4a56eed0d29ac0291d166b51010905af3f35d7daa826eeec0a25c185c",
+    "src/followup/benchmark.py": "711638278a86e48d4d49b89166c2063010c193f35a38bd6f60d3cf70ccb4e61b",
+    "src/followup/diagnostic.py": "00a2394cfe17895fc781449a38bf0cf979d457f937e32226e188512b4ccdb774",
+    "src/followup/models.py": "b6b131d46eee7edf19b666b6559e79876c188a9849eeb1cb52d8178293dacae8",
+    "src/followup/runner.py": "bed7d17c850ce490c8eaefb1d584d60da199d7f470e88a9c531e6a37d2df934f"
+  },
+  "context": 4096,
+  "decision_sha256": null,
+  "extractor_version": "conservative_extraction_v1",
+  "gpu_layers": "all",
+  "hardware": "arm64",
+  "hardware_details": [
+    "Apple M5",
+    "17179869184"
+  ],
+  "host": "macOS-26.7.3-arm64-arm-64bit",
+  "identity_sha256": "11c9d346fab6a981c2772ba02ac82cc2b2ca3c051dc23fea0036b15e2dec381f",
+  "kv_cache": "f16",
+  "lineage": {
+    "engine": "/Applications/Ollama.app/Contents/Resources/llama-server",
+    "engine_sha256": "3806b140070f86d9fb4ab6eb90bebeda995bcba313a17590d34d3332d406e951",
+    "engine_version": "version: 0.9.0-dev (build 1, commit 6c01da627)\nbuilt with AppleClang 21.0.0.21000099 for Darwin arm64",
+    "models": {
+      "q4": {
+        "file": "q4.gguf",
+        "recipe": "Q4_0",
+        "sha256": "1167ee14e2d9c65ea3df215a36f1333755d34c7e6dea81c0a9beb11b2bee0482"
+      },
+      "q8": {
+        "file": "q8.gguf",
+        "recipe": "Q8_0",
+        "sha256": "77f064c1f5a871c958474e19dd9bc82487e170ba1c8fb926f2c07512d1df5bbe"
+      },
+      "reference": {
+        "file": "source.gguf",
+        "recipe": "source",
+        "sha256": "e2f46f5b501c2982b2c495a4694cb4e620aabfa2c37ebb23a90ffc8cce93854b"
+      }
+    },
+    "origin": {
+      "manifest": {
+        "config": {
+          "digest": "sha256:1bc315994ceb8ceef3a1f699658bc1b71f73fb03f7666c3e0b3b2f840d01d319",
+          "mediaType": "application/vnd.docker.container.image.v1+json",
+          "size": 558
+        },
+        "layers": [
+          {
+            "digest": "sha256:e2f46f5b501c2982b2c495a4694cb4e620aabfa2c37ebb23a90ffc8cce93854b",
+            "from": "/Users/administrator/.ollama/models/blobs/sha256-e2f46f5b501c2982b2c495a4694cb4e620aabfa2c37ebb23a90ffc8cce93854b",
+            "mediaType": "application/vnd.ollama.image.model",
+            "size": 6433687776
+          },
+          {
+            "digest": "sha256:966de95ca8a62200913e3f8bfbf84c8494536f1b94b49166851e76644e966396",
+            "mediaType": "application/vnd.ollama.image.template",
+            "size": 1429
+          },
+          {
+            "digest": "sha256:fcc5a6bec9daf9b561a68827b67ab6088e1dba9d1fa2a50d7bbcc8384e0a265d",
+            "mediaType": "application/vnd.ollama.image.license",
+            "size": 7711
+          },
+          {
+            "digest": "sha256:a70ff7e570d97baaf4e62ac6e6ad9975e04caa6d900d3742d37698494479e0cd",
+            "mediaType": "application/vnd.ollama.image.license",
+            "size": 6016
+          },
+          {
+            "digest": "sha256:56bb8bd477a519ffa694fc449c2413c6f0e1d3b1c88fa7e3c9d88d3ae49d4dcb",
+            "mediaType": "application/vnd.ollama.image.params",
+            "size": 96
+          }
+        ],
+        "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+        "schemaVersion": 2
+      },
+      "repository": "https://registry.ollama.ai/v2/library/llama3.2",
+      "revision": "195a8c01d91ec3cb1e0aad4624a51f2602c51fa7d96110f8ab5a20c84081804d",
+      "tag": "3b-instruct-fp16"
+    },
+    "quantizer": "/Applications/Ollama.app/Contents/Resources/llama-quantize",
+    "quantizer_sha256": "61e9a567d9e89ee6169203457cf679db810bd5d8432c88c7feda1bbd134ff66c"
+  },
+  "lineage_sha256": "5f34d82bcc3ce599b67e65990a121caaa058e1b7830aa8748f43757bf897a075",
+  "max_attempts_per_cell": 3,
+  "max_tokens": 512,
+  "models": {
+    "q4": {
+      "file": "q4.gguf",
+      "provider": "local-llama.cpp",
+      "recipe": "Q4_0",
+      "sha256": "1167ee14e2d9c65ea3df215a36f1333755d34c7e6dea81c0a9beb11b2bee0482"
+    },
+    "q8": {
+      "file": "q8.gguf",
+      "provider": "local-llama.cpp",
+      "recipe": "Q8_0",
+      "sha256": "77f064c1f5a871c958474e19dd9bc82487e170ba1c8fb926f2c07512d1df5bbe"
+    },
+    "reference": {
+      "file": "source.gguf",
+      "provider": "local-llama.cpp",
+      "recipe": "source",
+      "sha256": "e2f46f5b501c2982b2c495a4694cb4e620aabfa2c37ebb23a90ffc8cce93854b"
+    }
+  },
+  "parallel": 1,
+  "protocol_sha256": "e05ee558532e1e96b1dbf5149f6d0632a8ba57c31e8fb55430ec8cfebcd9f476",
+  "ready_for_inference": true,
+  "revision": "ed5c5e3f9f7996f420b0a2ceb358d6a3874f31e0",
+  "run_id": "pilot",
+  "runtime_libraries": {
+    "libggml-base.0.29.0.dylib": "e70a97307235a39ee84d78a7398776dabeb4962952081cdfe1b9244cd691a0ef",
+    "libggml.0.29.0.dylib": "04e4ae10c64579af2fd9f69c36899492af40cacf65dbc66ef0afe768ac3c0a5c",
+    "libllama-common.0.9.0.dylib": "d904ec546b1b06b6a281e1b5844615e081eea44a9e37b86172f47f4258eb4713",
+    "libllama-quantize-impl.dylib": "96993a56d3db5842b5a2663c09b5fd4c0866915981caaab7d9ed61d3218c8408",
+    "libllama-server-impl.dylib": "32475b547b5cf7c0a55b73a40f03ef1e224f99f8970b3ddefcf5280e280417bd",
+    "libllama.0.9.0.dylib": "faceed35a9084aa185a5eeb1faa36e64ea70e07433c81e5245e925dc43ce7ea7",
+    "libmtmd.0.9.0.dylib": "b7e98c261bba03c8ec3e6aaf85cf4ba84e016ee142a1460bec47eef12797e38e"
+  },
+  "seed": 0,
+  "split": "development",
+  "temperature": 0,
+  "transient_http_statuses": [
+    429,
+    502,
+    503,
+    504
+  ]
+}

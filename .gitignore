@@ -4,3 +4,12 @@
 __pycache__/
 *.pyc
 data/raw/
+
+# Local test caches and inference coordination files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+results/**/runner.lock
+results/**/execution.lock

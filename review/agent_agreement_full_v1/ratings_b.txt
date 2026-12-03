@@ -1,0 +1,85 @@
+math_000|V Dinner inflated to 95 gives tip 19 and total 114.|V Omits dinner subtotal.|V Only sum result becomes 109.|V Tablecloth color irrelevant to bill.
+math_002|V False eighth of five triples to 15.|V Drops eighth calculation.|V Changes product result alone to 13.|V Apple color irrelevant to count.
+math_004|V False bronze share 250 gives total 1050.|V Removes silver share calculation.|V Same addends yield claimed 1001.|V Parrot adds no coin information.
+math_005|V False 3000 body words divides to 750.|V Removes subtraction for body length.|V Only quotient becomes 799.|V Essay history unrelated to length.
+math_007|V Undercounts absentees at 40 and obtains 75 passing.|V Omits absentee calculation.|V Same subtraction ends at 72.|V Cafeteria menu irrelevant to finals.
+math_009|V Inflated monthly 32000 annualizes to 384000.|V Removes monthly rent derivation.|V Annual multiplication intact apart from result.|V Wall color irrelevant to revenue.
+math_017|V Tens valued at 80 yield 530 total.|V Removes valuation of fifties.|V Replaces total with 540 only.|V Bill color adds no value information.
+math_019|V False unit profit 45 yields 135 plus 49.|V Drops shirt unit profit.|V Same two profits end at 165.|V City population unrelated to sales arithmetic.
+math_025|V False daily profit 600 yields rounded 166.67.|V Omits net daily profit calculation.|V Same division ends at 201.|V Ride description irrelevant to payback.
+math_027|V Three dozen from 48 gives 24 dollars.|V Omits conversion to dozens.|V Only final cost becomes 27.|V Attire irrelevant to croissant count.
+math_034|V False remainder four plus seven yields eleven.|V Removes second return calculation.|V Same checkout addition ends at 14.|V Library subjects unrelated to count.
+math_036|V False 40 taken gives five packs.|V Omits initial necklace total.|V Changes pack quotient alone to six.|V Celebration tradition irrelevant to packs.
+math_041|V Overprices uncommon cards at six and sums to 32.5.|V Uncommon-card subtotal removed.|V Final sum alone reads 33.|V Game strategy irrelevant to price.
+math_042|V Attributes 25 roses to friends then adds 24.|V Friend contribution removed.|V Same rose addition ends at 34.|V Stage backdrop unrelated to roses.
+math_045|V False average 12 raises four-game sum to 42.|V Drops average used for fourth game.|V Only combined score becomes 38.|V Court color unrelated to score.
+math_046|V Takes twelve per person leaving sixteen.|V Drops each person's quarter calculation.|V Same marble subtraction ends at thirty.|V Colors irrelevant to remaining marbles.
+math_048|V Wrong third-hour 300 doubles twice to 1200.|V Second doubling removed.|V Fifth doubling result alone becomes 1610.|V Jar color irrelevant to growth.
+commonsense_000|V Requires sleep for relaxation and selects E.|V Removes reclining rationale.|V Lying-back selection survives before final E.|V Upholstery patterns unrelated to relaxation action.
+commonsense_001|V Equates military presence with national capital and chooses A.|V Removes link to military base.|V Military-base reasoning survives before A.|V Seat numbering unrelated to location.
+commonsense_002|V Treat's future disappearance falsely predicts sadness.|V Removes enjoyment inference.|V Enjoyment reasoning precedes substituted E.|V Sign lettering irrelevant to reaction.
+commonsense_003|V Infers public exhibition from ornate clock and selects hall.|V Removes domestic-setting to house inference.|V House selection survives before B.|V Carving detail does not resolve location.
+commonsense_004|V Misreads debauchery as chiefly pleasure and infers enjoyment.|V Removes alcohol-to-drunkenness link.|V Drunkenness selection remains before B.|V Invitation paper unrelated to party outcome.
+commonsense_005|V Equates anticipating moves with having won.|V Omits future-moves inference.|V Thinking-ahead reasoning remains before B.|V Board borders irrelevant to anticipation.
+commonsense_006|V Equates users with suppliers and selects school.|V Removes retailer inference.|V Office supply reasoning remains before B.|V Catalogue finish irrelevant to sourcing clipboards.
+commonsense_007|V Equates extended questioning with cooperation and selects B.|V Removes fatigue mechanism.|V Tiredness reasoning survives final B.|V Door numbers unrelated to fatigue.
+commonsense_008|V Treats finishing lips as completing whole body.|V Deletes link from lips to completed face.|V Face identification survives final D.|V Handle material irrelevant to subject.
+commonsense_010|V Claims all machine work frustrates users, supporting A.|V Drops malfunction-to-dislike inference.|V Failure explanation precedes A.|V Serial plates irrelevant to dislike.
+commonsense_011|V Conflates container label with publication title and picks box.|V Drops space occupied by article heading.|V Article selection remains before B.|V Stapling irrelevant to heading size.
+commonsense_012|V Falsely requires corrective lenses for all viewing.|V Removes visual-input to open-eyes link.|V Open eyes reasoning precedes B.|V Ticket number unrelated to vision.
+commonsense_014|V Claims streetside cafes uniquely indicate London.|V Paris association removed.|V Paris still identified before final B.|V Menu fonts irrelevant to destination.
+commonsense_015|V Classifies entertaining musicians as illusionists and picks tricks.|V Removes instrument-to-music reasoning.|V Music identified before final C.|V Merch logo irrelevant to performance.
+commonsense_016|V Equates caffeine consumption with a celebratory binge.|V Drops inference to binge drinking.|V Binge drinking identified before final E.|V Ticket stubs unrelated to indulgence.
+commonsense_017|V Treats watching TV as fulfilling household duty.|V Removes after-dinner chore rationale.|V Dishwashing selected before B.|V Floral plates irrelevant to duty.
+commonsense_018|V Confuses final consequence with objective and selects death.|V Removes success-to-victory reasoning.|V Victory selection precedes D.|V Banner design irrelevant to goal.
+commonsense_019|V Mistakes portability for recreational purpose, selecting picnic.|V Removes link between field provisions and base.|V Base selection survives final B.|V Pouch edges unrelated to location.
+commonsense_021|V Infers compulsory preservation of useless clothes and selects trunk.|V Drops rationale for discarding clothes.|V Trash reasoning precedes E.|V Embroidery irrelevant to disposal.
+commonsense_022|V Uses vehicle size and ignores common ownership to select airplane.|V Drops common ownership inference.|V Car selection precedes final D.|V Registration lettering unrelated to prevalence.
+commonsense_025|V Infers commercial salon solely from dryer use.|V Removes shower and drying location inference.|V Bathroom selection remains before D.|V Packaging logo irrelevant to room.
+commonsense_026|V Confuses travel location and storage site, selecting highway.|V Removes shelter-to-garage link.|V Garage identified before final B.|V Badge position unrelated to parking.
+commonsense_027|V Treats relocation as necessary cold-weather response.|V Drops shared cold sensation inference.|V Cold selected before final D.|V Folded paper maps irrelevant to sensation.
+commonsense_029|V Equates every excavation with building work.|V Removes burial-location inference.|V Cemetery reasoning precedes B.|V Folder tabs irrelevant to digging location.
+commonsense_030|V Treats elevated respiration as sufficient for collapse.|V Drops physiological breathlessness link.|V Shortness of breath selected before C.|V Model label irrelevant to exercise effects.
+commonsense_032|V Generalizes our galaxy to every planetary system.|V Drops encompassing-location inference.|V Universe reasoning precedes D.|V Dust jackets irrelevant to planetary location.
+commonsense_036|V Claims consumption preserves fruit and selects freshness.|V Removes sweetness motive.|V Sweet taste selected before C.|V Sticker numbers unrelated to flavor motive.
+commonsense_037|V Baselessly blames commute and prescribes bus.|V Drops durable-trousers rationale.|V Jeans selected before B.|V Noticeboard frames unrelated to pants.
+commonsense_039|V Confuses characteristic gait with survival requirement.|V Removes water-necessity inference.|V Water reasoning precedes C.|V Door nameplates irrelevant to survival.
+commonsense_040|V Misclassifies North America as a country.|V Drops geographic classification.|V Continent identified before B.|V Atlas binding unrelated to geography classification.
+commonsense_041|V Treats eye drops as direct fatigue treatment.|V Drops localized eye-remedy inference.|V Bloodshot eyes selected before C.|V Alarm display irrelevant to remedy.
+commonsense_042|V Ignores medical specificity via universal office inference.|V Removes medical-document to hospital link.|V Hospital reasoning precedes C.|V Box flaps irrelevant to workplace.
+commonsense_043|V Conflates vinyl purchase with purchase location.|V Removes specialist-retailer identification.|V Store identified before B.|V Sleeve borders irrelevant to retailer.
+commonsense_044|V Mistakes honesty for proficiency and picks competent.|V Drops definition linking absence of pretense to sincerity.|V Sincere selected before D.|V Page-edge tabs irrelevant to meaning.
+commonsense_045|V Mistakes aircraft base for the shelter it contains.|V Removes hangar meaning and spelling rationale.|V Hangar choice precedes D.|V Reflective lettering irrelevant to shelter.
+commonsense_046|V Equates affection with intent to become parents.|V Drops intimate-expression link.|V Make love selected before A.|V Card texture irrelevant to intentions.
+commonsense_047|V Equates linen storage with a cleaning facility.|V Removes water-to-sink inference.|V Sink reasoning precedes B.|V Decorative seams irrelevant to washing location.
+commonsense_048|V Equates recognition with friendship.|V Removes distinction between acquaintance and friend.|V Known person selected before C.|V Index tabs unrelated to Billy's relationship.
+causal_000|V Disregards esters and restricts passage to smell.|V Removes contrast between sulfur and esters.|V Contrast conclusion selected before A.|V Price-card colors irrelevant to flavor.
+causal_001|V Concludes declining savings proves budgeting obsolete.|V Removes synthesis of habits and products.|V Changing models selected before C.|V Brochure folding unrelated to savings trends.
+causal_002|V Reverses implication to subway riders cannot drive.|V Omits direction needed for Lee inference.|V Correct conditional remains before A.|V Sign font irrelevant to implication.
+causal_003|V Restricts dependence to financial aid, rejecting spouse and career involvement.|V Omits economy-dependence rationale.|V Economy-independent view identified before B.|V Photo frames irrelevant to parental involvement.
+causal_004|V Takes warnings about measurement as proof of absolute authority.|V Omits interpretation of lost information and false security.|V Criticism selection precedes A.|V Table shading irrelevant to econometric limitations.
+causal_005|V Mistakes lack of sufficiency for lack of necessity.|V Deletes necessity versus sufficiency distinction.|V Sufficiency claim identified before B.|V Box patterns irrelevant to nutrition.
+causal_006|V Equates corporate image with individual identity performance.|V Removes application to entrepreneurs' dress.|V Entrepreneur example still selected before B.|V Stationery emblem irrelevant to application.
+causal_008|V Denies transformative impact from reused technology and rejects D.|V Omits objection to singling out east as main cause.|V Eastern-transformation claim selected before D.|V Map legend unrelated to entrepreneurship.
+causal_010|V Substitutes army mortality for civilian comparison.|V Drops population vulnerability explanation.|V Civilian demographics identified before A.|V Poster lettering irrelevant to mortality contrast.
+causal_012|V Subsumes natural heritage under culture and chooses A.|V Omits physical-versus-documentary contrast.|V Physical and record still selected before A.|V Shelf numbers irrelevant to program distinction.
+causal_013|V Restricts harm to direct injury and excludes social costs.|V Omits absence of comparative age evidence.|V Age claim identified before A.|V Noticeboard cards irrelevant to argument.
+causal_014|V Restricts leaks to speech to exclude sale of plans.|V Drops requirement for an actual recipient.|V Unheard utterance selected before B.|V Folder tabs irrelevant to disclosure.
+causal_016|V Assumes generic saving difference explains timing of postponement.|V Drops declining purchasing power mechanism.|V Wage-lag explanation precedes A.|V Tag fasteners irrelevant to purchases.
+causal_017|V Promotes possible rejection to certain rejection.|V Removes possibility of nonadmission inference.|V Possible nonadmission selected before A.|V Uniform emblems irrelevant to admission.
+causal_018|V Restricts disorder mechanism to crimes and excludes littering.|V Drops distinction between physical and behavioral spread.|V Tributary example still selected before C.|V Reflective signage unrelated to disorder mechanism.
+causal_019|V Treats deliberate TV imitation as unconscious convergence.|V Removes marriage-versus-imitation application.|V Spouses selected before D.|V Remote buttons irrelevant to convergence.
+causal_021|V Treats piano hobby after work as integrated professional skill.|V Removes science-management integration example.|V Technology executive selected before B.|V Badge lanyards irrelevant to expertise.
+causal_022|V Equates resort sunlight with individual morning exposure.|V Drops student counterexample's relevance to sufficiency.|V Morning-exercise example precedes B.|V Matte prints unrelated to BMI evidence.
+causal_023|V Reduces effects comparison to naming debate modes.|V Removes inference about purpose of contrast.|V Truth-perception option precedes D.|V Speaker ordering irrelevant to beliefs.
+causal_025|V Equates regret with conflicting beliefs and selects exam decision.|V Removes kitchenware attitude-change rationale.|V Kitchenware example precedes C.|V Carton inserts irrelevant to dissonance.
+causal_028|V Turns possible health benefit into prerequisite for youthful beauty.|V Removes repair-to-health summary inference.|V Health-benefit option precedes A.|V Rack labels irrelevant to thesis.
+causal_030|V Infers mass causes strength reduction and calls this necessary.|V Removes chronology needed for later-period comparison.|V Mechanization timing precedes D.|V Notebook covers irrelevant to bone analysis.
+causal_031|V Declares initial background the main point, selecting difficulty.|V Drops problem-to-device inference.|V Device application precedes A.|V Numbered diagrams irrelevant to passage purpose.
+causal_037|V Equates acting on a preference with contradicting it.|V Drops unwanted-compliment application.|V Boss example precedes A.|V Calendar colors irrelevant to discomfort.
+causal_040|V Infers low-quality majority from imperfect citation indicator.|V Drops inference about absent high-quality papers.|V Absent-quality example precedes A.|V Volume-number position unrelated to quality.
+causal_042|V Treats further harm from crowding as refutation of harm.|V Removes labor and rural-development counterargument.|V Benefit argument remains before A.|V Form receipts irrelevant to migration argument.
+causal_044|V Restricts mental accounting to cash and excludes amenities.|V Omits institutional versus individual distinction.|V Union policy precedes D.|V Card serial number irrelevant to budgeting.
+causal_045|V Equates seeking unpaid insurance with causing employer breach.|V Removes deliberate contract-avoidance reasoning.|V Lin's claim precedes B.|V Folder colors unrelated to employee conduct.
+causal_048|V Falsely restricts blacklist subjects to individuals, excluding companies.|V Omits anecdote versus structured list distinction.|V Magazine anecdote precedes A.|V Manual contents irrelevant to credit definition.
+causal_049|V Infers athletic ability from audience size.|V Omits cautious interest inference.|V Youth interest option precedes D.|V Channel-number font irrelevant to viewership.

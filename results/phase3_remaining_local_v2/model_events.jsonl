@@ -1,0 +1,3 @@
+{"model": "llama3.2-3b", "status": "integration_prefix_passed", "prefix_cells": 15, "prefix_responses": 15, "gate_uses_answer_correctness": false}
+{"model": "llama3.1-8b-q8", "status": "integration_prefix_passed", "prefix_cells": 15, "prefix_responses": 15, "gate_uses_answer_correctness": false}
+{"model": "gemma2-9b", "status": "integration_prefix_passed", "prefix_cells": 15, "prefix_responses": 15, "gate_uses_answer_correctness": false}

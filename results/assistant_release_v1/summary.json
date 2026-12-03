@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-17",
+  "candidate_questions": 123,
+  "questions_by_task": {
+    "commonsense": 47,
+    "math": 32,
+    "causal": 44
+  },
+  "excluded_questions": 27,
+  "historical_response_cells_retained": 4305,
+  "historical_response_cells_quarantined": 945,
+  "new_calls_needed_for_retrospective_subset": 0,
+  "question_only_planned_cells": 861,
+  "third_pass_responses_reread": 65,
+  "third_pass_extraction_revisions": 1,
+  "human_validation": false,
+  "model_calls": 0,
+  "seed": 42,
+  "bootstrap_replicates": 5000,
+  "populations": [
+    {
+      "analysis": "historical",
+      "policy": "full_benchmark",
+      "eligible_pairs": 4151,
+      "core_pairs": 3113,
+      "control_pairs": 1038
+    },
+    {
+      "analysis": "assistant_third_pass",
+      "policy": "full_benchmark",
+      "eligible_pairs": 4110,
+      "core_pairs": 3078,
+      "control_pairs": 1032
+    },
+    {
+      "analysis": "assistant_third_pass",
+      "policy": "complete_condition_subset",
+      "eligible_pairs": 3395,
+      "core_pairs": 2543,
+      "control_pairs": 852
+    },
+    {
+      "analysis": "assistant_third_pass",
+      "policy": "subset_boundary_answers_unresolved",
+      "eligible_pairs": 3391,
+      "core_pairs": 2540,
+      "control_pairs": 851
+    }
+  ],
+  "boundary_sensitivity_packets": [
+    "E009",
+    "E040",
+    "E052",
+    "E062",
+    "E064",
+    "E075",
+    "E103",
+    "E150",
+    "E170"
+  ]
+}

@@ -1,0 +1,5792 @@
+{
+  "counts": {
+    "replication/causal": 192,
+    "replication/commonsense": 192,
+    "replication/math": 192,
+    "test/causal": 192,
+    "test/commonsense": 192,
+    "test/math": 192
+  },
+  "reviewed_ledgers": {
+    "review/masked_expansion/choice_candidates.tsv": "c6cc3e4a59fe168d546947c2631d983751fd9ac7c78db86f090c80cce453b092",
+    "review/masked_expansion/commonsense_authored.tsv": "7b2b5cbe8efc8924effc5951175836caa5a3f17439b0127831e4faa54532b4c7",
+    "review/masked_expansion/commonsense_pairs.tsv": "9860542f8a618bbf7d8dff2f73a62bb54f50827445568d996b2020d22207efcd",
+    "review/masked_expansion/everyday.tsv": "9824944631f21271f2974bcc62002e8f99b0a244ffe23d3b4fa0eccffdc1c0e3",
+    "review/masked_expansion/everyday_review.tsv": "2c5731f813983d7fb2c318c354743b2acf174f5627f8f33b184817aaf6cd0ad6",
+    "review/masked_expansion/logic_authored.tsv": "37282d665e2bea451ce9d86179762e06643404ab045a61ea53bef049fbefd60a",
+    "review/masked_expansion/logic_scenarios.tsv": "38f021a854a545f4b38e9988d18fe3c5f36347c2fa3e695c7c5829a393fd70a7",
+    "review/masked_expansion/math_semantic_review.tsv": "4fbe054b829c23965429f63a19e4d8411df167db0c021998f3113c4b6876b1f6",
+    "review/masked_expansion/solver_logic_scenarios.tsv": "3d31598a95d4d571fabbd2b854ce2a86419c1427f0ce31c59fb73ee044d66ec2"
+  },
+  "curation_rules": {
+    "src/followup_curation/solver_logic.py": "ee842d9520bc3d8ed74eb1bf51985493da54a47bae849587c086eefe538b9950"
+  },
+  "duplicate_comparisons": 760896,
+  "nearest_matches": {
+    "auth-c01": {
+      "item": "auth-c01",
+      "against": "math_000",
+      "token_jaccard": 0.12
+    },
+    "auth-c02": {
+      "item": "auth-c02",
+      "against": "auth-c01",
+      "token_jaccard": 0.1875
+    },
+    "auth-c03": {
+      "item": "auth-c03",
+      "against": "auth-c02",
+      "token_jaccard": 0.12121212121212122
+    },
+    "auth-c04": {
+      "item": "auth-c04",
+      "against": "auth-c03",
+      "token_jaccard": 0.1388888888888889
+    },
+    "auth-c05": {
+      "item": "auth-c05",
+      "against": "commonsense_015",
+      "token_jaccard": 0.13043478260869565
+    },
+    "auth-c06": {
+      "item": "auth-c06",
+      "against": "commonsense_007",
+      "token_jaccard": 0.14705882352941177
+    },
+    "auth-c07": {
+      "item": "auth-c07",
+      "against": "auth-c04",
+      "token_jaccard": 0.21212121212121213
+    },
+    "auth-c08": {
+      "item": "auth-c08",
+      "against": "causal_018",
+      "token_jaccard": 0.15517241379310345
+    },
+    "auth-c09": {
+      "item": "auth-c09",
+      "against": "auth-c07",
+      "token_jaccard": 0.15151515151515152
+    },
+    "auth-c10": {
+      "item": "auth-c10",
+      "against": "commonsense_011",
+      "token_jaccard": 0.125
+    },
+    "auth-c100": {
+      "item": "auth-c100",
+      "against": "auth-c09",
+      "token_jaccard": 0.15384615384615385
+    },
+    "auth-c101": {
+      "item": "auth-c101",
+      "against": "auth-c10",
+      "token_jaccard": 0.13513513513513514
+    },
+    "auth-c102": {
+      "item": "auth-c102",
+      "against": "auth-c02",
+      "token_jaccard": 0.17142857142857143
+    },
+    "auth-c103": {
+      "item": "auth-c103",
+      "against": "commonsense_040",
+      "token_jaccard": 0.15384615384615385
+    },
+    "auth-c104": {
+      "item": "auth-c104",
+      "against": "commonsense_040",
+      "token_jaccard": 0.20689655172413793
+    },
+    "auth-c105": {
+      "item": "auth-c105",
+      "against": "commonsense_011",
+      "token_jaccard": 0.17142857142857143
+    },
+    "auth-c106": {
+      "item": "auth-c106",
+      "against": "commonsense_011",
+      "token_jaccard": 0.14705882352941177
+    },
+    "auth-c107": {
+      "item": "auth-c107",
+      "against": "auth-c01",
+      "token_jaccard": 0.17647058823529413
+    },
+    "auth-c108": {
+      "item": "auth-c108",
+      "against": "commonsense_046",
+      "token_jaccard": 0.1724137931034483
+    },
+    "auth-c109": {
+      "item": "auth-c109",
+      "against": "commonsense_011",
+      "token_jaccard": 0.15151515151515152
+    },
+    "auth-c11": {
+      "item": "auth-c11",
+      "against": "auth-c107",
+      "token_jaccard": 0.2
+    },
+    "auth-c110": {
+      "item": "auth-c110",
+      "against": "math_046",
+      "token_jaccard": 0.14
+    },
+    "auth-c111": {
+      "item": "auth-c111",
+      "against": "auth-c02",
+      "token_jaccard": 0.18181818181818182
+    },
+    "auth-c112": {
+      "item": "auth-c112",
+      "against": "commonsense_040",
+      "token_jaccard": 0.2
+    },
+    "auth-c113": {
+      "item": "auth-c113",
+      "against": "commonsense_025",
+      "token_jaccard": 0.18604651162790697
+    },
+    "auth-c114": {
+      "item": "auth-c114",
+      "against": "auth-c01",
+      "token_jaccard": 0.15384615384615385
+    },
+    "auth-c115": {
+      "item": "auth-c115",
+      "against": "auth-c107",
+      "token_jaccard": 0.16216216216216217
+    },
+    "auth-c116": {
+      "item": "auth-c116",
+      "against": "auth-c111",
+      "token_jaccard": 0.1951219512195122
+    },
+    "auth-c117": {
+      "item": "auth-c117",
+      "against": "auth-c09",
+      "token_jaccard": 0.16216216216216217
+    },
+    "auth-c118": {
+      "item": "auth-c118",
+      "against": "auth-c10",
+      "token_jaccard": 0.14285714285714285
+    },
+    "auth-c119": {
+      "item": "auth-c119",
+      "against": "auth-c11",
+      "token_jaccard": 0.18421052631578946
+    },
+    "auth-c12": {
+      "item": "auth-c12",
+      "against": "auth-c01",
+      "token_jaccard": 0.20588235294117646
+    },
+    "auth-c120": {
+      "item": "auth-c120",
+      "against": "commonsense_037",
+      "token_jaccard": 0.1
+    },
+    "auth-c121": {
+      "item": "auth-c121",
+      "against": "auth-c113",
+      "token_jaccard": 0.17391304347826086
+    },
+    "auth-c122": {
+      "item": "auth-c122",
+      "against": "auth-c03",
+      "token_jaccard": 0.13333333333333333
+    },
+    "auth-c123": {
+      "item": "auth-c123",
+      "against": "auth-c110",
+      "token_jaccard": 0.17391304347826086
+    },
+    "auth-c124": {
+      "item": "auth-c124",
+      "against": "auth-c112",
+      "token_jaccard": 0.13513513513513514
+    },
+    "auth-c125": {
+      "item": "auth-c125",
+      "against": "auth-c09",
+      "token_jaccard": 0.18421052631578946
+    },
+    "auth-c126": {
+      "item": "auth-c126",
+      "against": "auth-c04",
+      "token_jaccard": 0.16216216216216217
+    },
+    "auth-c127": {
+      "item": "auth-c127",
+      "against": "commonsense_037",
+      "token_jaccard": 0.1891891891891892
+    },
+    "auth-c128": {
+      "item": "auth-c128",
+      "against": "auth-c126",
+      "token_jaccard": 0.16666666666666666
+    },
+    "auth-c129": {
+      "item": "auth-c129",
+      "against": "auth-c116",
+      "token_jaccard": 0.19047619047619047
+    },
+    "auth-c13": {
+      "item": "auth-c13",
+      "against": "auth-c04",
+      "token_jaccard": 0.18181818181818182
+    },
+    "auth-c130": {
+      "item": "auth-c130",
+      "against": "auth-c03",
+      "token_jaccard": 0.1891891891891892
+    },
+    "auth-c131": {
+      "item": "auth-c131",
+      "against": "auth-c130",
+      "token_jaccard": 0.1951219512195122
+    },
+    "auth-c132": {
+      "item": "auth-c132",
+      "against": "auth-c04",
+      "token_jaccard": 0.1891891891891892
+    },
+    "auth-c133": {
+      "item": "auth-c133",
+      "against": "auth-c121",
+      "token_jaccard": 0.16
+    },
+    "auth-c134": {
+      "item": "auth-c134",
+      "against": "auth-c10",
+      "token_jaccard": 0.16216216216216217
+    },
+    "auth-c135": {
+      "item": "auth-c135",
+      "against": "auth-c07",
+      "token_jaccard": 0.1111111111111111
+    },
+    "auth-c136": {
+      "item": "auth-c136",
+      "against": "auth-c12",
+      "token_jaccard": 0.25
+    },
+    "auth-c137": {
+      "item": "auth-c137",
+      "against": "auth-c100",
+      "token_jaccard": 0.10638297872340426
+    },
+    "auth-c138": {
+      "item": "auth-c138",
+      "against": "auth-c03",
+      "token_jaccard": 0.2
+    },
+    "auth-c139": {
+      "item": "auth-c139",
+      "against": "auth-c04",
+      "token_jaccard": 0.14634146341463414
+    },
+    "auth-c14": {
+      "item": "auth-c14",
+      "against": "auth-c102",
+      "token_jaccard": 0.14285714285714285
+    },
+    "auth-c140": {
+      "item": "auth-c140",
+      "against": "auth-c101",
+      "token_jaccard": 0.17142857142857143
+    },
+    "auth-c141": {
+      "item": "auth-c141",
+      "against": "auth-c126",
+      "token_jaccard": 0.1794871794871795
+    },
+    "auth-c142": {
+      "item": "auth-c142",
+      "against": "auth-c139",
+      "token_jaccard": 0.14634146341463414
+    },
+    "auth-c143": {
+      "item": "auth-c143",
+      "against": "auth-c02",
+      "token_jaccard": 0.15625
+    },
+    "auth-c144": {
+      "item": "auth-c144",
+      "against": "auth-c103",
+      "token_jaccard": 0.14705882352941177
+    },
+    "auth-c145": {
+      "item": "auth-c145",
+      "against": "auth-c01",
+      "token_jaccard": 0.16279069767441862
+    },
+    "auth-c146": {
+      "item": "auth-c146",
+      "against": "auth-c128",
+      "token_jaccard": 0.16666666666666666
+    },
+    "auth-c147": {
+      "item": "auth-c147",
+      "against": "auth-c121",
+      "token_jaccard": 0.1836734693877551
+    },
+    "auth-c148": {
+      "item": "auth-c148",
+      "against": "auth-c112",
+      "token_jaccard": 0.1935483870967742
+    },
+    "auth-c15": {
+      "item": "auth-c15",
+      "against": "auth-c107",
+      "token_jaccard": 0.14285714285714285
+    },
+    "auth-c16": {
+      "item": "auth-c16",
+      "against": "auth-c129",
+      "token_jaccard": 0.1891891891891892
+    },
+    "auth-c17": {
+      "item": "auth-c17",
+      "against": "auth-c01",
+      "token_jaccard": 0.25
+    },
+    "auth-c18": {
+      "item": "auth-c18",
+      "against": "auth-c05",
+      "token_jaccard": 0.2
+    },
+    "auth-c19": {
+      "item": "auth-c19",
+      "against": "auth-c132",
+      "token_jaccard": 0.1891891891891892
+    },
+    "auth-c20": {
+      "item": "auth-c20",
+      "against": "auth-c136",
+      "token_jaccard": 0.225
+    },
+    "auth-c21": {
+      "item": "auth-c21",
+      "against": "auth-c19",
+      "token_jaccard": 0.13953488372093023
+    },
+    "auth-c22": {
+      "item": "auth-c22",
+      "against": "auth-c103",
+      "token_jaccard": 0.2222222222222222
+    },
+    "auth-c23": {
+      "item": "auth-c23",
+      "against": "auth-c22",
+      "token_jaccard": 0.16666666666666666
+    },
+    "auth-c24": {
+      "item": "auth-c24",
+      "against": "commonsense_040",
+      "token_jaccard": 0.1875
+    },
+    "auth-c25": {
+      "item": "auth-c25",
+      "against": "auth-c110",
+      "token_jaccard": 0.1951219512195122
+    },
+    "auth-c26": {
+      "item": "auth-c26",
+      "against": "auth-c16",
+      "token_jaccard": 0.22580645161290322
+    },
+    "auth-c27": {
+      "item": "auth-c27",
+      "against": "auth-c25",
+      "token_jaccard": 0.12121212121212122
+    },
+    "auth-c28": {
+      "item": "auth-c28",
+      "against": "commonsense_026",
+      "token_jaccard": 0.14814814814814814
+    },
+    "auth-c29": {
+      "item": "auth-c29",
+      "against": "auth-c09",
+      "token_jaccard": 0.21052631578947367
+    },
+    "auth-c30": {
+      "item": "auth-c30",
+      "against": "auth-c146",
+      "token_jaccard": 0.21428571428571427
+    },
+    "auth-c31": {
+      "item": "auth-c31",
+      "against": "auth-c144",
+      "token_jaccard": 0.2
+    },
+    "auth-c32": {
+      "item": "auth-c32",
+      "against": "auth-c09",
+      "token_jaccard": 0.2
+    },
+    "auth-c33": {
+      "item": "auth-c33",
+      "against": "auth-c111",
+      "token_jaccard": 0.1891891891891892
+    },
+    "auth-c34": {
+      "item": "auth-c34",
+      "against": "auth-c116",
+      "token_jaccard": 0.17073170731707318
+    },
+    "auth-c35": {
+      "item": "auth-c35",
+      "against": "auth-c23",
+      "token_jaccard": 0.1935483870967742
+    },
+    "auth-c36": {
+      "item": "auth-c36",
+      "against": "auth-c139",
+      "token_jaccard": 0.125
+    },
+    "auth-c37": {
+      "item": "auth-c37",
+      "against": "auth-c129",
+      "token_jaccard": 0.19444444444444445
+    },
+    "auth-c38": {
+      "item": "auth-c38",
+      "against": "auth-c05",
+      "token_jaccard": 0.16666666666666666
+    },
+    "auth-c39": {
+      "item": "auth-c39",
+      "against": "auth-c129",
+      "token_jaccard": 0.16216216216216217
+    },
+    "auth-c40": {
+      "item": "auth-c40",
+      "against": "auth-c105",
+      "token_jaccard": 0.25
+    },
+    "auth-c41": {
+      "item": "auth-c41",
+      "against": "auth-c22",
+      "token_jaccard": 0.18181818181818182
+    },
+    "auth-c42": {
+      "item": "auth-c42",
+      "against": "auth-c16",
+      "token_jaccard": 0.20588235294117646
+    },
+    "auth-c43": {
+      "item": "auth-c43",
+      "against": "auth-c17",
+      "token_jaccard": 0.1875
+    },
+    "auth-c44": {
+      "item": "auth-c44",
+      "against": "auth-c100",
+      "token_jaccard": 0.2857142857142857
+    },
+    "auth-c45": {
+      "item": "auth-c45",
+      "against": "auth-c22",
+      "token_jaccard": 0.25
+    },
+    "auth-c46": {
+      "item": "auth-c46",
+      "against": "auth-c26",
+      "token_jaccard": 0.16129032258064516
+    },
+    "auth-c47": {
+      "item": "auth-c47",
+      "against": "auth-c22",
+      "token_jaccard": 0.1875
+    },
+    "auth-c48": {
+      "item": "auth-c48",
+      "against": "auth-c05",
+      "token_jaccard": 0.15151515151515152
+    },
+    "auth-c49": {
+      "item": "auth-c49",
+      "against": "auth-c133",
+      "token_jaccard": 0.14285714285714285
+    },
+    "auth-c50": {
+      "item": "auth-c50",
+      "against": "auth-c25",
+      "token_jaccard": 0.25806451612903225
+    },
+    "auth-c51": {
+      "item": "auth-c51",
+      "against": "auth-c108",
+      "token_jaccard": 0.16666666666666666
+    },
+    "auth-c52": {
+      "item": "auth-c52",
+      "against": "auth-c17",
+      "token_jaccard": 0.2222222222222222
+    },
+    "auth-c53": {
+      "item": "auth-c53",
+      "against": "auth-c35",
+      "token_jaccard": 0.1875
+    },
+    "auth-c54": {
+      "item": "auth-c54",
+      "against": "auth-c32",
+      "token_jaccard": 0.27586206896551724
+    },
+    "auth-c55": {
+      "item": "auth-c55",
+      "against": "auth-c20",
+      "token_jaccard": 0.2
+    },
+    "auth-c56": {
+      "item": "auth-c56",
+      "against": "auth-c19",
+      "token_jaccard": 0.17142857142857143
+    },
+    "auth-c57": {
+      "item": "auth-c57",
+      "against": "auth-c01",
+      "token_jaccard": 0.21621621621621623
+    },
+    "auth-c58": {
+      "item": "auth-c58",
+      "against": "auth-c104",
+      "token_jaccard": 0.1590909090909091
+    },
+    "auth-c59": {
+      "item": "auth-c59",
+      "against": "auth-c07",
+      "token_jaccard": 0.18181818181818182
+    },
+    "auth-c60": {
+      "item": "auth-c60",
+      "against": "auth-c123",
+      "token_jaccard": 0.18181818181818182
+    },
+    "auth-c61": {
+      "item": "auth-c61",
+      "against": "commonsense_040",
+      "token_jaccard": 0.2
+    },
+    "auth-c62": {
+      "item": "auth-c62",
+      "against": "auth-c109",
+      "token_jaccard": 0.21052631578947367
+    },
+    "auth-c63": {
+      "item": "auth-c63",
+      "against": "auth-c130",
+      "token_jaccard": 0.21052631578947367
+    },
+    "auth-c64": {
+      "item": "auth-c64",
+      "against": "auth-c24",
+      "token_jaccard": 0.18181818181818182
+    },
+    "auth-c65": {
+      "item": "auth-c65",
+      "against": "auth-c51",
+      "token_jaccard": 0.14705882352941177
+    },
+    "auth-c66": {
+      "item": "auth-c66",
+      "against": "auth-c13",
+      "token_jaccard": 0.20689655172413793
+    },
+    "auth-c67": {
+      "item": "auth-c67",
+      "against": "auth-c56",
+      "token_jaccard": 0.21212121212121213
+    },
+    "auth-c68": {
+      "item": "auth-c68",
+      "against": "auth-c141",
+      "token_jaccard": 0.23529411764705882
+    },
+    "auth-c69": {
+      "item": "auth-c69",
+      "against": "auth-c32",
+      "token_jaccard": 0.25
+    },
+    "auth-c70": {
+      "item": "auth-c70",
+      "against": "auth-c129",
+      "token_jaccard": 0.18421052631578946
+    },
+    "auth-c71": {
+      "item": "auth-c71",
+      "against": "auth-c26",
+      "token_jaccard": 0.175
+    },
+    "auth-c72": {
+      "item": "auth-c72",
+      "against": "auth-c130",
+      "token_jaccard": 0.20512820512820512
+    },
+    "auth-c73": {
+      "item": "auth-c73",
+      "against": "auth-c29",
+      "token_jaccard": 0.18604651162790697
+    },
+    "auth-c74": {
+      "item": "auth-c74",
+      "against": "auth-c48",
+      "token_jaccard": 0.16666666666666666
+    },
+    "auth-c75": {
+      "item": "auth-c75",
+      "against": "auth-c19",
+      "token_jaccard": 0.2
+    },
+    "auth-c76": {
+      "item": "auth-c76",
+      "against": "auth-c75",
+      "token_jaccard": 0.23809523809523808
+    },
+    "auth-c77": {
+      "item": "auth-c77",
+      "against": "auth-c69",
+      "token_jaccard": 0.16129032258064516
+    },
+    "auth-c78": {
+      "item": "auth-c78",
+      "against": "auth-c63",
+      "token_jaccard": 0.18181818181818182
+    },
+    "auth-c79": {
+      "item": "auth-c79",
+      "against": "auth-c109",
+      "token_jaccard": 0.17777777777777778
+    },
+    "auth-c80": {
+      "item": "auth-c80",
+      "against": "auth-c30",
+      "token_jaccard": 0.20930232558139536
+    },
+    "auth-c81": {
+      "item": "auth-c81",
+      "against": "auth-c51",
+      "token_jaccard": 0.1891891891891892
+    },
+    "auth-c82": {
+      "item": "auth-c82",
+      "against": "auth-c114",
+      "token_jaccard": 0.21052631578947367
+    },
+    "auth-c83": {
+      "item": "auth-c83",
+      "against": "auth-c80",
+      "token_jaccard": 0.225
+    },
+    "auth-c84": {
+      "item": "auth-c84",
+      "against": "auth-c64",
+      "token_jaccard": 0.18181818181818182
+    },
+    "auth-c85": {
+      "item": "auth-c85",
+      "against": "auth-c31",
+      "token_jaccard": 0.1794871794871795
+    },
+    "auth-c86": {
+      "item": "auth-c86",
+      "against": "auth-c42",
+      "token_jaccard": 0.24242424242424243
+    },
+    "auth-c87": {
+      "item": "auth-c87",
+      "against": "auth-c139",
+      "token_jaccard": 0.13953488372093023
+    },
+    "auth-c88": {
+      "item": "auth-c88",
+      "against": "auth-c05",
+      "token_jaccard": 0.14285714285714285
+    },
+    "auth-c89": {
+      "item": "auth-c89",
+      "against": "auth-c47",
+      "token_jaccard": 0.16216216216216217
+    },
+    "auth-c90": {
+      "item": "auth-c90",
+      "against": "auth-c132",
+      "token_jaccard": 0.24242424242424243
+    },
+    "auth-c91": {
+      "item": "auth-c91",
+      "against": "auth-c90",
+      "token_jaccard": 0.21875
+    },
+    "auth-c92": {
+      "item": "auth-c92",
+      "against": "auth-c01",
+      "token_jaccard": 0.16279069767441862
+    },
+    "auth-c93": {
+      "item": "auth-c93",
+      "against": "auth-c106",
+      "token_jaccard": 0.19047619047619047
+    },
+    "auth-c94": {
+      "item": "auth-c94",
+      "against": "auth-c52",
+      "token_jaccard": 0.18604651162790697
+    },
+    "auth-c95": {
+      "item": "auth-c95",
+      "against": "auth-c116",
+      "token_jaccard": 0.24390243902439024
+    },
+    "auth-c96": {
+      "item": "auth-c96",
+      "against": "auth-c55",
+      "token_jaccard": 0.15789473684210525
+    },
+    "auth-c97": {
+      "item": "auth-c97",
+      "against": "auth-c42",
+      "token_jaccard": 0.24242424242424243
+    },
+    "auth-c98": {
+      "item": "auth-c98",
+      "against": "commonsense_037",
+      "token_jaccard": 0.2
+    },
+    "auth-c99": {
+      "item": "auth-c99",
+      "against": "auth-c32",
+      "token_jaccard": 0.25925925925925924
+    },
+    "auth-l01": {
+      "item": "auth-l01",
+      "against": "auth-c06",
+      "token_jaccard": 0.11764705882352941
+    },
+    "auth-l02": {
+      "item": "auth-l02",
+      "against": "auth-c74",
+      "token_jaccard": 0.15151515151515152
+    },
+    "auth-l03": {
+      "item": "auth-l03",
+      "against": "auth-c84",
+      "token_jaccard": 0.09302325581395349
+    },
+    "auth-l04": {
+      "item": "auth-l04",
+      "against": "auth-c76",
+      "token_jaccard": 0.125
+    },
+    "auth-l05": {
+      "item": "auth-l05",
+      "against": "auth-c83",
+      "token_jaccard": 0.1935483870967742
+    },
+    "auth-l06": {
+      "item": "auth-l06",
+      "against": "auth-c137",
+      "token_jaccard": 0.10638297872340426
+    },
+    "auth-l07": {
+      "item": "auth-l07",
+      "against": "auth-c17",
+      "token_jaccard": 0.13793103448275862
+    },
+    "auth-l08": {
+      "item": "auth-l08",
+      "against": "auth-c78",
+      "token_jaccard": 0.13333333333333333
+    },
+    "auth-l09": {
+      "item": "auth-l09",
+      "against": "auth-c50",
+      "token_jaccard": 0.15
+    },
+    "auth-l10": {
+      "item": "auth-l10",
+      "against": "auth-c67",
+      "token_jaccard": 0.13157894736842105
+    },
+    "auth-l100": {
+      "item": "auth-l100",
+      "against": "auth-c63",
+      "token_jaccard": 0.16666666666666666
+    },
+    "auth-l101": {
+      "item": "auth-l101",
+      "against": "auth-c75",
+      "token_jaccard": 0.14634146341463414
+    },
+    "auth-l102": {
+      "item": "auth-l102",
+      "against": "auth-c133",
+      "token_jaccard": 0.16666666666666666
+    },
+    "auth-l103": {
+      "item": "auth-l103",
+      "against": "commonsense_022",
+      "token_jaccard": 0.19047619047619047
+    },
+    "auth-l104": {
+      "item": "auth-l104",
+      "against": "auth-l02",
+      "token_jaccard": 0.12903225806451613
+    },
+    "auth-l105": {
+      "item": "auth-l105",
+      "against": "auth-c45",
+      "token_jaccard": 0.15789473684210525
+    },
+    "auth-l106": {
+      "item": "auth-l106",
+      "against": "auth-l02",
+      "token_jaccard": 0.15384615384615385
+    },
+    "auth-l107": {
+      "item": "auth-l107",
+      "against": "math_000",
+      "token_jaccard": 0.14285714285714285
+    },
+    "auth-l108": {
+      "item": "auth-l108",
+      "against": "auth-c12",
+      "token_jaccard": 0.15217391304347827
+    },
+    "auth-l109": {
+      "item": "auth-l109",
+      "against": "auth-c131",
+      "token_jaccard": 0.15384615384615385
+    },
+    "auth-l11": {
+      "item": "auth-l11",
+      "against": "auth-l100",
+      "token_jaccard": 0.19230769230769232
+    },
+    "auth-l110": {
+      "item": "auth-l110",
+      "against": "auth-l09",
+      "token_jaccard": 0.14285714285714285
+    },
+    "auth-l111": {
+      "item": "auth-l111",
+      "against": "auth-l11",
+      "token_jaccard": 0.14634146341463414
+    },
+    "auth-l112": {
+      "item": "auth-l112",
+      "against": "commonsense_011",
+      "token_jaccard": 0.15
+    },
+    "auth-l113": {
+      "item": "auth-l113",
+      "against": "auth-l09",
+      "token_jaccard": 0.17073170731707318
+    },
+    "auth-l114": {
+      "item": "auth-l114",
+      "against": "auth-l104",
+      "token_jaccard": 0.14634146341463414
+    },
+    "auth-l115": {
+      "item": "auth-l115",
+      "against": "auth-l09",
+      "token_jaccard": 0.2127659574468085
+    },
+    "auth-l116": {
+      "item": "auth-l116",
+      "against": "auth-l104",
+      "token_jaccard": 0.21621621621621623
+    },
+    "auth-l117": {
+      "item": "auth-l117",
+      "against": "auth-l105",
+      "token_jaccard": 0.17073170731707318
+    },
+    "auth-l118": {
+      "item": "auth-l118",
+      "against": "math_048",
+      "token_jaccard": 0.16216216216216217
+    },
+    "auth-l119": {
+      "item": "auth-l119",
+      "against": "auth-l09",
+      "token_jaccard": 0.1794871794871795
+    },
+    "auth-l12": {
+      "item": "auth-l12",
+      "against": "auth-l112",
+      "token_jaccard": 0.11320754716981132
+    },
+    "auth-l120": {
+      "item": "auth-l120",
+      "against": "auth-l107",
+      "token_jaccard": 0.20930232558139536
+    },
+    "auth-l121": {
+      "item": "auth-l121",
+      "against": "auth-l119",
+      "token_jaccard": 0.17777777777777778
+    },
+    "auth-l122": {
+      "item": "auth-l122",
+      "against": "auth-l116",
+      "token_jaccard": 0.22727272727272727
+    },
+    "auth-l123": {
+      "item": "auth-l123",
+      "against": "auth-l122",
+      "token_jaccard": 0.20454545454545456
+    },
+    "auth-l124": {
+      "item": "auth-l124",
+      "against": "commonsense_015",
+      "token_jaccard": 0.15384615384615385
+    },
+    "auth-l125": {
+      "item": "auth-l125",
+      "against": "auth-l120",
+      "token_jaccard": 0.13636363636363635
+    },
+    "auth-l126": {
+      "item": "auth-l126",
+      "against": "auth-l105",
+      "token_jaccard": 0.14893617021276595
+    },
+    "auth-l127": {
+      "item": "auth-l127",
+      "against": "auth-l104",
+      "token_jaccard": 0.17647058823529413
+    },
+    "auth-l128": {
+      "item": "auth-l128",
+      "against": "auth-c112",
+      "token_jaccard": 0.17857142857142858
+    },
+    "auth-l129": {
+      "item": "auth-l129",
+      "against": "auth-c148",
+      "token_jaccard": 0.20512820512820512
+    },
+    "auth-l13": {
+      "item": "auth-l13",
+      "against": "commonsense_040",
+      "token_jaccard": 0.1724137931034483
+    },
+    "auth-l130": {
+      "item": "auth-l130",
+      "against": "math_000",
+      "token_jaccard": 0.12962962962962962
+    },
+    "auth-l131": {
+      "item": "auth-l131",
+      "against": "auth-l119",
+      "token_jaccard": 0.23529411764705882
+    },
+    "auth-l132": {
+      "item": "auth-l132",
+      "against": "auth-l110",
+      "token_jaccard": 0.1702127659574468
+    },
+    "auth-l133": {
+      "item": "auth-l133",
+      "against": "auth-l127",
+      "token_jaccard": 0.18421052631578946
+    },
+    "auth-l134": {
+      "item": "auth-l134",
+      "against": "auth-c20",
+      "token_jaccard": 0.16279069767441862
+    },
+    "auth-l135": {
+      "item": "auth-l135",
+      "against": "auth-c147",
+      "token_jaccard": 0.1568627450980392
+    },
+    "auth-l136": {
+      "item": "auth-l136",
+      "against": "auth-l108",
+      "token_jaccard": 0.15217391304347827
+    },
+    "auth-l137": {
+      "item": "auth-l137",
+      "against": "auth-l117",
+      "token_jaccard": 0.2972972972972973
+    },
+    "auth-l138": {
+      "item": "auth-l138",
+      "against": "commonsense_046",
+      "token_jaccard": 0.1724137931034483
+    },
+    "auth-l139": {
+      "item": "auth-l139",
+      "against": "auth-l116",
+      "token_jaccard": 0.16326530612244897
+    },
+    "auth-l14": {
+      "item": "auth-l14",
+      "against": "auth-l119",
+      "token_jaccard": 0.175
+    },
+    "auth-l140": {
+      "item": "auth-l140",
+      "against": "math_045",
+      "token_jaccard": 0.17647058823529413
+    },
+    "auth-l141": {
+      "item": "auth-l141",
+      "against": "auth-l09",
+      "token_jaccard": 0.1956521739130435
+    },
+    "auth-l142": {
+      "item": "auth-l142",
+      "against": "auth-l122",
+      "token_jaccard": 0.19047619047619047
+    },
+    "auth-l143": {
+      "item": "auth-l143",
+      "against": "auth-l133",
+      "token_jaccard": 0.11627906976744186
+    },
+    "auth-l144": {
+      "item": "auth-l144",
+      "against": "auth-l09",
+      "token_jaccard": 0.1702127659574468
+    },
+    "auth-l145": {
+      "item": "auth-l145",
+      "against": "auth-l108",
+      "token_jaccard": 0.15384615384615385
+    },
+    "auth-l146": {
+      "item": "auth-l146",
+      "against": "auth-l120",
+      "token_jaccard": 0.19607843137254902
+    },
+    "auth-l147": {
+      "item": "auth-l147",
+      "against": "auth-c63",
+      "token_jaccard": 0.175
+    },
+    "auth-l148": {
+      "item": "auth-l148",
+      "against": "auth-l11",
+      "token_jaccard": 0.14705882352941177
+    },
+    "auth-l149": {
+      "item": "auth-l149",
+      "against": "auth-l132",
+      "token_jaccard": 0.1951219512195122
+    },
+    "auth-l15": {
+      "item": "auth-l15",
+      "against": "auth-l127",
+      "token_jaccard": 0.22580645161290322
+    },
+    "auth-l150": {
+      "item": "auth-l150",
+      "against": "auth-l127",
+      "token_jaccard": 0.13513513513513514
+    },
+    "auth-l151": {
+      "item": "auth-l151",
+      "against": "auth-l148",
+      "token_jaccard": 0.1794871794871795
+    },
+    "auth-l152": {
+      "item": "auth-l152",
+      "against": "auth-l113",
+      "token_jaccard": 0.1951219512195122
+    },
+    "auth-l153": {
+      "item": "auth-l153",
+      "against": "auth-l147",
+      "token_jaccard": 0.15384615384615385
+    },
+    "auth-l154": {
+      "item": "auth-l154",
+      "against": "auth-l127",
+      "token_jaccard": 0.2
+    },
+    "auth-l155": {
+      "item": "auth-l155",
+      "against": "auth-l15",
+      "token_jaccard": 0.1875
+    },
+    "auth-l156": {
+      "item": "auth-l156",
+      "against": "auth-l153",
+      "token_jaccard": 0.20512820512820512
+    },
+    "auth-l157": {
+      "item": "auth-l157",
+      "against": "auth-l149",
+      "token_jaccard": 0.21951219512195122
+    },
+    "auth-l158": {
+      "item": "auth-l158",
+      "against": "auth-c97",
+      "token_jaccard": 0.16216216216216217
+    },
+    "auth-l159": {
+      "item": "auth-l159",
+      "against": "auth-l124",
+      "token_jaccard": 0.13953488372093023
+    },
+    "auth-l16": {
+      "item": "auth-l16",
+      "against": "math_048",
+      "token_jaccard": 0.25
+    },
+    "auth-l160": {
+      "item": "auth-l160",
+      "against": "auth-l122",
+      "token_jaccard": 0.17777777777777778
+    },
+    "auth-l161": {
+      "item": "auth-l161",
+      "against": "auth-l14",
+      "token_jaccard": 0.15
+    },
+    "auth-l162": {
+      "item": "auth-l162",
+      "against": "auth-l139",
+      "token_jaccard": 0.16071428571428573
+    },
+    "auth-l163": {
+      "item": "auth-l163",
+      "against": "auth-c104",
+      "token_jaccard": 0.1794871794871795
+    },
+    "auth-l164": {
+      "item": "auth-l164",
+      "against": "auth-l147",
+      "token_jaccard": 0.16279069767441862
+    },
+    "auth-l165": {
+      "item": "auth-l165",
+      "against": "auth-l122",
+      "token_jaccard": 0.2
+    },
+    "auth-l166": {
+      "item": "auth-l166",
+      "against": "auth-l123",
+      "token_jaccard": 0.20930232558139536
+    },
+    "auth-l167": {
+      "item": "auth-l167",
+      "against": "auth-l122",
+      "token_jaccard": 0.17391304347826086
+    },
+    "auth-l168": {
+      "item": "auth-l168",
+      "against": "auth-l156",
+      "token_jaccard": 0.16326530612244897
+    },
+    "auth-l169": {
+      "item": "auth-l169",
+      "against": "auth-l140",
+      "token_jaccard": 0.16666666666666666
+    },
+    "auth-l17": {
+      "item": "auth-l17",
+      "against": "auth-l102",
+      "token_jaccard": 0.16279069767441862
+    },
+    "auth-l170": {
+      "item": "auth-l170",
+      "against": "auth-c94",
+      "token_jaccard": 0.17777777777777778
+    },
+    "auth-l171": {
+      "item": "auth-l171",
+      "against": "auth-l106",
+      "token_jaccard": 0.16363636363636364
+    },
+    "auth-l172": {
+      "item": "auth-l172",
+      "against": "math_048",
+      "token_jaccard": 0.16666666666666666
+    },
+    "auth-l173": {
+      "item": "auth-l173",
+      "against": "auth-l120",
+      "token_jaccard": 0.2
+    },
+    "auth-l174": {
+      "item": "auth-l174",
+      "against": "auth-l131",
+      "token_jaccard": 0.21428571428571427
+    },
+    "auth-l175": {
+      "item": "auth-l175",
+      "against": "auth-c76",
+      "token_jaccard": 0.21951219512195122
+    },
+    "auth-l176": {
+      "item": "auth-l176",
+      "against": "auth-l129",
+      "token_jaccard": 0.18181818181818182
+    },
+    "auth-l177": {
+      "item": "auth-l177",
+      "against": "auth-l142",
+      "token_jaccard": 0.1794871794871795
+    },
+    "auth-l178": {
+      "item": "auth-l178",
+      "against": "auth-c02",
+      "token_jaccard": 0.23076923076923078
+    },
+    "auth-l179": {
+      "item": "auth-l179",
+      "against": "auth-l05",
+      "token_jaccard": 0.2
+    },
+    "auth-l18": {
+      "item": "auth-l18",
+      "against": "auth-l123",
+      "token_jaccard": 0.15384615384615385
+    },
+    "auth-l180": {
+      "item": "auth-l180",
+      "against": "auth-l140",
+      "token_jaccard": 0.21428571428571427
+    },
+    "auth-l181": {
+      "item": "auth-l181",
+      "against": "commonsense_015",
+      "token_jaccard": 0.20833333333333334
+    },
+    "auth-l182": {
+      "item": "auth-l182",
+      "against": "auth-l09",
+      "token_jaccard": 0.18181818181818182
+    },
+    "auth-l183": {
+      "item": "auth-l183",
+      "against": "auth-l117",
+      "token_jaccard": 0.17073170731707318
+    },
+    "auth-l184": {
+      "item": "auth-l184",
+      "against": "auth-l100",
+      "token_jaccard": 0.1875
+    },
+    "auth-l185": {
+      "item": "auth-l185",
+      "against": "auth-c76",
+      "token_jaccard": 0.19444444444444445
+    },
+    "auth-l186": {
+      "item": "auth-l186",
+      "against": "auth-l104",
+      "token_jaccard": 0.1891891891891892
+    },
+    "auth-l187": {
+      "item": "auth-l187",
+      "against": "auth-l178",
+      "token_jaccard": 0.21875
+    },
+    "auth-l188": {
+      "item": "auth-l188",
+      "against": "auth-l178",
+      "token_jaccard": 0.20689655172413793
+    },
+    "auth-l189": {
+      "item": "auth-l189",
+      "against": "math_034",
+      "token_jaccard": 0.18518518518518517
+    },
+    "auth-l19": {
+      "item": "auth-l19",
+      "against": "auth-l185",
+      "token_jaccard": 0.19444444444444445
+    },
+    "auth-l190": {
+      "item": "auth-l190",
+      "against": "commonsense_040",
+      "token_jaccard": 0.21428571428571427
+    },
+    "auth-l191": {
+      "item": "auth-l191",
+      "against": "auth-l165",
+      "token_jaccard": 0.21052631578947367
+    },
+    "auth-l192": {
+      "item": "auth-l192",
+      "against": "auth-l164",
+      "token_jaccard": 0.15384615384615385
+    },
+    "auth-l193": {
+      "item": "auth-l193",
+      "against": "auth-l191",
+      "token_jaccard": 0.2
+    },
+    "auth-l194": {
+      "item": "auth-l194",
+      "against": "auth-l178",
+      "token_jaccard": 0.21428571428571427
+    },
+    "auth-l195": {
+      "item": "auth-l195",
+      "against": "auth-l102",
+      "token_jaccard": 0.22727272727272727
+    },
+    "auth-l196": {
+      "item": "auth-l196",
+      "against": "auth-l16",
+      "token_jaccard": 0.2222222222222222
+    },
+    "auth-l197": {
+      "item": "auth-l197",
+      "against": "auth-l192",
+      "token_jaccard": 0.24324324324324326
+    },
+    "auth-l198": {
+      "item": "auth-l198",
+      "against": "auth-l152",
+      "token_jaccard": 0.19047619047619047
+    },
+    "auth-l199": {
+      "item": "auth-l199",
+      "against": "auth-l123",
+      "token_jaccard": 0.23076923076923078
+    },
+    "auth-l20": {
+      "item": "auth-l20",
+      "against": "auth-c19",
+      "token_jaccard": 0.20588235294117646
+    },
+    "auth-l200": {
+      "item": "auth-l200",
+      "against": "auth-l148",
+      "token_jaccard": 0.20512820512820512
+    },
+    "auth-l201": {
+      "item": "auth-l201",
+      "against": "auth-l155",
+      "token_jaccard": 0.18181818181818182
+    },
+    "auth-l202": {
+      "item": "auth-l202",
+      "against": "auth-l184",
+      "token_jaccard": 0.16216216216216217
+    },
+    "auth-l203": {
+      "item": "auth-l203",
+      "against": "auth-l169",
+      "token_jaccard": 0.18181818181818182
+    },
+    "auth-l204": {
+      "item": "auth-l204",
+      "against": "auth-l157",
+      "token_jaccard": 0.125
+    },
+    "auth-l205": {
+      "item": "auth-l205",
+      "against": "auth-l119",
+      "token_jaccard": 0.1875
+    },
+    "auth-l206": {
+      "item": "auth-l206",
+      "against": "auth-l05",
+      "token_jaccard": 0.26666666666666666
+    },
+    "auth-l207": {
+      "item": "auth-l207",
+      "against": "auth-l150",
+      "token_jaccard": 0.21621621621621623
+    },
+    "auth-l208": {
+      "item": "auth-l208",
+      "against": "auth-l187",
+      "token_jaccard": 0.28205128205128205
+    },
+    "auth-l209": {
+      "item": "auth-l209",
+      "against": "auth-l19",
+      "token_jaccard": 0.2
+    },
+    "auth-l21": {
+      "item": "auth-l21",
+      "against": "auth-c74",
+      "token_jaccard": 0.18421052631578946
+    },
+    "auth-l210": {
+      "item": "auth-l210",
+      "against": "auth-l165",
+      "token_jaccard": 0.2647058823529412
+    },
+    "auth-l211": {
+      "item": "auth-l211",
+      "against": "auth-l175",
+      "token_jaccard": 0.2
+    },
+    "auth-l212": {
+      "item": "auth-l212",
+      "against": "auth-l176",
+      "token_jaccard": 0.225
+    },
+    "auth-l213": {
+      "item": "auth-l213",
+      "against": "auth-l157",
+      "token_jaccard": 0.1956521739130435
+    },
+    "auth-l214": {
+      "item": "auth-l214",
+      "against": "auth-l110",
+      "token_jaccard": 0.24444444444444444
+    },
+    "auth-l215": {
+      "item": "auth-l215",
+      "against": "causal_018",
+      "token_jaccard": 0.1724137931034483
+    },
+    "auth-l22": {
+      "item": "auth-l22",
+      "against": "auth-c40",
+      "token_jaccard": 0.18421052631578946
+    },
+    "auth-l23": {
+      "item": "auth-l23",
+      "against": "auth-l204",
+      "token_jaccard": 0.18604651162790697
+    },
+    "auth-l24": {
+      "item": "auth-l24",
+      "against": "auth-c123",
+      "token_jaccard": 0.13636363636363635
+    },
+    "auth-l25": {
+      "item": "auth-l25",
+      "against": "auth-l123",
+      "token_jaccard": 0.30303030303030304
+    },
+    "auth-l26": {
+      "item": "auth-l26",
+      "against": "auth-l178",
+      "token_jaccard": 0.2
+    },
+    "auth-l27": {
+      "item": "auth-l27",
+      "against": "auth-l127",
+      "token_jaccard": 0.17073170731707318
+    },
+    "auth-l28": {
+      "item": "auth-l28",
+      "against": "auth-l134",
+      "token_jaccard": 0.20454545454545456
+    },
+    "auth-l29": {
+      "item": "auth-l29",
+      "against": "causal_018",
+      "token_jaccard": 0.1724137931034483
+    },
+    "auth-l30": {
+      "item": "auth-l30",
+      "against": "auth-l160",
+      "token_jaccard": 0.2619047619047619
+    },
+    "auth-l31": {
+      "item": "auth-l31",
+      "against": "auth-l123",
+      "token_jaccard": 0.19047619047619047
+    },
+    "auth-l32": {
+      "item": "auth-l32",
+      "against": "math_048",
+      "token_jaccard": 0.1891891891891892
+    },
+    "auth-l33": {
+      "item": "auth-l33",
+      "against": "commonsense_007",
+      "token_jaccard": 0.1724137931034483
+    },
+    "auth-l34": {
+      "item": "auth-l34",
+      "against": "auth-l185",
+      "token_jaccard": 0.25
+    },
+    "auth-l35": {
+      "item": "auth-l35",
+      "against": "auth-c45",
+      "token_jaccard": 0.2
+    },
+    "auth-l36": {
+      "item": "auth-l36",
+      "against": "auth-l202",
+      "token_jaccard": 0.21212121212121213
+    },
+    "auth-l37": {
+      "item": "auth-l37",
+      "against": "auth-l182",
+      "token_jaccard": 0.16666666666666666
+    },
+    "auth-l38": {
+      "item": "auth-l38",
+      "against": "auth-l123",
+      "token_jaccard": 0.2564102564102564
+    },
+    "auth-l39": {
+      "item": "auth-l39",
+      "against": "auth-l26",
+      "token_jaccard": 0.225
+    },
+    "auth-l40": {
+      "item": "auth-l40",
+      "against": "auth-l117",
+      "token_jaccard": 0.16666666666666666
+    },
+    "auth-l41": {
+      "item": "auth-l41",
+      "against": "auth-l119",
+      "token_jaccard": 0.3225806451612903
+    },
+    "auth-l42": {
+      "item": "auth-l42",
+      "against": "auth-l18",
+      "token_jaccard": 0.14705882352941177
+    },
+    "auth-l43": {
+      "item": "auth-l43",
+      "against": "commonsense_040",
+      "token_jaccard": 0.15384615384615385
+    },
+    "auth-l44": {
+      "item": "auth-l44",
+      "against": "auth-l25",
+      "token_jaccard": 0.2903225806451613
+    },
+    "auth-l45": {
+      "item": "auth-l45",
+      "against": "auth-l108",
+      "token_jaccard": 0.18181818181818182
+    },
+    "auth-l46": {
+      "item": "auth-l46",
+      "against": "auth-l165",
+      "token_jaccard": 0.26666666666666666
+    },
+    "auth-l47": {
+      "item": "auth-l47",
+      "against": "auth-l20",
+      "token_jaccard": 0.17142857142857143
+    },
+    "auth-l48": {
+      "item": "auth-l48",
+      "against": "auth-l195",
+      "token_jaccard": 0.19047619047619047
+    },
+    "auth-l49": {
+      "item": "auth-l49",
+      "against": "auth-l104",
+      "token_jaccard": 0.21212121212121213
+    },
+    "auth-l50": {
+      "item": "auth-l50",
+      "against": "auth-l26",
+      "token_jaccard": 0.20588235294117646
+    },
+    "auth-l51": {
+      "item": "auth-l51",
+      "against": "auth-l191",
+      "token_jaccard": 0.2
+    },
+    "auth-l52": {
+      "item": "auth-l52",
+      "against": "auth-l148",
+      "token_jaccard": 0.21052631578947367
+    },
+    "auth-l53": {
+      "item": "auth-l53",
+      "against": "causal_045",
+      "token_jaccard": 0.16666666666666666
+    },
+    "auth-l54": {
+      "item": "auth-l54",
+      "against": "auth-l137",
+      "token_jaccard": 0.21875
+    },
+    "auth-l55": {
+      "item": "auth-l55",
+      "against": "auth-l122",
+      "token_jaccard": 0.2702702702702703
+    },
+    "auth-l56": {
+      "item": "auth-l56",
+      "against": "auth-l163",
+      "token_jaccard": 0.20512820512820512
+    },
+    "auth-l57": {
+      "item": "auth-l57",
+      "against": "auth-l48",
+      "token_jaccard": 0.19444444444444445
+    },
+    "auth-l58": {
+      "item": "auth-l58",
+      "against": "auth-l54",
+      "token_jaccard": 0.15625
+    },
+    "auth-l59": {
+      "item": "auth-l59",
+      "against": "auth-l148",
+      "token_jaccard": 0.1891891891891892
+    },
+    "auth-l60": {
+      "item": "auth-l60",
+      "against": "commonsense_011",
+      "token_jaccard": 0.21428571428571427
+    },
+    "auth-l61": {
+      "item": "auth-l61",
+      "against": "auth-l165",
+      "token_jaccard": 0.2564102564102564
+    },
+    "auth-l62": {
+      "item": "auth-l62",
+      "against": "auth-l131",
+      "token_jaccard": 0.17073170731707318
+    },
+    "auth-l63": {
+      "item": "auth-l63",
+      "against": "auth-l113",
+      "token_jaccard": 0.25
+    },
+    "auth-l64": {
+      "item": "auth-l64",
+      "against": "auth-l119",
+      "token_jaccard": 0.1891891891891892
+    },
+    "auth-l65": {
+      "item": "auth-l65",
+      "against": "auth-c130",
+      "token_jaccard": 0.19148936170212766
+    },
+    "auth-l66": {
+      "item": "auth-l66",
+      "against": "auth-l117",
+      "token_jaccard": 0.175
+    },
+    "auth-l67": {
+      "item": "auth-l67",
+      "against": "auth-c90",
+      "token_jaccard": 0.18518518518518517
+    },
+    "auth-l68": {
+      "item": "auth-l68",
+      "against": "auth-l182",
+      "token_jaccard": 0.2
+    },
+    "auth-l69": {
+      "item": "auth-l69",
+      "against": "auth-l38",
+      "token_jaccard": 0.21951219512195122
+    },
+    "auth-l70": {
+      "item": "auth-l70",
+      "against": "auth-l55",
+      "token_jaccard": 0.2647058823529412
+    },
+    "auth-l71": {
+      "item": "auth-l71",
+      "against": "auth-l137",
+      "token_jaccard": 0.23684210526315788
+    },
+    "auth-l72": {
+      "item": "auth-l72",
+      "against": "auth-l07",
+      "token_jaccard": 0.18518518518518517
+    },
+    "auth-l73": {
+      "item": "auth-l73",
+      "against": "auth-l55",
+      "token_jaccard": 0.2
+    },
+    "auth-l74": {
+      "item": "auth-l74",
+      "against": "auth-l132",
+      "token_jaccard": 0.21052631578947367
+    },
+    "auth-l75": {
+      "item": "auth-l75",
+      "against": "auth-l46",
+      "token_jaccard": 0.1935483870967742
+    },
+    "auth-l76": {
+      "item": "auth-l76",
+      "against": "auth-l181",
+      "token_jaccard": 0.16666666666666666
+    },
+    "auth-l77": {
+      "item": "auth-l77",
+      "against": "auth-l202",
+      "token_jaccard": 0.15384615384615385
+    },
+    "auth-l78": {
+      "item": "auth-l78",
+      "against": "auth-l145",
+      "token_jaccard": 0.2564102564102564
+    },
+    "auth-l79": {
+      "item": "auth-l79",
+      "against": "auth-l14",
+      "token_jaccard": 0.18604651162790697
+    },
+    "auth-l80": {
+      "item": "auth-l80",
+      "against": "auth-l38",
+      "token_jaccard": 0.15
+    },
+    "auth-l81": {
+      "item": "auth-l81",
+      "against": "auth-l140",
+      "token_jaccard": 0.2222222222222222
+    },
+    "auth-l82": {
+      "item": "auth-l82",
+      "against": "math_000",
+      "token_jaccard": 0.17647058823529413
+    },
+    "auth-l83": {
+      "item": "auth-l83",
+      "against": "auth-l104",
+      "token_jaccard": 0.18421052631578946
+    },
+    "auth-l84": {
+      "item": "auth-l84",
+      "against": "auth-l105",
+      "token_jaccard": 0.25
+    },
+    "auth-l85": {
+      "item": "auth-l85",
+      "against": "auth-l15",
+      "token_jaccard": 0.3103448275862069
+    },
+    "auth-l86": {
+      "item": "auth-l86",
+      "against": "auth-l49",
+      "token_jaccard": 0.15384615384615385
+    },
+    "auth-l87": {
+      "item": "auth-l87",
+      "against": "auth-l206",
+      "token_jaccard": 0.17647058823529413
+    },
+    "auth-l88": {
+      "item": "auth-l88",
+      "against": "auth-l14",
+      "token_jaccard": 0.29545454545454547
+    },
+    "auth-l89": {
+      "item": "auth-l89",
+      "against": "auth-l127",
+      "token_jaccard": 0.21052631578947367
+    },
+    "auth-l90": {
+      "item": "auth-l90",
+      "against": "auth-l157",
+      "token_jaccard": 0.18181818181818182
+    },
+    "auth-l91": {
+      "item": "auth-l91",
+      "against": "auth-l115",
+      "token_jaccard": 0.21428571428571427
+    },
+    "auth-l92": {
+      "item": "auth-l92",
+      "against": "auth-l188",
+      "token_jaccard": 0.2571428571428571
+    },
+    "auth-l93": {
+      "item": "auth-l93",
+      "against": "auth-l81",
+      "token_jaccard": 0.16326530612244897
+    },
+    "auth-l94": {
+      "item": "auth-l94",
+      "against": "auth-c58",
+      "token_jaccard": 0.17307692307692307
+    },
+    "auth-l95": {
+      "item": "auth-l95",
+      "against": "auth-l36",
+      "token_jaccard": 0.21621621621621623
+    },
+    "auth-l96": {
+      "item": "auth-l96",
+      "against": "auth-l21",
+      "token_jaccard": 0.21621621621621623
+    },
+    "auth-l97": {
+      "item": "auth-l97",
+      "against": "auth-l10",
+      "token_jaccard": 0.2647058823529412
+    },
+    "auth-l98": {
+      "item": "auth-l98",
+      "against": "auth-l61",
+      "token_jaccard": 0.25
+    },
+    "auth-l99": {
+      "item": "auth-l99",
+      "against": "auth-l82",
+      "token_jaccard": 0.20512820512820512
+    },
+    "cs-p001": {
+      "item": "cs-p001",
+      "against": "auth-c148",
+      "token_jaccard": 0.18421052631578946
+    },
+    "cs-p002": {
+      "item": "cs-p002",
+      "against": "auth-c144",
+      "token_jaccard": 0.17142857142857143
+    },
+    "cs-p003": {
+      "item": "cs-p003",
+      "against": "auth-c19",
+      "token_jaccard": 0.1794871794871795
+    },
+    "cs-p004": {
+      "item": "cs-p004",
+      "against": "auth-c122",
+      "token_jaccard": 0.17391304347826086
+    },
+    "cs-p005": {
+      "item": "cs-p005",
+      "against": "auth-c105",
+      "token_jaccard": 0.1836734693877551
+    },
+    "cs-p006": {
+      "item": "cs-p006",
+      "against": "auth-c68",
+      "token_jaccard": 0.21428571428571427
+    },
+    "cs-p007": {
+      "item": "cs-p007",
+      "against": "auth-c46",
+      "token_jaccard": 0.14285714285714285
+    },
+    "cs-p008": {
+      "item": "cs-p008",
+      "against": "auth-c26",
+      "token_jaccard": 0.22580645161290322
+    },
+    "cs-p009": {
+      "item": "cs-p009",
+      "against": "auth-c32",
+      "token_jaccard": 0.21212121212121213
+    },
+    "cs-p010": {
+      "item": "cs-p010",
+      "against": "auth-c25",
+      "token_jaccard": 0.24242424242424243
+    },
+    "cs-p011": {
+      "item": "cs-p011",
+      "against": "auth-c52",
+      "token_jaccard": 0.15384615384615385
+    },
+    "cs-p012": {
+      "item": "cs-p012",
+      "against": "cs-p009",
+      "token_jaccard": 0.2
+    },
+    "cs-p013": {
+      "item": "cs-p013",
+      "against": "auth-c12",
+      "token_jaccard": 0.2
+    },
+    "cs-p014": {
+      "item": "cs-p014",
+      "against": "auth-c95",
+      "token_jaccard": 0.21052631578947367
+    },
+    "cs-p015": {
+      "item": "cs-p015",
+      "against": "auth-c12",
+      "token_jaccard": 0.16666666666666666
+    },
+    "cs-p016": {
+      "item": "cs-p016",
+      "against": "cs-p010",
+      "token_jaccard": 0.17142857142857143
+    },
+    "cs-p017": {
+      "item": "cs-p017",
+      "against": "auth-c113",
+      "token_jaccard": 0.23684210526315788
+    },
+    "cs-p018": {
+      "item": "cs-p018",
+      "against": "auth-c87",
+      "token_jaccard": 0.1951219512195122
+    },
+    "cs-p019": {
+      "item": "cs-p019",
+      "against": "auth-c139",
+      "token_jaccard": 0.19047619047619047
+    },
+    "cs-p020": {
+      "item": "cs-p020",
+      "against": "auth-c144",
+      "token_jaccard": 0.1590909090909091
+    },
+    "cs-p021": {
+      "item": "cs-p021",
+      "against": "auth-c139",
+      "token_jaccard": 0.15384615384615385
+    },
+    "cs-p022": {
+      "item": "cs-p022",
+      "against": "auth-l212",
+      "token_jaccard": 0.2
+    },
+    "cs-p023": {
+      "item": "cs-p023",
+      "against": "auth-c130",
+      "token_jaccard": 0.175
+    },
+    "cs-p024": {
+      "item": "cs-p024",
+      "against": "auth-c147",
+      "token_jaccard": 0.2222222222222222
+    },
+    "cs-p025": {
+      "item": "cs-p025",
+      "against": "auth-c06",
+      "token_jaccard": 0.15789473684210525
+    },
+    "cs-p026": {
+      "item": "cs-p026",
+      "against": "auth-c126",
+      "token_jaccard": 0.19444444444444445
+    },
+    "cs-p027": {
+      "item": "cs-p027",
+      "against": "auth-c13",
+      "token_jaccard": 0.23333333333333334
+    },
+    "cs-p028": {
+      "item": "cs-p028",
+      "against": "auth-c100",
+      "token_jaccard": 0.225
+    },
+    "cs-p029": {
+      "item": "cs-p029",
+      "against": "auth-c67",
+      "token_jaccard": 0.1891891891891892
+    },
+    "cs-p030": {
+      "item": "cs-p030",
+      "against": "auth-c67",
+      "token_jaccard": 0.13513513513513514
+    },
+    "cs-p031": {
+      "item": "cs-p031",
+      "against": "auth-c40",
+      "token_jaccard": 0.1702127659574468
+    },
+    "cs-p032": {
+      "item": "cs-p032",
+      "against": "auth-c57",
+      "token_jaccard": 0.18181818181818182
+    },
+    "cs-p033": {
+      "item": "cs-p033",
+      "against": "auth-c95",
+      "token_jaccard": 0.18604651162790697
+    },
+    "cs-p034": {
+      "item": "cs-p034",
+      "against": "auth-c131",
+      "token_jaccard": 0.15384615384615385
+    },
+    "cs-p035": {
+      "item": "cs-p035",
+      "against": "auth-c125",
+      "token_jaccard": 0.1951219512195122
+    },
+    "cs-p036": {
+      "item": "cs-p036",
+      "against": "auth-c32",
+      "token_jaccard": 0.22580645161290322
+    },
+    "cs-p037": {
+      "item": "cs-p037",
+      "against": "cs-p017",
+      "token_jaccard": 0.19444444444444445
+    },
+    "cs-p038": {
+      "item": "cs-p038",
+      "against": "auth-c11",
+      "token_jaccard": 0.16666666666666666
+    },
+    "cs-p039": {
+      "item": "cs-p039",
+      "against": "auth-l212",
+      "token_jaccard": 0.17391304347826086
+    },
+    "cs-p040": {
+      "item": "cs-p040",
+      "against": "auth-l178",
+      "token_jaccard": 0.1935483870967742
+    },
+    "cs-p041": {
+      "item": "cs-p041",
+      "against": "auth-c144",
+      "token_jaccard": 0.15151515151515152
+    },
+    "cs-p042": {
+      "item": "cs-p042",
+      "against": "commonsense_007",
+      "token_jaccard": 0.20588235294117646
+    },
+    "cs-p043": {
+      "item": "cs-p043",
+      "against": "auth-c09",
+      "token_jaccard": 0.25
+    },
+    "cs-p044": {
+      "item": "cs-p044",
+      "against": "auth-c125",
+      "token_jaccard": 0.2222222222222222
+    },
+    "cs-p045": {
+      "item": "cs-p045",
+      "against": "auth-c123",
+      "token_jaccard": 0.2222222222222222
+    },
+    "cs-p046": {
+      "item": "cs-p046",
+      "against": "auth-c31",
+      "token_jaccard": 0.19444444444444445
+    },
+    "cs-p047": {
+      "item": "cs-p047",
+      "against": "auth-c22",
+      "token_jaccard": 0.18181818181818182
+    },
+    "cs-p048": {
+      "item": "cs-p048",
+      "against": "auth-c111",
+      "token_jaccard": 0.2222222222222222
+    },
+    "cs-p049": {
+      "item": "cs-p049",
+      "against": "auth-c78",
+      "token_jaccard": 0.17142857142857143
+    },
+    "cs-p050": {
+      "item": "cs-p050",
+      "against": "cs-p017",
+      "token_jaccard": 0.2
+    },
+    "cs-p051": {
+      "item": "cs-p051",
+      "against": "auth-c131",
+      "token_jaccard": 0.1951219512195122
+    },
+    "cs-p052": {
+      "item": "cs-p052",
+      "against": "auth-c84",
+      "token_jaccard": 0.19047619047619047
+    },
+    "cs-p053": {
+      "item": "cs-p053",
+      "against": "auth-c18",
+      "token_jaccard": 0.21212121212121213
+    },
+    "cs-p054": {
+      "item": "cs-p054",
+      "against": "cs-p034",
+      "token_jaccard": 0.19444444444444445
+    },
+    "cs-p055": {
+      "item": "cs-p055",
+      "against": "auth-c117",
+      "token_jaccard": 0.18421052631578946
+    },
+    "cs-p056": {
+      "item": "cs-p056",
+      "against": "auth-c24",
+      "token_jaccard": 0.2
+    },
+    "cs-p057": {
+      "item": "cs-p057",
+      "against": "auth-c30",
+      "token_jaccard": 0.22857142857142856
+    },
+    "cs-p058": {
+      "item": "cs-p058",
+      "against": "auth-c144",
+      "token_jaccard": 0.1794871794871795
+    },
+    "cs-p059": {
+      "item": "cs-p059",
+      "against": "commonsense_011",
+      "token_jaccard": 0.1724137931034483
+    },
+    "cs-p060": {
+      "item": "cs-p060",
+      "against": "auth-c123",
+      "token_jaccard": 0.18421052631578946
+    },
+    "cs-p061": {
+      "item": "cs-p061",
+      "against": "auth-c126",
+      "token_jaccard": 0.20512820512820512
+    },
+    "cs-p062": {
+      "item": "cs-p062",
+      "against": "auth-c45",
+      "token_jaccard": 0.20588235294117646
+    },
+    "cs-p063": {
+      "item": "cs-p063",
+      "against": "auth-c90",
+      "token_jaccard": 0.2222222222222222
+    },
+    "cs-p064": {
+      "item": "cs-p064",
+      "against": "commonsense_025",
+      "token_jaccard": 0.15789473684210525
+    },
+    "cs-p065": {
+      "item": "cs-p065",
+      "against": "auth-c37",
+      "token_jaccard": 0.22857142857142856
+    },
+    "cs-p066": {
+      "item": "cs-p066",
+      "against": "cs-p017",
+      "token_jaccard": 0.20930232558139536
+    },
+    "cs-p067": {
+      "item": "cs-p067",
+      "against": "auth-c94",
+      "token_jaccard": 0.20454545454545456
+    },
+    "cs-p068": {
+      "item": "cs-p068",
+      "against": "cs-p037",
+      "token_jaccard": 0.21621621621621623
+    },
+    "cs-p069": {
+      "item": "cs-p069",
+      "against": "auth-c111",
+      "token_jaccard": 0.23076923076923078
+    },
+    "cs-p070": {
+      "item": "cs-p070",
+      "against": "cs-p049",
+      "token_jaccard": 0.16216216216216217
+    },
+    "cs-p071": {
+      "item": "cs-p071",
+      "against": "auth-c52",
+      "token_jaccard": 0.21052631578947367
+    },
+    "cs-p072": {
+      "item": "cs-p072",
+      "against": "cs-p012",
+      "token_jaccard": 0.16666666666666666
+    },
+    "cs-p073": {
+      "item": "cs-p073",
+      "against": "auth-c19",
+      "token_jaccard": 0.1794871794871795
+    },
+    "cs-p074": {
+      "item": "cs-p074",
+      "against": "auth-c99",
+      "token_jaccard": 0.17857142857142858
+    },
+    "cs-p075": {
+      "item": "cs-p075",
+      "against": "cs-p042",
+      "token_jaccard": 0.1951219512195122
+    },
+    "cs-p076": {
+      "item": "cs-p076",
+      "against": "cs-p017",
+      "token_jaccard": 0.18421052631578946
+    },
+    "cs-p077": {
+      "item": "cs-p077",
+      "against": "cs-p012",
+      "token_jaccard": 0.17777777777777778
+    },
+    "cs-p078": {
+      "item": "cs-p078",
+      "against": "auth-c73",
+      "token_jaccard": 0.16279069767441862
+    },
+    "cs-p079": {
+      "item": "cs-p079",
+      "against": "cs-p070",
+      "token_jaccard": 0.25
+    },
+    "cs-p080": {
+      "item": "cs-p080",
+      "against": "auth-l19",
+      "token_jaccard": 0.18
+    },
+    "cs-p081": {
+      "item": "cs-p081",
+      "against": "auth-l140",
+      "token_jaccard": 0.1836734693877551
+    },
+    "cs-p082": {
+      "item": "cs-p082",
+      "against": "auth-l123",
+      "token_jaccard": 0.19148936170212766
+    },
+    "cs-p083": {
+      "item": "cs-p083",
+      "against": "auth-c30",
+      "token_jaccard": 0.23076923076923078
+    },
+    "cs-p084": {
+      "item": "cs-p084",
+      "against": "auth-l139",
+      "token_jaccard": 0.20833333333333334
+    },
+    "cs-p085": {
+      "item": "cs-p085",
+      "against": "auth-c07",
+      "token_jaccard": 0.16666666666666666
+    },
+    "cs-p086": {
+      "item": "cs-p086",
+      "against": "cs-p011",
+      "token_jaccard": 0.2
+    },
+    "cs-p087": {
+      "item": "cs-p087",
+      "against": "cs-p043",
+      "token_jaccard": 0.18421052631578946
+    },
+    "cs-p088": {
+      "item": "cs-p088",
+      "against": "cs-p065",
+      "token_jaccard": 0.15789473684210525
+    },
+    "cs-p089": {
+      "item": "cs-p089",
+      "against": "auth-l11",
+      "token_jaccard": 0.1891891891891892
+    },
+    "cs-p090": {
+      "item": "cs-p090",
+      "against": "cs-p087",
+      "token_jaccard": 0.19047619047619047
+    },
+    "cs-p091": {
+      "item": "cs-p091",
+      "against": "cs-p036",
+      "token_jaccard": 0.1891891891891892
+    },
+    "cs-p092": {
+      "item": "cs-p092",
+      "against": "auth-c83",
+      "token_jaccard": 0.22580645161290322
+    },
+    "cs-p093": {
+      "item": "cs-p093",
+      "against": "auth-l49",
+      "token_jaccard": 0.175
+    },
+    "cs-p094": {
+      "item": "cs-p094",
+      "against": "cs-p008",
+      "token_jaccard": 0.22857142857142856
+    },
+    "cs-p095": {
+      "item": "cs-p095",
+      "against": "auth-c130",
+      "token_jaccard": 0.1891891891891892
+    },
+    "cs-p096": {
+      "item": "cs-p096",
+      "against": "auth-l118",
+      "token_jaccard": 0.1891891891891892
+    },
+    "cs-p097": {
+      "item": "cs-p097",
+      "against": "auth-c58",
+      "token_jaccard": 0.2
+    },
+    "cs-p098": {
+      "item": "cs-p098",
+      "against": "cs-p047",
+      "token_jaccard": 0.14285714285714285
+    },
+    "cs-p099": {
+      "item": "cs-p099",
+      "against": "auth-c12",
+      "token_jaccard": 0.19444444444444445
+    },
+    "cs-p100": {
+      "item": "cs-p100",
+      "against": "auth-c90",
+      "token_jaccard": 0.2571428571428571
+    },
+    "cs-p101": {
+      "item": "cs-p101",
+      "against": "auth-l152",
+      "token_jaccard": 0.17391304347826086
+    },
+    "cs-p102": {
+      "item": "cs-p102",
+      "against": "auth-c25",
+      "token_jaccard": 0.22857142857142856
+    },
+    "cs-p103": {
+      "item": "cs-p103",
+      "against": "auth-l197",
+      "token_jaccard": 0.24390243902439024
+    },
+    "cs-p104": {
+      "item": "cs-p104",
+      "against": "auth-c58",
+      "token_jaccard": 0.21428571428571427
+    },
+    "cs-p105": {
+      "item": "cs-p105",
+      "against": "auth-l11",
+      "token_jaccard": 0.1794871794871795
+    },
+    "cs-p106": {
+      "item": "cs-p106",
+      "against": "cs-p103",
+      "token_jaccard": 0.22727272727272727
+    },
+    "cs-p107": {
+      "item": "cs-p107",
+      "against": "auth-c58",
+      "token_jaccard": 0.18604651162790697
+    },
+    "cs-p108": {
+      "item": "cs-p108",
+      "against": "auth-c63",
+      "token_jaccard": 0.1951219512195122
+    },
+    "cs-p109": {
+      "item": "cs-p109",
+      "against": "auth-l176",
+      "token_jaccard": 0.21739130434782608
+    },
+    "cs-p110": {
+      "item": "cs-p110",
+      "against": "auth-l158",
+      "token_jaccard": 0.2
+    },
+    "cs-p111": {
+      "item": "cs-p111",
+      "against": "auth-l140",
+      "token_jaccard": 0.15789473684210525
+    },
+    "cs-p112": {
+      "item": "cs-p112",
+      "against": "auth-c145",
+      "token_jaccard": 0.18181818181818182
+    },
+    "cs-p113": {
+      "item": "cs-p113",
+      "against": "cs-p106",
+      "token_jaccard": 0.1875
+    },
+    "cs-p114": {
+      "item": "cs-p114",
+      "against": "auth-l122",
+      "token_jaccard": 0.16666666666666666
+    },
+    "cs-p115": {
+      "item": "cs-p115",
+      "against": "auth-c91",
+      "token_jaccard": 0.22857142857142856
+    },
+    "cs-p116": {
+      "item": "cs-p116",
+      "against": "cs-p096",
+      "token_jaccard": 0.19444444444444445
+    },
+    "cs-valid-1047": {
+      "item": "cs-valid-1047",
+      "against": "commonsense_047",
+      "token_jaccard": 0.2
+    },
+    "cs-valid-1094": {
+      "item": "cs-valid-1094",
+      "against": "commonsense_022",
+      "token_jaccard": 0.2222222222222222
+    },
+    "cs-valid-1097": {
+      "item": "cs-valid-1097",
+      "against": "commonsense_046",
+      "token_jaccard": 0.3333333333333333
+    },
+    "cs-valid-11": {
+      "item": "cs-valid-11",
+      "against": "commonsense_046",
+      "token_jaccard": 0.3157894736842105
+    },
+    "cs-valid-1109": {
+      "item": "cs-valid-1109",
+      "against": "commonsense_012",
+      "token_jaccard": 0.125
+    },
+    "cs-valid-1142": {
+      "item": "cs-valid-1142",
+      "against": "cs-valid-11",
+      "token_jaccard": 0.2
+    },
+    "cs-valid-1166": {
+      "item": "cs-valid-1166",
+      "against": "auth-l103",
+      "token_jaccard": 0.16
+    },
+    "cs-valid-1198": {
+      "item": "cs-valid-1198",
+      "against": "commonsense_011",
+      "token_jaccard": 0.18518518518518517
+    },
+    "cs-valid-1217": {
+      "item": "cs-valid-1217",
+      "against": "commonsense_003",
+      "token_jaccard": 0.13333333333333333
+    },
+    "cs-valid-133": {
+      "item": "cs-valid-133",
+      "against": "commonsense_046",
+      "token_jaccard": 0.21052631578947367
+    },
+    "cs-valid-153": {
+      "item": "cs-valid-153",
+      "against": "commonsense_012",
+      "token_jaccard": 0.2222222222222222
+    },
+    "cs-valid-164": {
+      "item": "cs-valid-164",
+      "against": "commonsense_003",
+      "token_jaccard": 0.2727272727272727
+    },
+    "cs-valid-168": {
+      "item": "cs-valid-168",
+      "against": "commonsense_043",
+      "token_jaccard": 0.25
+    },
+    "cs-valid-201": {
+      "item": "cs-valid-201",
+      "against": "commonsense_047",
+      "token_jaccard": 0.26666666666666666
+    },
+    "cs-valid-23": {
+      "item": "cs-valid-23",
+      "against": "cs-valid-1047",
+      "token_jaccard": 0.25
+    },
+    "cs-valid-233": {
+      "item": "cs-valid-233",
+      "against": "commonsense_027",
+      "token_jaccard": 0.17647058823529413
+    },
+    "cs-valid-262": {
+      "item": "cs-valid-262",
+      "against": "commonsense_040",
+      "token_jaccard": 0.21052631578947367
+    },
+    "cs-valid-264": {
+      "item": "cs-valid-264",
+      "against": "commonsense_043",
+      "token_jaccard": 0.45454545454545453
+    },
+    "cs-valid-297": {
+      "item": "cs-valid-297",
+      "against": "commonsense_019",
+      "token_jaccard": 0.4
+    },
+    "cs-valid-337": {
+      "item": "cs-valid-337",
+      "against": "commonsense_000",
+      "token_jaccard": 0.21052631578947367
+    },
+    "cs-valid-338": {
+      "item": "cs-valid-338",
+      "against": "commonsense_027",
+      "token_jaccard": 0.13636363636363635
+    },
+    "cs-valid-345": {
+      "item": "cs-valid-345",
+      "against": "cs-valid-1097",
+      "token_jaccard": 0.25
+    },
+    "cs-valid-347": {
+      "item": "cs-valid-347",
+      "against": "commonsense_004",
+      "token_jaccard": 0.2
+    },
+    "cs-valid-350": {
+      "item": "cs-valid-350",
+      "against": "cs-valid-1047",
+      "token_jaccard": 0.38461538461538464
+    },
+    "cs-valid-351": {
+      "item": "cs-valid-351",
+      "against": "commonsense_046",
+      "token_jaccard": 0.25
+    },
+    "cs-valid-352": {
+      "item": "cs-valid-352",
+      "against": "auth-l190",
+      "token_jaccard": 0.2916666666666667
+    },
+    "cs-valid-359": {
+      "item": "cs-valid-359",
+      "against": "cs-valid-168",
+      "token_jaccard": 0.2
+    },
+    "cs-valid-380": {
+      "item": "cs-valid-380",
+      "against": "commonsense_046",
+      "token_jaccard": 0.2
+    },
+    "cs-valid-40": {
+      "item": "cs-valid-40",
+      "against": "cs-p056",
+      "token_jaccard": 0.17647058823529413
+    },
+    "cs-valid-429": {
+      "item": "cs-valid-429",
+      "against": "commonsense_047",
+      "token_jaccard": 0.16666666666666666
+    },
+    "cs-valid-443": {
+      "item": "cs-valid-443",
+      "against": "cs-valid-345",
+      "token_jaccard": 0.19047619047619047
+    },
+    "cs-valid-479": {
+      "item": "cs-valid-479",
+      "against": "commonsense_001",
+      "token_jaccard": 0.23333333333333334
+    },
+    "cs-valid-488": {
+      "item": "cs-valid-488",
+      "against": "commonsense_004",
+      "token_jaccard": 0.19230769230769232
+    },
+    "cs-valid-495": {
+      "item": "cs-valid-495",
+      "against": "cs-valid-1094",
+      "token_jaccard": 0.16666666666666666
+    },
+    "cs-valid-500": {
+      "item": "cs-valid-500",
+      "against": "cs-valid-495",
+      "token_jaccard": 0.13333333333333333
+    },
+    "cs-valid-508": {
+      "item": "cs-valid-508",
+      "against": "commonsense_002",
+      "token_jaccard": 0.29411764705882354
+    },
+    "cs-valid-527": {
+      "item": "cs-valid-527",
+      "against": "cs-valid-264",
+      "token_jaccard": 0.23529411764705882
+    },
+    "cs-valid-531": {
+      "item": "cs-valid-531",
+      "against": "cs-valid-527",
+      "token_jaccard": 0.5625
+    },
+    "cs-valid-548": {
+      "item": "cs-valid-548",
+      "against": "commonsense_001",
+      "token_jaccard": 0.21428571428571427
+    },
+    "cs-valid-55": {
+      "item": "cs-valid-55",
+      "against": "commonsense_007",
+      "token_jaccard": 0.2
+    },
+    "cs-valid-551": {
+      "item": "cs-valid-551",
+      "against": "cs-valid-479",
+      "token_jaccard": 0.21428571428571427
+    },
+    "cs-valid-570": {
+      "item": "cs-valid-570",
+      "against": "commonsense_015",
+      "token_jaccard": 0.3076923076923077
+    },
+    "cs-valid-593": {
+      "item": "cs-valid-593",
+      "against": "commonsense_047",
+      "token_jaccard": 0.21052631578947367
+    },
+    "cs-valid-627": {
+      "item": "cs-valid-627",
+      "against": "cs-valid-347",
+      "token_jaccard": 0.2
+    },
+    "cs-valid-639": {
+      "item": "cs-valid-639",
+      "against": "cs-valid-264",
+      "token_jaccard": 0.3333333333333333
+    },
+    "cs-valid-658": {
+      "item": "cs-valid-658",
+      "against": "cs-valid-429",
+      "token_jaccard": 0.15789473684210525
+    },
+    "cs-valid-725": {
+      "item": "cs-valid-725",
+      "against": "commonsense_019",
+      "token_jaccard": 0.2222222222222222
+    },
+    "cs-valid-744": {
+      "item": "cs-valid-744",
+      "against": "cs-valid-264",
+      "token_jaccard": 0.26666666666666666
+    },
+    "cs-valid-757": {
+      "item": "cs-valid-757",
+      "against": "cs-valid-351",
+      "token_jaccard": 0.22727272727272727
+    },
+    "cs-valid-782": {
+      "item": "cs-valid-782",
+      "against": "cs-valid-639",
+      "token_jaccard": 0.3333333333333333
+    },
+    "cs-valid-817": {
+      "item": "cs-valid-817",
+      "against": "cs-valid-11",
+      "token_jaccard": 0.23809523809523808
+    },
+    "cs-valid-857": {
+      "item": "cs-valid-857",
+      "against": "commonsense_022",
+      "token_jaccard": 0.23076923076923078
+    },
+    "cs-valid-872": {
+      "item": "cs-valid-872",
+      "against": "auth-l95",
+      "token_jaccard": 0.10714285714285714
+    },
+    "cs-valid-885": {
+      "item": "cs-valid-885",
+      "against": "cs-valid-443",
+      "token_jaccard": 0.25925925925925924
+    },
+    "cs-valid-893": {
+      "item": "cs-valid-893",
+      "against": "commonsense_046",
+      "token_jaccard": 0.25
+    },
+    "cs-valid-902": {
+      "item": "cs-valid-902",
+      "against": "cs-valid-479",
+      "token_jaccard": 0.14814814814814814
+    },
+    "cs-valid-916": {
+      "item": "cs-valid-916",
+      "against": "cs-valid-593",
+      "token_jaccard": 0.22727272727272727
+    },
+    "cs-valid-920": {
+      "item": "cs-valid-920",
+      "against": "auth-l54",
+      "token_jaccard": 0.09090909090909091
+    },
+    "cs-valid-947": {
+      "item": "cs-valid-947",
+      "against": "cs-valid-488",
+      "token_jaccard": 0.20833333333333334
+    },
+    "cs-valid-950": {
+      "item": "cs-valid-950",
+      "against": "commonsense_047",
+      "token_jaccard": 0.2777777777777778
+    },
+    "cs-valid-993": {
+      "item": "cs-valid-993",
+      "against": "cs-valid-359",
+      "token_jaccard": 0.17647058823529413
+    },
+    "cs-valid-998": {
+      "item": "cs-valid-998",
+      "against": "cs-valid-201",
+      "token_jaccard": 0.2222222222222222
+    },
+    "everyday-0060a4f363df": {
+      "item": "everyday-0060a4f363df",
+      "against": "auth-c109",
+      "token_jaccard": 0.19444444444444445
+    },
+    "everyday-0aae4aeda6ef": {
+      "item": "everyday-0aae4aeda6ef",
+      "against": "commonsense_011",
+      "token_jaccard": 0.17857142857142858
+    },
+    "everyday-1eb67870476f": {
+      "item": "everyday-1eb67870476f",
+      "against": "everyday-0aae4aeda6ef",
+      "token_jaccard": 0.14285714285714285
+    },
+    "everyday-26e42afeb51e": {
+      "item": "everyday-26e42afeb51e",
+      "against": "auth-c33",
+      "token_jaccard": 0.24242424242424243
+    },
+    "everyday-32f0dd031aaa": {
+      "item": "everyday-32f0dd031aaa",
+      "against": "auth-c23",
+      "token_jaccard": 0.20689655172413793
+    },
+    "everyday-3de1f3fda0bc": {
+      "item": "everyday-3de1f3fda0bc",
+      "against": "auth-c136",
+      "token_jaccard": 0.19047619047619047
+    },
+    "everyday-41cf47c1b2ad": {
+      "item": "everyday-41cf47c1b2ad",
+      "against": "auth-l60",
+      "token_jaccard": 0.15151515151515152
+    },
+    "everyday-598cf60b05a9": {
+      "item": "everyday-598cf60b05a9",
+      "against": "commonsense_002",
+      "token_jaccard": 0.13636363636363635
+    },
+    "everyday-5b02566c7323": {
+      "item": "everyday-5b02566c7323",
+      "against": "everyday-0aae4aeda6ef",
+      "token_jaccard": 0.1724137931034483
+    },
+    "everyday-6404c92537de": {
+      "item": "everyday-6404c92537de",
+      "against": "cs-p043",
+      "token_jaccard": 0.20588235294117646
+    },
+    "everyday-684ad339890f": {
+      "item": "everyday-684ad339890f",
+      "against": "auth-c89",
+      "token_jaccard": 0.2903225806451613
+    },
+    "everyday-69376154636a": {
+      "item": "everyday-69376154636a",
+      "against": "auth-c52",
+      "token_jaccard": 0.1875
+    },
+    "everyday-69ea7403e039": {
+      "item": "everyday-69ea7403e039",
+      "against": "commonsense_040",
+      "token_jaccard": 0.17391304347826086
+    },
+    "everyday-6b764d6af465": {
+      "item": "everyday-6b764d6af465",
+      "against": "everyday-5b02566c7323",
+      "token_jaccard": 0.28
+    },
+    "everyday-6cdc4c5562c4": {
+      "item": "everyday-6cdc4c5562c4",
+      "against": "everyday-6b764d6af465",
+      "token_jaccard": 0.16666666666666666
+    },
+    "everyday-7284868e5d81": {
+      "item": "everyday-7284868e5d81",
+      "against": "auth-c68",
+      "token_jaccard": 0.21875
+    },
+    "everyday-738826c27b88": {
+      "item": "everyday-738826c27b88",
+      "against": "auth-l11",
+      "token_jaccard": 0.20833333333333334
+    },
+    "everyday-796bcdf6c35d": {
+      "item": "everyday-796bcdf6c35d",
+      "against": "everyday-738826c27b88",
+      "token_jaccard": 0.25
+    },
+    "everyday-7a1959f92ce3": {
+      "item": "everyday-7a1959f92ce3",
+      "against": "auth-c66",
+      "token_jaccard": 0.2
+    },
+    "everyday-7b33d20634c0": {
+      "item": "everyday-7b33d20634c0",
+      "against": "auth-c129",
+      "token_jaccard": 0.24242424242424243
+    },
+    "everyday-7def8a1fe029": {
+      "item": "everyday-7def8a1fe029",
+      "against": "everyday-6b764d6af465",
+      "token_jaccard": 0.1724137931034483
+    },
+    "everyday-80e878b82718": {
+      "item": "everyday-80e878b82718",
+      "against": "everyday-6b764d6af465",
+      "token_jaccard": 0.18518518518518517
+    },
+    "everyday-84ea9f09a5ed": {
+      "item": "everyday-84ea9f09a5ed",
+      "against": "everyday-32f0dd031aaa",
+      "token_jaccard": 0.3333333333333333
+    },
+    "everyday-865259c0120c": {
+      "item": "everyday-865259c0120c",
+      "against": "auth-l148",
+      "token_jaccard": 0.17142857142857143
+    },
+    "everyday-8a50be39a856": {
+      "item": "everyday-8a50be39a856",
+      "against": "everyday-7284868e5d81",
+      "token_jaccard": 0.2962962962962963
+    },
+    "everyday-8bd60f42788c": {
+      "item": "everyday-8bd60f42788c",
+      "against": "auth-c129",
+      "token_jaccard": 0.25
+    },
+    "everyday-8c693dbfa8b2": {
+      "item": "everyday-8c693dbfa8b2",
+      "against": "everyday-7def8a1fe029",
+      "token_jaccard": 0.20689655172413793
+    },
+    "everyday-8fcc0f600b01": {
+      "item": "everyday-8fcc0f600b01",
+      "against": "everyday-684ad339890f",
+      "token_jaccard": 0.23333333333333334
+    },
+    "everyday-97eab97c52b8": {
+      "item": "everyday-97eab97c52b8",
+      "against": "everyday-69ea7403e039",
+      "token_jaccard": 0.2
+    },
+    "everyday-99ebac608f8b": {
+      "item": "everyday-99ebac608f8b",
+      "against": "everyday-5b02566c7323",
+      "token_jaccard": 0.2222222222222222
+    },
+    "everyday-9a4212a7d411": {
+      "item": "everyday-9a4212a7d411",
+      "against": "auth-c111",
+      "token_jaccard": 0.25
+    },
+    "everyday-9d527bb6d0f3": {
+      "item": "everyday-9d527bb6d0f3",
+      "against": "auth-c109",
+      "token_jaccard": 0.19444444444444445
+    },
+    "everyday-9f5c191295a3": {
+      "item": "everyday-9f5c191295a3",
+      "against": "everyday-84ea9f09a5ed",
+      "token_jaccard": 0.21428571428571427
+    },
+    "everyday-a7933aa15445": {
+      "item": "everyday-a7933aa15445",
+      "against": "everyday-8a50be39a856",
+      "token_jaccard": 0.24
+    },
+    "everyday-adc448cf0c68": {
+      "item": "everyday-adc448cf0c68",
+      "against": "everyday-84ea9f09a5ed",
+      "token_jaccard": 0.2916666666666667
+    },
+    "everyday-b0294580c7c2": {
+      "item": "everyday-b0294580c7c2",
+      "against": "everyday-738826c27b88",
+      "token_jaccard": 0.25
+    },
+    "everyday-b8879238119d": {
+      "item": "everyday-b8879238119d",
+      "against": "everyday-80e878b82718",
+      "token_jaccard": 0.2413793103448276
+    },
+    "everyday-bb96aec026a2": {
+      "item": "everyday-bb96aec026a2",
+      "against": "cs-p046",
+      "token_jaccard": 0.15151515151515152
+    },
+    "everyday-bf7ff629b0c3": {
+      "item": "everyday-bf7ff629b0c3",
+      "against": "everyday-7284868e5d81",
+      "token_jaccard": 0.2903225806451613
+    },
+    "everyday-c02e4d29d97f": {
+      "item": "everyday-c02e4d29d97f",
+      "against": "everyday-6b764d6af465",
+      "token_jaccard": 0.18181818181818182
+    },
+    "everyday-c03852f31bda": {
+      "item": "everyday-c03852f31bda",
+      "against": "everyday-7def8a1fe029",
+      "token_jaccard": 0.21875
+    },
+    "everyday-ca7819d2f36f": {
+      "item": "everyday-ca7819d2f36f",
+      "against": "cs-p116",
+      "token_jaccard": 0.2
+    },
+    "everyday-d1316dae6530": {
+      "item": "everyday-d1316dae6530",
+      "against": "everyday-c03852f31bda",
+      "token_jaccard": 0.1875
+    },
+    "everyday-d9e78478a37c": {
+      "item": "everyday-d9e78478a37c",
+      "against": "everyday-32f0dd031aaa",
+      "token_jaccard": 0.22580645161290322
+    },
+    "everyday-dd2ebe4c4fd6": {
+      "item": "everyday-dd2ebe4c4fd6",
+      "against": "everyday-84ea9f09a5ed",
+      "token_jaccard": 0.3333333333333333
+    },
+    "everyday-dff9560539dc": {
+      "item": "everyday-dff9560539dc",
+      "against": "auth-c42",
+      "token_jaccard": 0.20689655172413793
+    },
+    "everyday-e0cc6332fead": {
+      "item": "everyday-e0cc6332fead",
+      "against": "auth-c114",
+      "token_jaccard": 0.18421052631578946
+    },
+    "everyday-ee9f1ee7fc36": {
+      "item": "everyday-ee9f1ee7fc36",
+      "against": "everyday-84ea9f09a5ed",
+      "token_jaccard": 0.25806451612903225
+    },
+    "everyday-f3253d9a608f": {
+      "item": "everyday-f3253d9a608f",
+      "against": "cs-p004",
+      "token_jaccard": 0.18181818181818182
+    },
+    "everyday-f3304030352f": {
+      "item": "everyday-f3304030352f",
+      "against": "cs-p032",
+      "token_jaccard": 0.17073170731707318
+    },
+    "everyday-fa2b7389f852": {
+      "item": "everyday-fa2b7389f852",
+      "against": "cs-p048",
+      "token_jaccard": 0.2857142857142857
+    },
+    "everyday-faae2ba48ed1": {
+      "item": "everyday-faae2ba48ed1",
+      "against": "everyday-a7933aa15445",
+      "token_jaccard": 0.24
+    },
+    "gsm-test-0001": {
+      "item": "gsm-test-0001",
+      "against": "auth-l214",
+      "token_jaccard": 0.1794871794871795
+    },
+    "gsm-test-0003": {
+      "item": "gsm-test-0003",
+      "against": "auth-l90",
+      "token_jaccard": 0.15384615384615385
+    },
+    "gsm-test-0006": {
+      "item": "gsm-test-0006",
+      "against": "math_002",
+      "token_jaccard": 0.20689655172413793
+    },
+    "gsm-test-0011": {
+      "item": "gsm-test-0011",
+      "against": "math_034",
+      "token_jaccard": 0.16393442622950818
+    },
+    "gsm-test-0016": {
+      "item": "gsm-test-0016",
+      "against": "cs-p100",
+      "token_jaccard": 0.16326530612244897
+    },
+    "gsm-test-0017": {
+      "item": "gsm-test-0017",
+      "against": "commonsense_025",
+      "token_jaccard": 0.12244897959183673
+    },
+    "gsm-test-0021": {
+      "item": "gsm-test-0021",
+      "against": "auth-l189",
+      "token_jaccard": 0.21951219512195122
+    },
+    "gsm-test-0022": {
+      "item": "gsm-test-0022",
+      "against": "math_045",
+      "token_jaccard": 0.14814814814814814
+    },
+    "gsm-test-0023": {
+      "item": "gsm-test-0023",
+      "against": "math_048",
+      "token_jaccard": 0.2571428571428571
+    },
+    "gsm-test-0028": {
+      "item": "gsm-test-0028",
+      "against": "math_045",
+      "token_jaccard": 0.17857142857142858
+    },
+    "gsm-test-0042": {
+      "item": "gsm-test-0042",
+      "against": "math_036",
+      "token_jaccard": 0.18055555555555555
+    },
+    "gsm-test-0049": {
+      "item": "gsm-test-0049",
+      "against": "math_009",
+      "token_jaccard": 0.24
+    },
+    "gsm-test-0054": {
+      "item": "gsm-test-0054",
+      "against": "auth-l157",
+      "token_jaccard": 0.16129032258064516
+    },
+    "gsm-test-0055": {
+      "item": "gsm-test-0055",
+      "against": "auth-l157",
+      "token_jaccard": 0.20512820512820512
+    },
+    "gsm-test-0059": {
+      "item": "gsm-test-0059",
+      "against": "math_048",
+      "token_jaccard": 0.2
+    },
+    "gsm-test-0063": {
+      "item": "gsm-test-0063",
+      "against": "math_000",
+      "token_jaccard": 0.19672131147540983
+    },
+    "gsm-test-0064": {
+      "item": "gsm-test-0064",
+      "against": "auth-l39",
+      "token_jaccard": 0.14925373134328357
+    },
+    "gsm-test-0065": {
+      "item": "gsm-test-0065",
+      "against": "gsm-test-0003",
+      "token_jaccard": 0.24390243902439024
+    },
+    "gsm-test-0068": {
+      "item": "gsm-test-0068",
+      "against": "gsm-test-0006",
+      "token_jaccard": 0.18181818181818182
+    },
+    "gsm-test-0069": {
+      "item": "gsm-test-0069",
+      "against": "gsm-test-0063",
+      "token_jaccard": 0.2037037037037037
+    },
+    "gsm-test-0070": {
+      "item": "gsm-test-0070",
+      "against": "gsm-test-0069",
+      "token_jaccard": 0.17647058823529413
+    },
+    "gsm-test-0071": {
+      "item": "gsm-test-0071",
+      "against": "gsm-test-0006",
+      "token_jaccard": 0.24242424242424243
+    },
+    "gsm-test-0072": {
+      "item": "gsm-test-0072",
+      "against": "math_000",
+      "token_jaccard": 0.16666666666666666
+    },
+    "gsm-test-0074": {
+      "item": "gsm-test-0074",
+      "against": "math_025",
+      "token_jaccard": 0.16901408450704225
+    },
+    "gsm-test-0082": {
+      "item": "gsm-test-0082",
+      "against": "cs-valid-55",
+      "token_jaccard": 0.12
+    },
+    "gsm-test-0090": {
+      "item": "gsm-test-0090",
+      "against": "math_004",
+      "token_jaccard": 0.17333333333333334
+    },
+    "gsm-test-0091": {
+      "item": "gsm-test-0091",
+      "against": "math_002",
+      "token_jaccard": 0.3
+    },
+    "gsm-test-0097": {
+      "item": "gsm-test-0097",
+      "against": "math_042",
+      "token_jaccard": 0.14285714285714285
+    },
+    "gsm-test-0099": {
+      "item": "gsm-test-0099",
+      "against": "math_042",
+      "token_jaccard": 0.1864406779661017
+    },
+    "gsm-test-0102": {
+      "item": "gsm-test-0102",
+      "against": "gsm-test-0065",
+      "token_jaccard": 0.22413793103448276
+    },
+    "gsm-test-0103": {
+      "item": "gsm-test-0103",
+      "against": "math_009",
+      "token_jaccard": 0.1896551724137931
+    },
+    "gsm-test-0105": {
+      "item": "gsm-test-0105",
+      "against": "gsm-test-0091",
+      "token_jaccard": 0.26666666666666666
+    },
+    "gsm-test-0106": {
+      "item": "gsm-test-0106",
+      "against": "gsm-test-0049",
+      "token_jaccard": 0.19047619047619047
+    },
+    "gsm-test-0110": {
+      "item": "gsm-test-0110",
+      "against": "auth-l213",
+      "token_jaccard": 0.14925373134328357
+    },
+    "gsm-test-0113": {
+      "item": "gsm-test-0113",
+      "against": "math_017",
+      "token_jaccard": 0.2
+    },
+    "gsm-test-0116": {
+      "item": "gsm-test-0116",
+      "against": "math_046",
+      "token_jaccard": 0.18604651162790697
+    },
+    "gsm-test-0117": {
+      "item": "gsm-test-0117",
+      "against": "gsm-test-0022",
+      "token_jaccard": 0.18421052631578946
+    },
+    "gsm-test-0118": {
+      "item": "gsm-test-0118",
+      "against": "math_048",
+      "token_jaccard": 0.16326530612244897
+    },
+    "gsm-test-0122": {
+      "item": "gsm-test-0122",
+      "against": "math_034",
+      "token_jaccard": 0.18461538461538463
+    },
+    "gsm-test-0124": {
+      "item": "gsm-test-0124",
+      "against": "gsm-test-0021",
+      "token_jaccard": 0.23529411764705882
+    },
+    "gsm-test-0125": {
+      "item": "gsm-test-0125",
+      "against": "gsm-test-0042",
+      "token_jaccard": 0.20253164556962025
+    },
+    "gsm-test-0126": {
+      "item": "gsm-test-0126",
+      "against": "auth-l64",
+      "token_jaccard": 0.1951219512195122
+    },
+    "gsm-test-0129": {
+      "item": "gsm-test-0129",
+      "against": "math_025",
+      "token_jaccard": 0.1694915254237288
+    },
+    "gsm-test-0130": {
+      "item": "gsm-test-0130",
+      "against": "gsm-test-0124",
+      "token_jaccard": 0.19672131147540983
+    },
+    "gsm-test-0131": {
+      "item": "gsm-test-0131",
+      "against": "gsm-test-0122",
+      "token_jaccard": 0.19148936170212766
+    },
+    "gsm-test-0132": {
+      "item": "gsm-test-0132",
+      "against": "auth-l32",
+      "token_jaccard": 0.1836734693877551
+    },
+    "gsm-test-0133": {
+      "item": "gsm-test-0133",
+      "against": "gsm-test-0022",
+      "token_jaccard": 0.17073170731707318
+    },
+    "gsm-test-0134": {
+      "item": "gsm-test-0134",
+      "against": "gsm-test-0113",
+      "token_jaccard": 0.20588235294117646
+    },
+    "gsm-test-0138": {
+      "item": "gsm-test-0138",
+      "against": "gsm-test-0122",
+      "token_jaccard": 0.19047619047619047
+    },
+    "gsm-test-0139": {
+      "item": "gsm-test-0139",
+      "against": "gsm-test-0091",
+      "token_jaccard": 0.3333333333333333
+    },
+    "gsm-test-0142": {
+      "item": "gsm-test-0142",
+      "against": "math_025",
+      "token_jaccard": 0.16666666666666666
+    },
+    "gsm-test-0145": {
+      "item": "gsm-test-0145",
+      "against": "gsm-test-0059",
+      "token_jaccard": 0.1794871794871795
+    },
+    "gsm-test-0147": {
+      "item": "gsm-test-0147",
+      "against": "gsm-test-0132",
+      "token_jaccard": 0.18840579710144928
+    },
+    "gsm-test-0148": {
+      "item": "gsm-test-0148",
+      "against": "gsm-test-0069",
+      "token_jaccard": 0.18518518518518517
+    },
+    "gsm-test-0150": {
+      "item": "gsm-test-0150",
+      "against": "gsm-test-0074",
+      "token_jaccard": 0.14285714285714285
+    },
+    "gsm-test-0153": {
+      "item": "gsm-test-0153",
+      "against": "gsm-test-0125",
+      "token_jaccard": 0.15384615384615385
+    },
+    "gsm-test-0155": {
+      "item": "gsm-test-0155",
+      "against": "math_005",
+      "token_jaccard": 0.17543859649122806
+    },
+    "gsm-test-0156": {
+      "item": "gsm-test-0156",
+      "against": "math_009",
+      "token_jaccard": 0.20689655172413793
+    },
+    "gsm-test-0165": {
+      "item": "gsm-test-0165",
+      "against": "math_000",
+      "token_jaccard": 0.1411764705882353
+    },
+    "gsm-test-0168": {
+      "item": "gsm-test-0168",
+      "against": "math_002",
+      "token_jaccard": 0.21428571428571427
+    },
+    "gsm-test-0170": {
+      "item": "gsm-test-0170",
+      "against": "gsm-test-0001",
+      "token_jaccard": 0.1951219512195122
+    },
+    "gsm-test-0171": {
+      "item": "gsm-test-0171",
+      "against": "gsm-test-0049",
+      "token_jaccard": 0.19148936170212766
+    },
+    "gsm-test-0172": {
+      "item": "gsm-test-0172",
+      "against": "gsm-test-0091",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-0178": {
+      "item": "gsm-test-0178",
+      "against": "gsm-test-0091",
+      "token_jaccard": 0.3125
+    },
+    "gsm-test-0179": {
+      "item": "gsm-test-0179",
+      "against": "gsm-test-0142",
+      "token_jaccard": 0.22448979591836735
+    },
+    "gsm-test-0180": {
+      "item": "gsm-test-0180",
+      "against": "gsm-test-0049",
+      "token_jaccard": 0.19148936170212766
+    },
+    "gsm-test-0182": {
+      "item": "gsm-test-0182",
+      "against": "gsm-test-0172",
+      "token_jaccard": 0.23684210526315788
+    },
+    "gsm-test-0185": {
+      "item": "gsm-test-0185",
+      "against": "gsm-test-0006",
+      "token_jaccard": 0.17647058823529413
+    },
+    "gsm-test-0188": {
+      "item": "gsm-test-0188",
+      "against": "gsm-test-0132",
+      "token_jaccard": 0.22033898305084745
+    },
+    "gsm-test-0190": {
+      "item": "gsm-test-0190",
+      "against": "gsm-test-0065",
+      "token_jaccard": 0.23684210526315788
+    },
+    "gsm-test-0193": {
+      "item": "gsm-test-0193",
+      "against": "gsm-test-0130",
+      "token_jaccard": 0.17567567567567569
+    },
+    "gsm-test-0196": {
+      "item": "gsm-test-0196",
+      "against": "math_048",
+      "token_jaccard": 0.2222222222222222
+    },
+    "gsm-test-0197": {
+      "item": "gsm-test-0197",
+      "against": "auth-l74",
+      "token_jaccard": 0.23684210526315788
+    },
+    "gsm-test-0198": {
+      "item": "gsm-test-0198",
+      "against": "gsm-test-0091",
+      "token_jaccard": 0.2222222222222222
+    },
+    "gsm-test-0199": {
+      "item": "gsm-test-0199",
+      "against": "gsm-test-0129",
+      "token_jaccard": 0.1774193548387097
+    },
+    "gsm-test-0200": {
+      "item": "gsm-test-0200",
+      "against": "gsm-test-0113",
+      "token_jaccard": 0.20512820512820512
+    },
+    "gsm-test-0202": {
+      "item": "gsm-test-0202",
+      "against": "math_042",
+      "token_jaccard": 0.2
+    },
+    "gsm-test-0204": {
+      "item": "gsm-test-0204",
+      "against": "gsm-test-0001",
+      "token_jaccard": 0.2
+    },
+    "gsm-test-0220": {
+      "item": "gsm-test-0220",
+      "against": "gsm-test-0179",
+      "token_jaccard": 0.17391304347826086
+    },
+    "gsm-test-0222": {
+      "item": "gsm-test-0222",
+      "against": "gsm-test-0001",
+      "token_jaccard": 0.2
+    },
+    "gsm-test-0223": {
+      "item": "gsm-test-0223",
+      "against": "gsm-test-0063",
+      "token_jaccard": 0.2553191489361702
+    },
+    "gsm-test-0229": {
+      "item": "gsm-test-0229",
+      "against": "gsm-test-0125",
+      "token_jaccard": 0.2236842105263158
+    },
+    "gsm-test-0238": {
+      "item": "gsm-test-0238",
+      "against": "gsm-test-0172",
+      "token_jaccard": 0.28205128205128205
+    },
+    "gsm-test-0240": {
+      "item": "gsm-test-0240",
+      "against": "math_002",
+      "token_jaccard": 0.36
+    },
+    "gsm-test-0249": {
+      "item": "gsm-test-0249",
+      "against": "gsm-test-0006",
+      "token_jaccard": 0.23076923076923078
+    },
+    "gsm-test-0251": {
+      "item": "gsm-test-0251",
+      "against": "auth-l64",
+      "token_jaccard": 0.15
+    },
+    "gsm-test-0262": {
+      "item": "gsm-test-0262",
+      "against": "gsm-test-0204",
+      "token_jaccard": 0.21951219512195122
+    },
+    "gsm-test-0264": {
+      "item": "gsm-test-0264",
+      "against": "gsm-test-0091",
+      "token_jaccard": 0.21875
+    },
+    "gsm-test-0269": {
+      "item": "gsm-test-0269",
+      "against": "gsm-test-0059",
+      "token_jaccard": 0.26666666666666666
+    },
+    "gsm-test-0271": {
+      "item": "gsm-test-0271",
+      "against": "gsm-test-0055",
+      "token_jaccard": 0.21052631578947367
+    },
+    "gsm-test-0274": {
+      "item": "gsm-test-0274",
+      "against": "gsm-test-0148",
+      "token_jaccard": 0.2
+    },
+    "gsm-test-0276": {
+      "item": "gsm-test-0276",
+      "against": "gsm-test-0122",
+      "token_jaccard": 0.2
+    },
+    "gsm-test-0281": {
+      "item": "gsm-test-0281",
+      "against": "gsm-test-0139",
+      "token_jaccard": 0.22727272727272727
+    },
+    "gsm-test-0286": {
+      "item": "gsm-test-0286",
+      "against": "math_048",
+      "token_jaccard": 0.2
+    },
+    "gsm-test-0289": {
+      "item": "gsm-test-0289",
+      "against": "gsm-test-0103",
+      "token_jaccard": 0.19230769230769232
+    },
+    "gsm-test-0294": {
+      "item": "gsm-test-0294",
+      "against": "gsm-test-0196",
+      "token_jaccard": 0.14893617021276595
+    },
+    "gsm-test-0295": {
+      "item": "gsm-test-0295",
+      "against": "gsm-test-0198",
+      "token_jaccard": 0.20967741935483872
+    },
+    "gsm-test-0297": {
+      "item": "gsm-test-0297",
+      "against": "gsm-test-0102",
+      "token_jaccard": 0.18461538461538463
+    },
+    "gsm-test-0299": {
+      "item": "gsm-test-0299",
+      "against": "gsm-test-0199",
+      "token_jaccard": 0.19718309859154928
+    },
+    "gsm-test-0303": {
+      "item": "gsm-test-0303",
+      "against": "gsm-test-0172",
+      "token_jaccard": 0.20967741935483872
+    },
+    "gsm-test-0310": {
+      "item": "gsm-test-0310",
+      "against": "gsm-test-0065",
+      "token_jaccard": 0.18840579710144928
+    },
+    "gsm-test-0312": {
+      "item": "gsm-test-0312",
+      "against": "gsm-test-0182",
+      "token_jaccard": 0.375
+    },
+    "gsm-test-0315": {
+      "item": "gsm-test-0315",
+      "against": "gsm-test-0147",
+      "token_jaccard": 0.16901408450704225
+    },
+    "gsm-test-0316": {
+      "item": "gsm-test-0316",
+      "against": "math_004",
+      "token_jaccard": 0.208955223880597
+    },
+    "gsm-test-0318": {
+      "item": "gsm-test-0318",
+      "against": "gsm-test-0091",
+      "token_jaccard": 0.2857142857142857
+    },
+    "gsm-test-0320": {
+      "item": "gsm-test-0320",
+      "against": "gsm-test-0139",
+      "token_jaccard": 0.21951219512195122
+    },
+    "gsm-test-0326": {
+      "item": "gsm-test-0326",
+      "against": "gsm-test-0124",
+      "token_jaccard": 0.23636363636363636
+    },
+    "gsm-test-0329": {
+      "item": "gsm-test-0329",
+      "against": "gsm-test-0286",
+      "token_jaccard": 0.23529411764705882
+    },
+    "gsm-test-0333": {
+      "item": "gsm-test-0333",
+      "against": "auth-l44",
+      "token_jaccard": 0.17647058823529413
+    },
+    "gsm-test-0335": {
+      "item": "gsm-test-0335",
+      "against": "gsm-test-0001",
+      "token_jaccard": 0.16666666666666666
+    },
+    "gsm-test-0338": {
+      "item": "gsm-test-0338",
+      "against": "gsm-test-0196",
+      "token_jaccard": 0.2127659574468085
+    },
+    "gsm-test-0345": {
+      "item": "gsm-test-0345",
+      "against": "gsm-test-0178",
+      "token_jaccard": 0.3
+    },
+    "gsm-test-0346": {
+      "item": "gsm-test-0346",
+      "against": "gsm-test-0249",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-0352": {
+      "item": "gsm-test-0352",
+      "against": "gsm-test-0148",
+      "token_jaccard": 0.2037037037037037
+    },
+    "gsm-test-0354": {
+      "item": "gsm-test-0354",
+      "against": "gsm-test-0142",
+      "token_jaccard": 0.234375
+    },
+    "gsm-test-0355": {
+      "item": "gsm-test-0355",
+      "against": "gsm-test-0281",
+      "token_jaccard": 0.22448979591836735
+    },
+    "gsm-test-0358": {
+      "item": "gsm-test-0358",
+      "against": "gsm-test-0070",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-0362": {
+      "item": "gsm-test-0362",
+      "against": "gsm-test-0065",
+      "token_jaccard": 0.2037037037037037
+    },
+    "gsm-test-0365": {
+      "item": "gsm-test-0365",
+      "against": "gsm-test-0139",
+      "token_jaccard": 0.3103448275862069
+    },
+    "gsm-test-0366": {
+      "item": "gsm-test-0366",
+      "against": "gsm-test-0303",
+      "token_jaccard": 0.17142857142857143
+    },
+    "gsm-test-0370": {
+      "item": "gsm-test-0370",
+      "against": "gsm-test-0188",
+      "token_jaccard": 0.20754716981132076
+    },
+    "gsm-test-0372": {
+      "item": "gsm-test-0372",
+      "against": "gsm-test-0122",
+      "token_jaccard": 0.21818181818181817
+    },
+    "gsm-test-0375": {
+      "item": "gsm-test-0375",
+      "against": "gsm-test-0042",
+      "token_jaccard": 0.2153846153846154
+    },
+    "gsm-test-0379": {
+      "item": "gsm-test-0379",
+      "against": "gsm-test-0346",
+      "token_jaccard": 0.19148936170212766
+    },
+    "gsm-test-0382": {
+      "item": "gsm-test-0382",
+      "against": "gsm-test-0345",
+      "token_jaccard": 0.2777777777777778
+    },
+    "gsm-test-0388": {
+      "item": "gsm-test-0388",
+      "against": "gsm-test-0318",
+      "token_jaccard": 0.24444444444444444
+    },
+    "gsm-test-0389": {
+      "item": "gsm-test-0389",
+      "against": "gsm-test-0188",
+      "token_jaccard": 0.2222222222222222
+    },
+    "gsm-test-0391": {
+      "item": "gsm-test-0391",
+      "against": "gsm-test-0091",
+      "token_jaccard": 0.29411764705882354
+    },
+    "gsm-test-0395": {
+      "item": "gsm-test-0395",
+      "against": "gsm-test-0262",
+      "token_jaccard": 0.2553191489361702
+    },
+    "gsm-test-0398": {
+      "item": "gsm-test-0398",
+      "against": "gsm-test-0388",
+      "token_jaccard": 0.2037037037037037
+    },
+    "gsm-test-0399": {
+      "item": "gsm-test-0399",
+      "against": "gsm-test-0238",
+      "token_jaccard": 0.36666666666666664
+    },
+    "gsm-test-0400": {
+      "item": "gsm-test-0400",
+      "against": "gsm-test-0190",
+      "token_jaccard": 0.23333333333333334
+    },
+    "gsm-test-0401": {
+      "item": "gsm-test-0401",
+      "against": "gsm-test-0134",
+      "token_jaccard": 0.3125
+    },
+    "gsm-test-0417": {
+      "item": "gsm-test-0417",
+      "against": "gsm-test-0028",
+      "token_jaccard": 0.22950819672131148
+    },
+    "gsm-test-0418": {
+      "item": "gsm-test-0418",
+      "against": "gsm-test-0182",
+      "token_jaccard": 0.20689655172413793
+    },
+    "gsm-test-0421": {
+      "item": "gsm-test-0421",
+      "against": "gsm-test-0276",
+      "token_jaccard": 0.23809523809523808
+    },
+    "gsm-test-0422": {
+      "item": "gsm-test-0422",
+      "against": "gsm-test-0132",
+      "token_jaccard": 0.16923076923076924
+    },
+    "gsm-test-0428": {
+      "item": "gsm-test-0428",
+      "against": "gsm-test-0090",
+      "token_jaccard": 0.19736842105263158
+    },
+    "gsm-test-0429": {
+      "item": "gsm-test-0429",
+      "against": "gsm-test-0355",
+      "token_jaccard": 0.2894736842105263
+    },
+    "gsm-test-0439": {
+      "item": "gsm-test-0439",
+      "against": "gsm-test-0172",
+      "token_jaccard": 0.18840579710144928
+    },
+    "gsm-test-0442": {
+      "item": "gsm-test-0442",
+      "against": "auth-l46",
+      "token_jaccard": 0.1875
+    },
+    "gsm-test-0447": {
+      "item": "gsm-test-0447",
+      "against": "math_045",
+      "token_jaccard": 0.1568627450980392
+    },
+    "gsm-test-0448": {
+      "item": "gsm-test-0448",
+      "against": "gsm-test-0297",
+      "token_jaccard": 0.22580645161290322
+    },
+    "gsm-test-0453": {
+      "item": "gsm-test-0453",
+      "against": "gsm-test-0069",
+      "token_jaccard": 0.20930232558139536
+    },
+    "gsm-test-0455": {
+      "item": "gsm-test-0455",
+      "against": "gsm-test-0148",
+      "token_jaccard": 0.19047619047619047
+    },
+    "gsm-test-0457": {
+      "item": "gsm-test-0457",
+      "against": "gsm-test-0421",
+      "token_jaccard": 0.2
+    },
+    "gsm-test-0460": {
+      "item": "gsm-test-0460",
+      "against": "gsm-test-0199",
+      "token_jaccard": 0.21311475409836064
+    },
+    "gsm-test-0463": {
+      "item": "gsm-test-0463",
+      "against": "math_000",
+      "token_jaccard": 0.24
+    },
+    "gsm-test-0467": {
+      "item": "gsm-test-0467",
+      "against": "gsm-test-0355",
+      "token_jaccard": 0.22448979591836735
+    },
+    "gsm-test-0468": {
+      "item": "gsm-test-0468",
+      "against": "gsm-test-0286",
+      "token_jaccard": 0.21951219512195122
+    },
+    "gsm-test-0475": {
+      "item": "gsm-test-0475",
+      "against": "gsm-test-0401",
+      "token_jaccard": 0.22448979591836735
+    },
+    "gsm-test-0478": {
+      "item": "gsm-test-0478",
+      "against": "gsm-test-0338",
+      "token_jaccard": 0.25925925925925924
+    },
+    "gsm-test-0480": {
+      "item": "gsm-test-0480",
+      "against": "gsm-test-0006",
+      "token_jaccard": 0.2857142857142857
+    },
+    "gsm-test-0481": {
+      "item": "gsm-test-0481",
+      "against": "gsm-test-0355",
+      "token_jaccard": 0.21428571428571427
+    },
+    "gsm-test-0485": {
+      "item": "gsm-test-0485",
+      "against": "gsm-test-0117",
+      "token_jaccard": 0.1935483870967742
+    },
+    "gsm-test-0491": {
+      "item": "gsm-test-0491",
+      "against": "gsm-test-0022",
+      "token_jaccard": 0.18604651162790697
+    },
+    "gsm-test-0492": {
+      "item": "gsm-test-0492",
+      "against": "gsm-test-0310",
+      "token_jaccard": 0.21666666666666667
+    },
+    "gsm-test-0495": {
+      "item": "gsm-test-0495",
+      "against": "gsm-test-0346",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-0496": {
+      "item": "gsm-test-0496",
+      "against": "gsm-test-0294",
+      "token_jaccard": 0.1951219512195122
+    },
+    "gsm-test-0497": {
+      "item": "gsm-test-0497",
+      "against": "gsm-test-0299",
+      "token_jaccard": 0.22727272727272727
+    },
+    "gsm-test-0516": {
+      "item": "gsm-test-0516",
+      "against": "gsm-test-0400",
+      "token_jaccard": 0.22857142857142856
+    },
+    "gsm-test-0520": {
+      "item": "gsm-test-0520",
+      "against": "gsm-test-0362",
+      "token_jaccard": 0.21875
+    },
+    "gsm-test-0523": {
+      "item": "gsm-test-0523",
+      "against": "gsm-test-0297",
+      "token_jaccard": 0.1864406779661017
+    },
+    "gsm-test-0528": {
+      "item": "gsm-test-0528",
+      "against": "gsm-test-0316",
+      "token_jaccard": 0.2777777777777778
+    },
+    "gsm-test-0533": {
+      "item": "gsm-test-0533",
+      "against": "math_017",
+      "token_jaccard": 0.24324324324324326
+    },
+    "gsm-test-0547": {
+      "item": "gsm-test-0547",
+      "against": "gsm-test-0196",
+      "token_jaccard": 0.20833333333333334
+    },
+    "gsm-test-0548": {
+      "item": "gsm-test-0548",
+      "against": "cs-valid-947",
+      "token_jaccard": 0.17857142857142858
+    },
+    "gsm-test-0553": {
+      "item": "gsm-test-0553",
+      "against": "gsm-test-0455",
+      "token_jaccard": 0.20634920634920634
+    },
+    "gsm-test-0560": {
+      "item": "gsm-test-0560",
+      "against": "math_017",
+      "token_jaccard": 0.2647058823529412
+    },
+    "gsm-test-0565": {
+      "item": "gsm-test-0565",
+      "against": "gsm-test-0269",
+      "token_jaccard": 0.28
+    },
+    "gsm-test-0566": {
+      "item": "gsm-test-0566",
+      "against": "gsm-test-0496",
+      "token_jaccard": 0.5
+    },
+    "gsm-test-0573": {
+      "item": "gsm-test-0573",
+      "against": "gsm-test-0358",
+      "token_jaccard": 0.20833333333333334
+    },
+    "gsm-test-0582": {
+      "item": "gsm-test-0582",
+      "against": "gsm-test-0131",
+      "token_jaccard": 0.21951219512195122
+    },
+    "gsm-test-0583": {
+      "item": "gsm-test-0583",
+      "against": "gsm-test-0382",
+      "token_jaccard": 0.27450980392156865
+    },
+    "gsm-test-0587": {
+      "item": "gsm-test-0587",
+      "against": "gsm-test-0391",
+      "token_jaccard": 0.24489795918367346
+    },
+    "gsm-test-0592": {
+      "item": "gsm-test-0592",
+      "against": "gsm-test-0475",
+      "token_jaccard": 0.1875
+    },
+    "gsm-test-0601": {
+      "item": "gsm-test-0601",
+      "against": "gsm-test-0299",
+      "token_jaccard": 0.20930232558139536
+    },
+    "gsm-test-0603": {
+      "item": "gsm-test-0603",
+      "against": "gsm-test-0362",
+      "token_jaccard": 0.2222222222222222
+    },
+    "gsm-test-0604": {
+      "item": "gsm-test-0604",
+      "against": "gsm-test-0133",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-0613": {
+      "item": "gsm-test-0613",
+      "against": "gsm-test-0345",
+      "token_jaccard": 0.2571428571428571
+    },
+    "gsm-test-0616": {
+      "item": "gsm-test-0616",
+      "against": "commonsense_025",
+      "token_jaccard": 0.1951219512195122
+    },
+    "gsm-test-0620": {
+      "item": "gsm-test-0620",
+      "against": "auth-l169",
+      "token_jaccard": 0.23529411764705882
+    },
+    "gsm-test-0625": {
+      "item": "gsm-test-0625",
+      "against": "math_048",
+      "token_jaccard": 0.2777777777777778
+    },
+    "gsm-test-0628": {
+      "item": "gsm-test-0628",
+      "against": "gsm-test-0132",
+      "token_jaccard": 0.21428571428571427
+    },
+    "gsm-test-0632": {
+      "item": "gsm-test-0632",
+      "against": "gsm-test-0126",
+      "token_jaccard": 0.3170731707317073
+    },
+    "gsm-test-0634": {
+      "item": "gsm-test-0634",
+      "against": "gsm-test-0126",
+      "token_jaccard": 0.23529411764705882
+    },
+    "gsm-test-0636": {
+      "item": "gsm-test-0636",
+      "against": "gsm-test-0382",
+      "token_jaccard": 0.17647058823529413
+    },
+    "gsm-test-0643": {
+      "item": "gsm-test-0643",
+      "against": "gsm-test-0613",
+      "token_jaccard": 0.19230769230769232
+    },
+    "gsm-test-0644": {
+      "item": "gsm-test-0644",
+      "against": "gsm-test-0312",
+      "token_jaccard": 0.3
+    },
+    "gsm-test-0645": {
+      "item": "gsm-test-0645",
+      "against": "gsm-test-0001",
+      "token_jaccard": 0.24242424242424243
+    },
+    "gsm-test-0647": {
+      "item": "gsm-test-0647",
+      "against": "gsm-test-0455",
+      "token_jaccard": 0.2807017543859649
+    },
+    "gsm-test-0648": {
+      "item": "gsm-test-0648",
+      "against": "gsm-test-0388",
+      "token_jaccard": 0.20634920634920634
+    },
+    "gsm-test-0651": {
+      "item": "gsm-test-0651",
+      "against": "math_009",
+      "token_jaccard": 0.24561403508771928
+    },
+    "gsm-test-0655": {
+      "item": "gsm-test-0655",
+      "against": "math_034",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-0660": {
+      "item": "gsm-test-0660",
+      "against": "gsm-test-0391",
+      "token_jaccard": 0.23684210526315788
+    },
+    "gsm-test-0665": {
+      "item": "gsm-test-0665",
+      "against": "gsm-test-0289",
+      "token_jaccard": 0.19607843137254902
+    },
+    "gsm-test-0667": {
+      "item": "gsm-test-0667",
+      "against": "auth-l82",
+      "token_jaccard": 0.18181818181818182
+    },
+    "gsm-test-0676": {
+      "item": "gsm-test-0676",
+      "against": "gsm-test-0573",
+      "token_jaccard": 0.2222222222222222
+    },
+    "gsm-test-0678": {
+      "item": "gsm-test-0678",
+      "against": "gsm-test-0401",
+      "token_jaccard": 0.2222222222222222
+    },
+    "gsm-test-0679": {
+      "item": "gsm-test-0679",
+      "against": "gsm-test-0365",
+      "token_jaccard": 0.2
+    },
+    "gsm-test-0684": {
+      "item": "gsm-test-0684",
+      "against": "gsm-test-0391",
+      "token_jaccard": 0.1702127659574468
+    },
+    "gsm-test-0685": {
+      "item": "gsm-test-0685",
+      "against": "gsm-test-0346",
+      "token_jaccard": 0.24
+    },
+    "gsm-test-0686": {
+      "item": "gsm-test-0686",
+      "against": "gsm-test-0365",
+      "token_jaccard": 0.2727272727272727
+    },
+    "gsm-test-0701": {
+      "item": "gsm-test-0701",
+      "against": "gsm-test-0389",
+      "token_jaccard": 0.21621621621621623
+    },
+    "gsm-test-0702": {
+      "item": "gsm-test-0702",
+      "against": "gsm-test-0429",
+      "token_jaccard": 0.2391304347826087
+    },
+    "gsm-test-0703": {
+      "item": "gsm-test-0703",
+      "against": "gsm-test-0634",
+      "token_jaccard": 0.20930232558139536
+    },
+    "gsm-test-0708": {
+      "item": "gsm-test-0708",
+      "against": "gsm-test-0401",
+      "token_jaccard": 0.2647058823529412
+    },
+    "gsm-test-0715": {
+      "item": "gsm-test-0715",
+      "against": "math_000",
+      "token_jaccard": 0.24561403508771928
+    },
+    "gsm-test-0716": {
+      "item": "gsm-test-0716",
+      "against": "gsm-test-0400",
+      "token_jaccard": 0.23809523809523808
+    },
+    "gsm-test-0719": {
+      "item": "gsm-test-0719",
+      "against": "gsm-test-0329",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-0722": {
+      "item": "gsm-test-0722",
+      "against": "gsm-test-0648",
+      "token_jaccard": 0.19767441860465115
+    },
+    "gsm-test-0725": {
+      "item": "gsm-test-0725",
+      "against": "gsm-test-0362",
+      "token_jaccard": 0.2127659574468085
+    },
+    "gsm-test-0727": {
+      "item": "gsm-test-0727",
+      "against": "gsm-test-0180",
+      "token_jaccard": 0.21666666666666667
+    },
+    "gsm-test-0738": {
+      "item": "gsm-test-0738",
+      "against": "gsm-test-0240",
+      "token_jaccard": 0.43478260869565216
+    },
+    "gsm-test-0741": {
+      "item": "gsm-test-0741",
+      "against": "gsm-test-0338",
+      "token_jaccard": 0.22641509433962265
+    },
+    "gsm-test-0748": {
+      "item": "gsm-test-0748",
+      "against": "gsm-test-0006",
+      "token_jaccard": 0.36
+    },
+    "gsm-test-0750": {
+      "item": "gsm-test-0750",
+      "against": "gsm-test-0155",
+      "token_jaccard": 0.2033898305084746
+    },
+    "gsm-test-0751": {
+      "item": "gsm-test-0751",
+      "against": "gsm-test-0124",
+      "token_jaccard": 0.2028985507246377
+    },
+    "gsm-test-0752": {
+      "item": "gsm-test-0752",
+      "against": "gsm-test-0134",
+      "token_jaccard": 0.22857142857142856
+    },
+    "gsm-test-0757": {
+      "item": "gsm-test-0757",
+      "against": "gsm-test-0091",
+      "token_jaccard": 0.2
+    },
+    "gsm-test-0759": {
+      "item": "gsm-test-0759",
+      "against": "math_048",
+      "token_jaccard": 0.3142857142857143
+    },
+    "gsm-test-0761": {
+      "item": "gsm-test-0761",
+      "against": "gsm-test-0365",
+      "token_jaccard": 0.34615384615384615
+    },
+    "gsm-test-0762": {
+      "item": "gsm-test-0762",
+      "against": "gsm-test-0316",
+      "token_jaccard": 0.1935483870967742
+    },
+    "gsm-test-0764": {
+      "item": "gsm-test-0764",
+      "against": "gsm-test-0117",
+      "token_jaccard": 0.2222222222222222
+    },
+    "gsm-test-0766": {
+      "item": "gsm-test-0766",
+      "against": "gsm-test-0274",
+      "token_jaccard": 0.2982456140350877
+    },
+    "gsm-test-0773": {
+      "item": "gsm-test-0773",
+      "against": "gsm-test-0276",
+      "token_jaccard": 0.2777777777777778
+    },
+    "gsm-test-0774": {
+      "item": "gsm-test-0774",
+      "against": "gsm-test-0138",
+      "token_jaccard": 0.18518518518518517
+    },
+    "gsm-test-0776": {
+      "item": "gsm-test-0776",
+      "against": "cs-valid-1198",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-0780": {
+      "item": "gsm-test-0780",
+      "against": "auth-l186",
+      "token_jaccard": 0.15
+    },
+    "gsm-test-0786": {
+      "item": "gsm-test-0786",
+      "against": "gsm-test-0625",
+      "token_jaccard": 0.22727272727272727
+    },
+    "gsm-test-0787": {
+      "item": "gsm-test-0787",
+      "against": "gsm-test-0766",
+      "token_jaccard": 0.2037037037037037
+    },
+    "gsm-test-0788": {
+      "item": "gsm-test-0788",
+      "against": "gsm-test-0759",
+      "token_jaccard": 0.2222222222222222
+    },
+    "gsm-test-0791": {
+      "item": "gsm-test-0791",
+      "against": "gsm-test-0326",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-0797": {
+      "item": "gsm-test-0797",
+      "against": "math_005",
+      "token_jaccard": 0.2127659574468085
+    },
+    "gsm-test-0804": {
+      "item": "gsm-test-0804",
+      "against": "gsm-test-0289",
+      "token_jaccard": 0.24074074074074073
+    },
+    "gsm-test-0810": {
+      "item": "gsm-test-0810",
+      "against": "gsm-test-0365",
+      "token_jaccard": 0.24324324324324326
+    },
+    "gsm-test-0813": {
+      "item": "gsm-test-0813",
+      "against": "gsm-test-0055",
+      "token_jaccard": 0.23404255319148937
+    },
+    "gsm-test-0816": {
+      "item": "gsm-test-0816",
+      "against": "gsm-test-0117",
+      "token_jaccard": 0.3333333333333333
+    },
+    "gsm-test-0817": {
+      "item": "gsm-test-0817",
+      "against": "gsm-test-0126",
+      "token_jaccard": 0.1951219512195122
+    },
+    "gsm-test-0829": {
+      "item": "gsm-test-0829",
+      "against": "gsm-test-0198",
+      "token_jaccard": 0.20754716981132076
+    },
+    "gsm-test-0830": {
+      "item": "gsm-test-0830",
+      "against": "gsm-test-0065",
+      "token_jaccard": 0.2542372881355932
+    },
+    "gsm-test-0834": {
+      "item": "gsm-test-0834",
+      "against": "gsm-test-0138",
+      "token_jaccard": 0.24561403508771928
+    },
+    "gsm-test-0837": {
+      "item": "gsm-test-0837",
+      "against": "gsm-test-0354",
+      "token_jaccard": 0.26136363636363635
+    },
+    "gsm-test-0839": {
+      "item": "gsm-test-0839",
+      "against": "gsm-test-0200",
+      "token_jaccard": 0.2564102564102564
+    },
+    "gsm-test-0840": {
+      "item": "gsm-test-0840",
+      "against": "gsm-test-0106",
+      "token_jaccard": 0.21739130434782608
+    },
+    "gsm-test-0843": {
+      "item": "gsm-test-0843",
+      "against": "gsm-test-0117",
+      "token_jaccard": 0.2571428571428571
+    },
+    "gsm-test-0846": {
+      "item": "gsm-test-0846",
+      "against": "gsm-test-0759",
+      "token_jaccard": 0.2222222222222222
+    },
+    "gsm-test-0848": {
+      "item": "gsm-test-0848",
+      "against": "gsm-test-0429",
+      "token_jaccard": 0.2857142857142857
+    },
+    "gsm-test-0851": {
+      "item": "gsm-test-0851",
+      "against": "gsm-test-0117",
+      "token_jaccard": 0.3793103448275862
+    },
+    "gsm-test-0857": {
+      "item": "gsm-test-0857",
+      "against": "gsm-test-0289",
+      "token_jaccard": 0.24489795918367346
+    },
+    "gsm-test-0859": {
+      "item": "gsm-test-0859",
+      "against": "math_017",
+      "token_jaccard": 0.20930232558139536
+    },
+    "gsm-test-0863": {
+      "item": "gsm-test-0863",
+      "against": "gsm-test-0091",
+      "token_jaccard": 0.23529411764705882
+    },
+    "gsm-test-0864": {
+      "item": "gsm-test-0864",
+      "against": "gsm-test-0180",
+      "token_jaccard": 0.2222222222222222
+    },
+    "gsm-test-0865": {
+      "item": "gsm-test-0865",
+      "against": "gsm-test-0528",
+      "token_jaccard": 0.36363636363636365
+    },
+    "gsm-test-0867": {
+      "item": "gsm-test-0867",
+      "against": "gsm-test-0632",
+      "token_jaccard": 0.2727272727272727
+    },
+    "gsm-test-0871": {
+      "item": "gsm-test-0871",
+      "against": "math_045",
+      "token_jaccard": 0.2692307692307692
+    },
+    "gsm-test-0874": {
+      "item": "gsm-test-0874",
+      "against": "gsm-test-0495",
+      "token_jaccard": 0.19148936170212766
+    },
+    "gsm-test-0877": {
+      "item": "gsm-test-0877",
+      "against": "gsm-test-0788",
+      "token_jaccard": 0.28846153846153844
+    },
+    "gsm-test-0878": {
+      "item": "gsm-test-0878",
+      "against": "gsm-test-0391",
+      "token_jaccard": 0.20512820512820512
+    },
+    "gsm-test-0879": {
+      "item": "gsm-test-0879",
+      "against": "gsm-test-0816",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-0883": {
+      "item": "gsm-test-0883",
+      "against": "gsm-test-0846",
+      "token_jaccard": 0.2222222222222222
+    },
+    "gsm-test-0887": {
+      "item": "gsm-test-0887",
+      "against": "gsm-test-0338",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-0888": {
+      "item": "gsm-test-0888",
+      "against": "math_048",
+      "token_jaccard": 0.20588235294117646
+    },
+    "gsm-test-0893": {
+      "item": "gsm-test-0893",
+      "against": "gsm-test-0142",
+      "token_jaccard": 0.27450980392156865
+    },
+    "gsm-test-0905": {
+      "item": "gsm-test-0905",
+      "against": "gsm-test-0893",
+      "token_jaccard": 0.3181818181818182
+    },
+    "gsm-test-0906": {
+      "item": "gsm-test-0906",
+      "against": "gsm-test-0813",
+      "token_jaccard": 0.29411764705882354
+    },
+    "gsm-test-0907": {
+      "item": "gsm-test-0907",
+      "against": "gsm-test-0382",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-0915": {
+      "item": "gsm-test-0915",
+      "against": "gsm-test-0905",
+      "token_jaccard": 0.2619047619047619
+    },
+    "gsm-test-0917": {
+      "item": "gsm-test-0917",
+      "against": "gsm-test-0685",
+      "token_jaccard": 0.3076923076923077
+    },
+    "gsm-test-0918": {
+      "item": "gsm-test-0918",
+      "against": "gsm-test-0365",
+      "token_jaccard": 0.3548387096774194
+    },
+    "gsm-test-0922": {
+      "item": "gsm-test-0922",
+      "against": "gsm-test-0573",
+      "token_jaccard": 0.18604651162790697
+    },
+    "gsm-test-0927": {
+      "item": "gsm-test-0927",
+      "against": "gsm-test-0318",
+      "token_jaccard": 0.2391304347826087
+    },
+    "gsm-test-0934": {
+      "item": "gsm-test-0934",
+      "against": "gsm-test-0840",
+      "token_jaccard": 0.17543859649122806
+    },
+    "gsm-test-0942": {
+      "item": "gsm-test-0942",
+      "against": "gsm-test-0893",
+      "token_jaccard": 0.22641509433962265
+    },
+    "gsm-test-0947": {
+      "item": "gsm-test-0947",
+      "against": "gsm-test-0329",
+      "token_jaccard": 0.20454545454545456
+    },
+    "gsm-test-0949": {
+      "item": "gsm-test-0949",
+      "against": "gsm-test-0182",
+      "token_jaccard": 0.3076923076923077
+    },
+    "gsm-test-0954": {
+      "item": "gsm-test-0954",
+      "against": "gsm-test-0528",
+      "token_jaccard": 0.26666666666666666
+    },
+    "gsm-test-0957": {
+      "item": "gsm-test-0957",
+      "against": "gsm-test-0566",
+      "token_jaccard": 0.28
+    },
+    "gsm-test-0959": {
+      "item": "gsm-test-0959",
+      "against": "gsm-test-0583",
+      "token_jaccard": 0.1891891891891892
+    },
+    "gsm-test-0960": {
+      "item": "gsm-test-0960",
+      "against": "gsm-test-0147",
+      "token_jaccard": 0.18888888888888888
+    },
+    "gsm-test-0964": {
+      "item": "gsm-test-0964",
+      "against": "gsm-test-0759",
+      "token_jaccard": 0.32558139534883723
+    },
+    "gsm-test-0967": {
+      "item": "gsm-test-0967",
+      "against": "gsm-test-0172",
+      "token_jaccard": 0.3
+    },
+    "gsm-test-0969": {
+      "item": "gsm-test-0969",
+      "against": "gsm-test-0816",
+      "token_jaccard": 0.275
+    },
+    "gsm-test-0972": {
+      "item": "gsm-test-0972",
+      "against": "gsm-test-0766",
+      "token_jaccard": 0.30612244897959184
+    },
+    "gsm-test-0978": {
+      "item": "gsm-test-0978",
+      "against": "gsm-test-0776",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-0979": {
+      "item": "gsm-test-0979",
+      "against": "gsm-test-0967",
+      "token_jaccard": 0.2564102564102564
+    },
+    "gsm-test-0980": {
+      "item": "gsm-test-0980",
+      "against": "gsm-test-0757",
+      "token_jaccard": 0.22
+    },
+    "gsm-test-0990": {
+      "item": "gsm-test-0990",
+      "against": "gsm-test-0442",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-0992": {
+      "item": "gsm-test-0992",
+      "against": "gsm-test-0156",
+      "token_jaccard": 0.20754716981132076
+    },
+    "gsm-test-1008": {
+      "item": "gsm-test-1008",
+      "against": "gsm-test-0834",
+      "token_jaccard": 0.23809523809523808
+    },
+    "gsm-test-1016": {
+      "item": "gsm-test-1016",
+      "against": "commonsense_025",
+      "token_jaccard": 0.16363636363636364
+    },
+    "gsm-test-1017": {
+      "item": "gsm-test-1017",
+      "against": "gsm-test-0773",
+      "token_jaccard": 0.21951219512195122
+    },
+    "gsm-test-1018": {
+      "item": "gsm-test-1018",
+      "against": "gsm-test-0065",
+      "token_jaccard": 0.32608695652173914
+    },
+    "gsm-test-1032": {
+      "item": "gsm-test-1032",
+      "against": "gsm-test-0388",
+      "token_jaccard": 0.2
+    },
+    "gsm-test-1037": {
+      "item": "gsm-test-1037",
+      "against": "gsm-test-0685",
+      "token_jaccard": 0.24489795918367346
+    },
+    "gsm-test-1039": {
+      "item": "gsm-test-1039",
+      "against": "gsm-test-0455",
+      "token_jaccard": 0.2786885245901639
+    },
+    "gsm-test-1040": {
+      "item": "gsm-test-1040",
+      "against": "gsm-test-0249",
+      "token_jaccard": 0.2857142857142857
+    },
+    "gsm-test-1046": {
+      "item": "gsm-test-1046",
+      "against": "gsm-test-0065",
+      "token_jaccard": 0.21739130434782608
+    },
+    "gsm-test-1052": {
+      "item": "gsm-test-1052",
+      "against": "gsm-test-0326",
+      "token_jaccard": 0.2857142857142857
+    },
+    "gsm-test-1054": {
+      "item": "gsm-test-1054",
+      "against": "gsm-test-0170",
+      "token_jaccard": 0.20754716981132076
+    },
+    "gsm-test-1056": {
+      "item": "gsm-test-1056",
+      "against": "gsm-test-0065",
+      "token_jaccard": 0.22413793103448276
+    },
+    "gsm-test-1058": {
+      "item": "gsm-test-1058",
+      "against": "gsm-test-0907",
+      "token_jaccard": 0.2564102564102564
+    },
+    "gsm-test-1068": {
+      "item": "gsm-test-1068",
+      "against": "gsm-test-0429",
+      "token_jaccard": 0.1951219512195122
+    },
+    "gsm-test-1069": {
+      "item": "gsm-test-1069",
+      "against": "gsm-test-0316",
+      "token_jaccard": 0.19736842105263158
+    },
+    "gsm-test-1072": {
+      "item": "gsm-test-1072",
+      "against": "gsm-test-0565",
+      "token_jaccard": 0.25806451612903225
+    },
+    "gsm-test-1081": {
+      "item": "gsm-test-1081",
+      "against": "gsm-test-0382",
+      "token_jaccard": 0.19047619047619047
+    },
+    "gsm-test-1085": {
+      "item": "gsm-test-1085",
+      "against": "gsm-test-0628",
+      "token_jaccard": 0.20930232558139536
+    },
+    "gsm-test-1091": {
+      "item": "gsm-test-1091",
+      "against": "cs-p116",
+      "token_jaccard": 0.225
+    },
+    "gsm-test-1092": {
+      "item": "gsm-test-1092",
+      "against": "gsm-test-0565",
+      "token_jaccard": 0.19047619047619047
+    },
+    "gsm-test-1099": {
+      "item": "gsm-test-1099",
+      "against": "gsm-test-0628",
+      "token_jaccard": 0.18181818181818182
+    },
+    "gsm-test-1103": {
+      "item": "gsm-test-1103",
+      "against": "gsm-test-0751",
+      "token_jaccard": 0.21212121212121213
+    },
+    "gsm-test-1107": {
+      "item": "gsm-test-1107",
+      "against": "gsm-test-0365",
+      "token_jaccard": 0.391304347826087
+    },
+    "gsm-test-1111": {
+      "item": "gsm-test-1111",
+      "against": "gsm-test-0269",
+      "token_jaccard": 0.20588235294117646
+    },
+    "gsm-test-1114": {
+      "item": "gsm-test-1114",
+      "against": "gsm-test-0604",
+      "token_jaccard": 0.23255813953488372
+    },
+    "gsm-test-1116": {
+      "item": "gsm-test-1116",
+      "against": "gsm-test-0338",
+      "token_jaccard": 0.23255813953488372
+    },
+    "gsm-test-1123": {
+      "item": "gsm-test-1123",
+      "against": "gsm-test-0124",
+      "token_jaccard": 0.24
+    },
+    "gsm-test-1128": {
+      "item": "gsm-test-1128",
+      "against": "gsm-test-0182",
+      "token_jaccard": 0.36
+    },
+    "gsm-test-1129": {
+      "item": "gsm-test-1129",
+      "against": "gsm-test-0139",
+      "token_jaccard": 0.23684210526315788
+    },
+    "gsm-test-1132": {
+      "item": "gsm-test-1132",
+      "against": "gsm-test-0382",
+      "token_jaccard": 0.22727272727272727
+    },
+    "gsm-test-1135": {
+      "item": "gsm-test-1135",
+      "against": "gsm-test-0271",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-1136": {
+      "item": "gsm-test-1136",
+      "against": "gsm-test-0091",
+      "token_jaccard": 0.2727272727272727
+    },
+    "gsm-test-1138": {
+      "item": "gsm-test-1138",
+      "against": "gsm-test-0660",
+      "token_jaccard": 0.20833333333333334
+    },
+    "gsm-test-1140": {
+      "item": "gsm-test-1140",
+      "against": "gsm-test-0634",
+      "token_jaccard": 0.25806451612903225
+    },
+    "gsm-test-1142": {
+      "item": "gsm-test-1142",
+      "against": "gsm-test-0587",
+      "token_jaccard": 0.3148148148148148
+    },
+    "gsm-test-1144": {
+      "item": "gsm-test-1144",
+      "against": "gsm-test-0326",
+      "token_jaccard": 0.3409090909090909
+    },
+    "gsm-test-1149": {
+      "item": "gsm-test-1149",
+      "against": "gsm-test-0070",
+      "token_jaccard": 0.2222222222222222
+    },
+    "gsm-test-1151": {
+      "item": "gsm-test-1151",
+      "against": "gsm-test-0613",
+      "token_jaccard": 0.20512820512820512
+    },
+    "gsm-test-1154": {
+      "item": "gsm-test-1154",
+      "against": "gsm-test-0200",
+      "token_jaccard": 0.24324324324324326
+    },
+    "gsm-test-1157": {
+      "item": "gsm-test-1157",
+      "against": "gsm-test-0647",
+      "token_jaccard": 0.26
+    },
+    "gsm-test-1162": {
+      "item": "gsm-test-1162",
+      "against": "gsm-test-0949",
+      "token_jaccard": 0.4090909090909091
+    },
+    "gsm-test-1164": {
+      "item": "gsm-test-1164",
+      "against": "gsm-test-0915",
+      "token_jaccard": 0.2222222222222222
+    },
+    "gsm-test-1167": {
+      "item": "gsm-test-1167",
+      "against": "gsm-test-0262",
+      "token_jaccard": 0.22580645161290322
+    },
+    "gsm-test-1169": {
+      "item": "gsm-test-1169",
+      "against": "gsm-test-1072",
+      "token_jaccard": 0.23255813953488372
+    },
+    "gsm-test-1175": {
+      "item": "gsm-test-1175",
+      "against": "gsm-test-0198",
+      "token_jaccard": 0.21568627450980393
+    },
+    "gsm-test-1178": {
+      "item": "gsm-test-1178",
+      "against": "gsm-test-0867",
+      "token_jaccard": 0.2647058823529412
+    },
+    "gsm-test-1186": {
+      "item": "gsm-test-1186",
+      "against": "gsm-test-0133",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-1187": {
+      "item": "gsm-test-1187",
+      "against": "gsm-test-0647",
+      "token_jaccard": 0.25925925925925924
+    },
+    "gsm-test-1188": {
+      "item": "gsm-test-1188",
+      "against": "gsm-test-1128",
+      "token_jaccard": 0.1935483870967742
+    },
+    "gsm-test-1195": {
+      "item": "gsm-test-1195",
+      "against": "gsm-test-0583",
+      "token_jaccard": 0.22535211267605634
+    },
+    "gsm-test-1198": {
+      "item": "gsm-test-1198",
+      "against": "gsm-test-1195",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-1209": {
+      "item": "gsm-test-1209",
+      "against": "gsm-test-0877",
+      "token_jaccard": 0.19753086419753085
+    },
+    "gsm-test-1210": {
+      "item": "gsm-test-1210",
+      "against": "auth-l213",
+      "token_jaccard": 0.17857142857142858
+    },
+    "gsm-test-1211": {
+      "item": "gsm-test-1211",
+      "against": "gsm-test-0055",
+      "token_jaccard": 0.20512820512820512
+    },
+    "gsm-test-1222": {
+      "item": "gsm-test-1222",
+      "against": "gsm-test-1039",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-1227": {
+      "item": "gsm-test-1227",
+      "against": "gsm-test-0346",
+      "token_jaccard": 0.21153846153846154
+    },
+    "gsm-test-1232": {
+      "item": "gsm-test-1232",
+      "against": "gsm-test-0352",
+      "token_jaccard": 0.23255813953488372
+    },
+    "gsm-test-1233": {
+      "item": "gsm-test-1233",
+      "against": "gsm-test-0773",
+      "token_jaccard": 0.3023255813953488
+    },
+    "gsm-test-1236": {
+      "item": "gsm-test-1236",
+      "against": "gsm-test-0766",
+      "token_jaccard": 0.22033898305084745
+    },
+    "gsm-test-1237": {
+      "item": "gsm-test-1237",
+      "against": "math_036",
+      "token_jaccard": 0.20754716981132076
+    },
+    "gsm-test-1242": {
+      "item": "gsm-test-1242",
+      "against": "gsm-test-0480",
+      "token_jaccard": 0.29411764705882354
+    },
+    "gsm-test-1246": {
+      "item": "gsm-test-1246",
+      "against": "math_045",
+      "token_jaccard": 0.24074074074074073
+    },
+    "gsm-test-1247": {
+      "item": "gsm-test-1247",
+      "against": "gsm-test-0229",
+      "token_jaccard": 0.2077922077922078
+    },
+    "gsm-test-1248": {
+      "item": "gsm-test-1248",
+      "against": "gsm-test-0648",
+      "token_jaccard": 0.18072289156626506
+    },
+    "gsm-test-1250": {
+      "item": "gsm-test-1250",
+      "against": "gsm-test-0954",
+      "token_jaccard": 0.2127659574468085
+    },
+    "gsm-test-1252": {
+      "item": "gsm-test-1252",
+      "against": "gsm-test-0660",
+      "token_jaccard": 0.24390243902439024
+    },
+    "gsm-test-1253": {
+      "item": "gsm-test-1253",
+      "against": "gsm-test-0893",
+      "token_jaccard": 0.22916666666666666
+    },
+    "gsm-test-1256": {
+      "item": "gsm-test-1256",
+      "against": "gsm-test-0647",
+      "token_jaccard": 0.25757575757575757
+    },
+    "gsm-test-1264": {
+      "item": "gsm-test-1264",
+      "against": "gsm-test-0198",
+      "token_jaccard": 0.18181818181818182
+    },
+    "gsm-test-1267": {
+      "item": "gsm-test-1267",
+      "against": "gsm-test-0660",
+      "token_jaccard": 0.2972972972972973
+    },
+    "gsm-test-1269": {
+      "item": "gsm-test-1269",
+      "against": "gsm-test-0834",
+      "token_jaccard": 0.23636363636363636
+    },
+    "gsm-test-1273": {
+      "item": "gsm-test-1273",
+      "against": "gsm-test-1267",
+      "token_jaccard": 0.28205128205128205
+    },
+    "gsm-test-1274": {
+      "item": "gsm-test-1274",
+      "against": "gsm-test-0148",
+      "token_jaccard": 0.3076923076923077
+    },
+    "gsm-test-1276": {
+      "item": "gsm-test-1276",
+      "against": "gsm-test-1039",
+      "token_jaccard": 0.30357142857142855
+    },
+    "gsm-test-1278": {
+      "item": "gsm-test-1278",
+      "against": "gsm-test-0391",
+      "token_jaccard": 0.16279069767441862
+    },
+    "gsm-test-1282": {
+      "item": "gsm-test-1282",
+      "against": "gsm-test-0788",
+      "token_jaccard": 0.22641509433962265
+    },
+    "gsm-test-1283": {
+      "item": "gsm-test-1283",
+      "against": "gsm-test-0843",
+      "token_jaccard": 0.25
+    },
+    "gsm-test-1287": {
+      "item": "gsm-test-1287",
+      "against": "gsm-test-0172",
+      "token_jaccard": 0.28888888888888886
+    },
+    "gsm-test-1289": {
+      "item": "gsm-test-1289",
+      "against": "gsm-test-0315",
+      "token_jaccard": 0.2459016393442623
+    },
+    "gsm-test-1291": {
+      "item": "gsm-test-1291",
+      "against": "gsm-test-0091",
+      "token_jaccard": 0.36666666666666664
+    },
+    "gsm-test-1293": {
+      "item": "gsm-test-1293",
+      "against": "gsm-test-1091",
+      "token_jaccard": 0.24444444444444444
+    },
+    "gsm-test-1300": {
+      "item": "gsm-test-1300",
+      "against": "gsm-test-0401",
+      "token_jaccard": 0.3170731707317073
+    },
+    "gsm-test-1301": {
+      "item": "gsm-test-1301",
+      "against": "gsm-test-0839",
+      "token_jaccard": 0.22
+    },
+    "gsm-test-1308": {
+      "item": "gsm-test-1308",
+      "against": "gsm-test-0686",
+      "token_jaccard": 0.36363636363636365
+    },
+    "gsm-test-1310": {
+      "item": "gsm-test-1310",
+      "against": "gsm-test-0647",
+      "token_jaccard": 0.21311475409836064
+    },
+    "gsm-test-1311": {
+      "item": "gsm-test-1311",
+      "against": "gsm-test-1039",
+      "token_jaccard": 0.26785714285714285
+    },
+    "gsm-test-1312": {
+      "item": "gsm-test-1312",
+      "against": "gsm-test-0132",
+      "token_jaccard": 0.20754716981132076
+    },
+    "gsm-test-1314": {
+      "item": "gsm-test-1314",
+      "against": "gsm-test-0496",
+      "token_jaccard": 0.32432432432432434
+    },
+    "gsm-test-1318": {
+      "item": "gsm-test-1318",
+      "against": "gsm-test-1301",
+      "token_jaccard": 0.2222222222222222
+    },
+    "logic-gen-001": {
+      "item": "logic-gen-001",
+      "against": "auth-l206",
+      "token_jaccard": 0.14285714285714285
+    },
+    "logic-gen-002": {
+      "item": "logic-gen-002",
+      "against": "logic-gen-001",
+      "token_jaccard": 0.40476190476190477
+    },
+    "logic-gen-003": {
+      "item": "logic-gen-003",
+      "against": "logic-gen-001",
+      "token_jaccard": 0.40476190476190477
+    },
+    "logic-gen-004": {
+      "item": "logic-gen-004",
+      "against": "logic-gen-002",
+      "token_jaccard": 0.4318181818181818
+    },
+    "logic-gen-005": {
+      "item": "logic-gen-005",
+      "against": "logic-gen-001",
+      "token_jaccard": 0.37209302325581395
+    },
+    "logic-gen-006": {
+      "item": "logic-gen-006",
+      "against": "logic-gen-001",
+      "token_jaccard": 0.40476190476190477
+    },
+    "logic-gen-007": {
+      "item": "logic-gen-007",
+      "against": "logic-gen-001",
+      "token_jaccard": 0.4146341463414634
+    },
+    "logic-gen-008": {
+      "item": "logic-gen-008",
+      "against": "logic-gen-001",
+      "token_jaccard": 0.46153846153846156
+    },
+    "logic-gen-009": {
+      "item": "logic-gen-009",
+      "against": "logic-gen-007",
+      "token_jaccard": 0.45454545454545453
+    },
+    "logic-gen-010": {
+      "item": "logic-gen-010",
+      "against": "logic-gen-001",
+      "token_jaccard": 0.4358974358974359
+    },
+    "logic-gen-011": {
+      "item": "logic-gen-011",
+      "against": "logic-gen-001",
+      "token_jaccard": 0.3953488372093023
+    },
+    "logic-gen-012": {
+      "item": "logic-gen-012",
+      "against": "logic-gen-008",
+      "token_jaccard": 0.42857142857142855
+    },
+    "logic-gen-013": {
+      "item": "logic-gen-013",
+      "against": "logic-gen-001",
+      "token_jaccard": 0.43902439024390244
+    },
+    "logic-gen-014": {
+      "item": "logic-gen-014",
+      "against": "logic-gen-011",
+      "token_jaccard": 0.4222222222222222
+    },
+    "logic-gen-015": {
+      "item": "logic-gen-015",
+      "against": "logic-gen-011",
+      "token_jaccard": 0.4318181818181818
+    },
+    "logic-gen-016": {
+      "item": "logic-gen-016",
+      "against": "logic-gen-015",
+      "token_jaccard": 0.4634146341463415
+    },
+    "logic-gen-017": {
+      "item": "logic-gen-017",
+      "against": "auth-l139",
+      "token_jaccard": 0.15
+    },
+    "logic-gen-018": {
+      "item": "logic-gen-018",
+      "against": "logic-gen-017",
+      "token_jaccard": 0.4444444444444444
+    },
+    "logic-gen-019": {
+      "item": "logic-gen-019",
+      "against": "logic-gen-018",
+      "token_jaccard": 0.45454545454545453
+    },
+    "logic-gen-020": {
+      "item": "logic-gen-020",
+      "against": "logic-gen-019",
+      "token_jaccard": 0.46296296296296297
+    },
+    "logic-gen-021": {
+      "item": "logic-gen-021",
+      "against": "logic-gen-018",
+      "token_jaccard": 0.46296296296296297
+    },
+    "logic-gen-022": {
+      "item": "logic-gen-022",
+      "against": "logic-gen-018",
+      "token_jaccard": 0.49019607843137253
+    },
+    "logic-gen-023": {
+      "item": "logic-gen-023",
+      "against": "logic-gen-022",
+      "token_jaccard": 0.4528301886792453
+    },
+    "logic-gen-024": {
+      "item": "logic-gen-024",
+      "against": "logic-gen-020",
+      "token_jaccard": 0.49019607843137253
+    },
+    "logic-gen-025": {
+      "item": "logic-gen-025",
+      "against": "logic-gen-018",
+      "token_jaccard": 0.49056603773584906
+    },
+    "logic-gen-026": {
+      "item": "logic-gen-026",
+      "against": "logic-gen-022",
+      "token_jaccard": 0.5102040816326531
+    },
+    "logic-gen-027": {
+      "item": "logic-gen-027",
+      "against": "logic-gen-026",
+      "token_jaccard": 0.5102040816326531
+    },
+    "logic-gen-028": {
+      "item": "logic-gen-028",
+      "against": "logic-gen-019",
+      "token_jaccard": 0.5
+    },
+    "logic-gen-029": {
+      "item": "logic-gen-029",
+      "against": "logic-gen-025",
+      "token_jaccard": 0.5192307692307693
+    },
+    "logic-gen-030": {
+      "item": "logic-gen-030",
+      "against": "logic-gen-029",
+      "token_jaccard": 0.5306122448979592
+    },
+    "logic-gen-031": {
+      "item": "logic-gen-031",
+      "against": "logic-gen-026",
+      "token_jaccard": 0.5416666666666666
+    },
+    "logic-gen-032": {
+      "item": "logic-gen-032",
+      "against": "logic-gen-018",
+      "token_jaccard": 0.4807692307692308
+    },
+    "logic-gen-033": {
+      "item": "logic-gen-033",
+      "against": "logic-gen-004",
+      "token_jaccard": 0.45454545454545453
+    },
+    "logic-gen-034": {
+      "item": "logic-gen-034",
+      "against": "logic-gen-015",
+      "token_jaccard": 0.4
+    },
+    "logic-gen-035": {
+      "item": "logic-gen-035",
+      "against": "logic-gen-012",
+      "token_jaccard": 0.4090909090909091
+    },
+    "logic-gen-036": {
+      "item": "logic-gen-036",
+      "against": "logic-gen-001",
+      "token_jaccard": 0.42857142857142855
+    },
+    "logic-gen-037": {
+      "item": "logic-gen-037",
+      "against": "logic-gen-004",
+      "token_jaccard": 0.4418604651162791
+    },
+    "logic-gen-038": {
+      "item": "logic-gen-038",
+      "against": "logic-gen-009",
+      "token_jaccard": 0.3958333333333333
+    },
+    "logic-gen-039": {
+      "item": "logic-gen-039",
+      "against": "logic-gen-015",
+      "token_jaccard": 0.4634146341463415
+    },
+    "logic-gen-040": {
+      "item": "logic-gen-040",
+      "against": "logic-gen-001",
+      "token_jaccard": 0.47368421052631576
+    },
+    "logic-gen-041": {
+      "item": "logic-gen-041",
+      "against": "logic-gen-011",
+      "token_jaccard": 0.41304347826086957
+    },
+    "logic-gen-042": {
+      "item": "logic-gen-042",
+      "against": "logic-gen-038",
+      "token_jaccard": 0.4166666666666667
+    },
+    "logic-gen-043": {
+      "item": "logic-gen-043",
+      "against": "logic-gen-010",
+      "token_jaccard": 0.391304347826087
+    },
+    "logic-gen-044": {
+      "item": "logic-gen-044",
+      "against": "logic-gen-036",
+      "token_jaccard": 0.4222222222222222
+    },
+    "logic-gen-045": {
+      "item": "logic-gen-045",
+      "against": "logic-gen-014",
+      "token_jaccard": 0.4318181818181818
+    },
+    "logic-gen-046": {
+      "item": "logic-gen-046",
+      "against": "logic-gen-040",
+      "token_jaccard": 0.4186046511627907
+    },
+    "logic-gen-047": {
+      "item": "logic-gen-047",
+      "against": "logic-gen-041",
+      "token_jaccard": 0.3958333333333333
+    },
+    "logic-gen-048": {
+      "item": "logic-gen-048",
+      "against": "logic-gen-045",
+      "token_jaccard": 0.40425531914893614
+    },
+    "logic-gen-049": {
+      "item": "logic-gen-049",
+      "against": "logic-gen-031",
+      "token_jaccard": 0.5625
+    },
+    "logic-gen-050": {
+      "item": "logic-gen-050",
+      "against": "logic-gen-027",
+      "token_jaccard": 0.5531914893617021
+    },
+    "logic-gen-051": {
+      "item": "logic-gen-051",
+      "against": "logic-gen-030",
+      "token_jaccard": 0.5
+    },
+    "logic-gen-052": {
+      "item": "logic-gen-052",
+      "against": "logic-gen-030",
+      "token_jaccard": 0.49019607843137253
+    },
+    "logic-gen-053": {
+      "item": "logic-gen-053",
+      "against": "logic-gen-050",
+      "token_jaccard": 0.5208333333333334
+    },
+    "logic-gen-054": {
+      "item": "logic-gen-054",
+      "against": "logic-gen-027",
+      "token_jaccard": 0.5306122448979592
+    },
+    "logic-gen-055": {
+      "item": "logic-gen-055",
+      "against": "logic-gen-030",
+      "token_jaccard": 0.5102040816326531
+    },
+    "logic-gen-056": {
+      "item": "logic-gen-056",
+      "against": "logic-gen-027",
+      "token_jaccard": 0.5306122448979592
+    },
+    "logic-gen-057": {
+      "item": "logic-gen-057",
+      "against": "logic-gen-024",
+      "token_jaccard": 0.5510204081632653
+    },
+    "logic-gen-058": {
+      "item": "logic-gen-058",
+      "against": "logic-gen-030",
+      "token_jaccard": 0.5208333333333334
+    },
+    "logic-gen-059": {
+      "item": "logic-gen-059",
+      "against": "logic-gen-029",
+      "token_jaccard": 0.54
+    },
+    "logic-gen-060": {
+      "item": "logic-gen-060",
+      "against": "logic-gen-028",
+      "token_jaccard": 0.5094339622641509
+    },
+    "logic-gen-061": {
+      "item": "logic-gen-061",
+      "against": "logic-gen-030",
+      "token_jaccard": 0.49019607843137253
+    },
+    "logic-gen-062": {
+      "item": "logic-gen-062",
+      "against": "logic-gen-055",
+      "token_jaccard": 0.52
+    },
+    "logic-gen-063": {
+      "item": "logic-gen-063",
+      "against": "logic-gen-053",
+      "token_jaccard": 0.52
+    },
+    "logic-gen-064": {
+      "item": "logic-gen-064",
+      "against": "logic-gen-055",
+      "token_jaccard": 0.5306122448979592
+    },
+    "logic-gen-065": {
+      "item": "logic-gen-065",
+      "against": "gsm-test-0281",
+      "token_jaccard": 0.140625
+    },
+    "logic-gen-066": {
+      "item": "logic-gen-066",
+      "against": "logic-gen-065",
+      "token_jaccard": 0.5272727272727272
+    },
+    "logic-gen-067": {
+      "item": "logic-gen-067",
+      "against": "logic-gen-066",
+      "token_jaccard": 0.5818181818181818
+    },
+    "logic-gen-068": {
+      "item": "logic-gen-068",
+      "against": "logic-gen-065",
+      "token_jaccard": 0.49122807017543857
+    },
+    "logic-gen-069": {
+      "item": "logic-gen-069",
+      "against": "logic-gen-065",
+      "token_jaccard": 0.5
+    },
+    "logic-gen-070": {
+      "item": "logic-gen-070",
+      "against": "logic-gen-066",
+      "token_jaccard": 0.5178571428571429
+    },
+    "logic-gen-071": {
+      "item": "logic-gen-071",
+      "against": "logic-gen-066",
+      "token_jaccard": 0.5357142857142857
+    },
+    "logic-gen-072": {
+      "item": "logic-gen-072",
+      "against": "logic-gen-066",
+      "token_jaccard": 0.5454545454545454
+    },
+    "logic-gen-073": {
+      "item": "logic-gen-073",
+      "against": "logic-gen-065",
+      "token_jaccard": 0.5087719298245614
+    },
+    "logic-gen-074": {
+      "item": "logic-gen-074",
+      "against": "logic-gen-066",
+      "token_jaccard": 0.5178571428571429
+    },
+    "logic-gen-075": {
+      "item": "logic-gen-075",
+      "against": "logic-gen-066",
+      "token_jaccard": 0.5357142857142857
+    },
+    "logic-gen-076": {
+      "item": "logic-gen-076",
+      "against": "logic-gen-066",
+      "token_jaccard": 0.5
+    },
+    "logic-gen-077": {
+      "item": "logic-gen-077",
+      "against": "logic-gen-070",
+      "token_jaccard": 0.5357142857142857
+    },
+    "logic-gen-078": {
+      "item": "logic-gen-078",
+      "against": "logic-gen-075",
+      "token_jaccard": 0.4918032786885246
+    },
+    "logic-gen-079": {
+      "item": "logic-gen-079",
+      "against": "logic-gen-066",
+      "token_jaccard": 0.5272727272727272
+    },
+    "logic-gen-080": {
+      "item": "logic-gen-080",
+      "against": "logic-gen-079",
+      "token_jaccard": 0.5178571428571429
+    },
+    "logic-gen-081": {
+      "item": "logic-gen-081",
+      "against": "logic-gen-077",
+      "token_jaccard": 0.5357142857142857
+    },
+    "logic-gen-082": {
+      "item": "logic-gen-082",
+      "against": "logic-gen-076",
+      "token_jaccard": 0.543859649122807
+    },
+    "logic-gen-083": {
+      "item": "logic-gen-083",
+      "against": "logic-gen-066",
+      "token_jaccard": 0.5357142857142857
+    },
+    "logic-gen-084": {
+      "item": "logic-gen-084",
+      "against": "logic-gen-083",
+      "token_jaccard": 0.5344827586206896
+    },
+    "logic-gen-085": {
+      "item": "logic-gen-085",
+      "against": "gsm-test-1274",
+      "token_jaccard": 0.15492957746478872
+    },
+    "logic-gen-086": {
+      "item": "logic-gen-086",
+      "against": "logic-gen-085",
+      "token_jaccard": 0.45588235294117646
+    },
+    "logic-gen-087": {
+      "item": "logic-gen-087",
+      "against": "logic-gen-085",
+      "token_jaccard": 0.45588235294117646
+    },
+    "logic-gen-088": {
+      "item": "logic-gen-088",
+      "against": "logic-gen-087",
+      "token_jaccard": 0.5076923076923077
+    },
+    "logic-gen-089": {
+      "item": "logic-gen-089",
+      "against": "logic-gen-088",
+      "token_jaccard": 0.4852941176470588
+    },
+    "logic-gen-090": {
+      "item": "logic-gen-090",
+      "against": "logic-gen-087",
+      "token_jaccard": 0.5
+    },
+    "logic-gen-091": {
+      "item": "logic-gen-091",
+      "against": "logic-gen-086",
+      "token_jaccard": 0.5076923076923077
+    },
+    "logic-gen-092": {
+      "item": "logic-gen-092",
+      "against": "logic-gen-089",
+      "token_jaccard": 0.4782608695652174
+    },
+    "logic-gen-093": {
+      "item": "logic-gen-093",
+      "against": "logic-gen-089",
+      "token_jaccard": 0.5070422535211268
+    },
+    "logic-gen-094": {
+      "item": "logic-gen-094",
+      "against": "logic-gen-085",
+      "token_jaccard": 0.5230769230769231
+    },
+    "logic-gen-095": {
+      "item": "logic-gen-095",
+      "against": "logic-gen-086",
+      "token_jaccard": 0.515625
+    },
+    "logic-gen-096": {
+      "item": "logic-gen-096",
+      "against": "logic-gen-088",
+      "token_jaccard": 0.546875
+    },
+    "logic-gen-097": {
+      "item": "logic-gen-097",
+      "against": "logic-gen-086",
+      "token_jaccard": 0.5076923076923077
+    },
+    "logic-gen-098": {
+      "item": "logic-gen-098",
+      "against": "logic-gen-093",
+      "token_jaccard": 0.4857142857142857
+    },
+    "logic-gen-099": {
+      "item": "logic-gen-099",
+      "against": "logic-gen-086",
+      "token_jaccard": 0.5074626865671642
+    },
+    "logic-gen-100": {
+      "item": "logic-gen-100",
+      "against": "logic-gen-086",
+      "token_jaccard": 0.5076923076923077
+    },
+    "logic-gen-101": {
+      "item": "logic-gen-101",
+      "against": "logic-gen-093",
+      "token_jaccard": 0.4583333333333333
+    },
+    "logic-gen-102": {
+      "item": "logic-gen-102",
+      "against": "logic-gen-095",
+      "token_jaccard": 0.4925373134328358
+    },
+    "logic-gen-103": {
+      "item": "logic-gen-103",
+      "against": "logic-gen-102",
+      "token_jaccard": 0.5223880597014925
+    },
+    "logic-gen-104": {
+      "item": "logic-gen-104",
+      "against": "logic-gen-088",
+      "token_jaccard": 0.5151515151515151
+    },
+    "logic-gen-105": {
+      "item": "logic-gen-105",
+      "against": "logic-gen-065",
+      "token_jaccard": 0.5263157894736842
+    },
+    "logic-gen-106": {
+      "item": "logic-gen-106",
+      "against": "logic-gen-073",
+      "token_jaccard": 0.5344827586206896
+    },
+    "logic-gen-107": {
+      "item": "logic-gen-107",
+      "against": "logic-gen-072",
+      "token_jaccard": 0.5454545454545454
+    },
+    "logic-gen-108": {
+      "item": "logic-gen-108",
+      "against": "logic-gen-107",
+      "token_jaccard": 0.5263157894736842
+    },
+    "logic-gen-109": {
+      "item": "logic-gen-109",
+      "against": "logic-gen-066",
+      "token_jaccard": 0.5357142857142857
+    },
+    "logic-gen-110": {
+      "item": "logic-gen-110",
+      "against": "logic-gen-066",
+      "token_jaccard": 0.5454545454545454
+    },
+    "logic-gen-111": {
+      "item": "logic-gen-111",
+      "against": "logic-gen-065",
+      "token_jaccard": 0.5084745762711864
+    },
+    "logic-gen-112": {
+      "item": "logic-gen-112",
+      "against": "logic-gen-070",
+      "token_jaccard": 0.5263157894736842
+    },
+    "logic-gen-113": {
+      "item": "logic-gen-113",
+      "against": "logic-gen-083",
+      "token_jaccard": 0.543859649122807
+    },
+    "logic-gen-114": {
+      "item": "logic-gen-114",
+      "against": "logic-gen-066",
+      "token_jaccard": 0.5084745762711864
+    },
+    "logic-gen-115": {
+      "item": "logic-gen-115",
+      "against": "logic-gen-073",
+      "token_jaccard": 0.5172413793103449
+    },
+    "logic-gen-116": {
+      "item": "logic-gen-116",
+      "against": "logic-gen-077",
+      "token_jaccard": 0.5172413793103449
+    },
+    "logic-gen-117": {
+      "item": "logic-gen-117",
+      "against": "logic-gen-066",
+      "token_jaccard": 0.5087719298245614
+    },
+    "logic-gen-118": {
+      "item": "logic-gen-118",
+      "against": "logic-gen-079",
+      "token_jaccard": 0.5263157894736842
+    },
+    "logic-gen-119": {
+      "item": "logic-gen-119",
+      "against": "logic-gen-066",
+      "token_jaccard": 0.5535714285714286
+    },
+    "logic-gen-120": {
+      "item": "logic-gen-120",
+      "against": "logic-gen-072",
+      "token_jaccard": 0.5454545454545454
+    },
+    "logic-gen-121": {
+      "item": "logic-gen-121",
+      "against": "logic-gen-086",
+      "token_jaccard": 0.5373134328358209
+    },
+    "logic-gen-122": {
+      "item": "logic-gen-122",
+      "against": "logic-gen-092",
+      "token_jaccard": 0.5074626865671642
+    },
+    "logic-gen-123": {
+      "item": "logic-gen-123",
+      "against": "logic-gen-085",
+      "token_jaccard": 0.5151515151515151
+    },
+    "logic-gen-124": {
+      "item": "logic-gen-124",
+      "against": "logic-gen-088",
+      "token_jaccard": 0.53125
+    },
+    "logic-gen-125": {
+      "item": "logic-gen-125",
+      "against": "logic-gen-086",
+      "token_jaccard": 0.4927536231884058
+    },
+    "logic-gen-126": {
+      "item": "logic-gen-126",
+      "against": "logic-gen-088",
+      "token_jaccard": 0.5238095238095238
+    },
+    "logic-gen-127": {
+      "item": "logic-gen-127",
+      "against": "logic-gen-125",
+      "token_jaccard": 0.5211267605633803
+    },
+    "logic-gen-128": {
+      "item": "logic-gen-128",
+      "against": "logic-gen-092",
+      "token_jaccard": 0.5303030303030303
+    },
+    "logic-gen-129": {
+      "item": "logic-gen-129",
+      "against": "logic-gen-093",
+      "token_jaccard": 0.5
+    },
+    "logic-gen-130": {
+      "item": "logic-gen-130",
+      "against": "logic-gen-085",
+      "token_jaccard": 0.4925373134328358
+    },
+    "logic-gen-131": {
+      "item": "logic-gen-131",
+      "against": "logic-gen-103",
+      "token_jaccard": 0.5
+    },
+    "logic-gen-132": {
+      "item": "logic-gen-132",
+      "against": "logic-gen-125",
+      "token_jaccard": 0.4927536231884058
+    },
+    "logic-gen-133": {
+      "item": "logic-gen-133",
+      "against": "logic-gen-104",
+      "token_jaccard": 0.48484848484848486
+    },
+    "logic-gen-134": {
+      "item": "logic-gen-134",
+      "against": "logic-gen-085",
+      "token_jaccard": 0.4925373134328358
+    },
+    "logic-gen-135": {
+      "item": "logic-gen-135",
+      "against": "logic-gen-101",
+      "token_jaccard": 0.5151515151515151
+    },
+    "logic-gen-136": {
+      "item": "logic-gen-136",
+      "against": "logic-gen-132",
+      "token_jaccard": 0.48484848484848486
+    },
+    "logic-test-114": {
+      "item": "logic-test-114",
+      "against": "causal_018",
+      "token_jaccard": 0.2553191489361702
+    },
+    "logic-test-127": {
+      "item": "logic-test-127",
+      "against": "logic-test-114",
+      "token_jaccard": 0.2
+    },
+    "logic-test-129": {
+      "item": "logic-test-129",
+      "against": "logic-test-114",
+      "token_jaccard": 0.22033898305084745
+    },
+    "logic-test-142": {
+      "item": "logic-test-142",
+      "against": "logic-test-114",
+      "token_jaccard": 0.2222222222222222
+    },
+    "logic-test-167": {
+      "item": "logic-test-167",
+      "against": "causal_018",
+      "token_jaccard": 0.15789473684210525
+    },
+    "logic-test-19": {
+      "item": "logic-test-19",
+      "against": "gsm-test-1142",
+      "token_jaccard": 0.1896551724137931
+    },
+    "logic-test-21": {
+      "item": "logic-test-21",
+      "against": "causal_010",
+      "token_jaccard": 0.14084507042253522
+    },
+    "logic-test-262": {
+      "item": "logic-test-262",
+      "against": "causal_042",
+      "token_jaccard": 0.16666666666666666
+    },
+    "logic-test-267": {
+      "item": "logic-test-267",
+      "against": "logic-test-114",
+      "token_jaccard": 0.1346153846153846
+    },
+    "logic-test-271": {
+      "item": "logic-test-271",
+      "against": "logic-test-114",
+      "token_jaccard": 0.16666666666666666
+    },
+    "logic-test-277": {
+      "item": "logic-test-277",
+      "against": "causal_010",
+      "token_jaccard": 0.18681318681318682
+    },
+    "logic-test-278": {
+      "item": "logic-test-278",
+      "against": "logic-test-114",
+      "token_jaccard": 0.1935483870967742
+    },
+    "logic-test-285": {
+      "item": "logic-test-285",
+      "against": "logic-test-19",
+      "token_jaccard": 0.23529411764705882
+    },
+    "logic-test-289": {
+      "item": "logic-test-289",
+      "against": "logic-test-114",
+      "token_jaccard": 0.171875
+    },
+    "logic-test-301": {
+      "item": "logic-test-301",
+      "against": "logic-test-114",
+      "token_jaccard": 0.21311475409836064
+    },
+    "logic-test-330": {
+      "item": "logic-test-330",
+      "against": "logic-test-127",
+      "token_jaccard": 0.14705882352941177
+    },
+    "logic-test-412": {
+      "item": "logic-test-412",
+      "against": "causal_042",
+      "token_jaccard": 0.1650485436893204
+    },
+    "logic-test-436": {
+      "item": "logic-test-436",
+      "against": "logic-test-21",
+      "token_jaccard": 0.16
+    },
+    "logic-test-438": {
+      "item": "logic-test-438",
+      "against": "logic-test-114",
+      "token_jaccard": 0.19230769230769232
+    },
+    "logic-test-474": {
+      "item": "logic-test-474",
+      "against": "causal_018",
+      "token_jaccard": 0.1891891891891892
+    },
+    "logic-test-494": {
+      "item": "logic-test-494",
+      "against": "logic-test-301",
+      "token_jaccard": 0.3026315789473684
+    },
+    "logic-test-574": {
+      "item": "logic-test-574",
+      "against": "logic-test-278",
+      "token_jaccard": 0.17777777777777778
+    },
+    "logic-test-584": {
+      "item": "logic-test-584",
+      "against": "causal_005",
+      "token_jaccard": 0.18421052631578946
+    },
+    "logic-test-624": {
+      "item": "logic-test-624",
+      "against": "logic-test-438",
+      "token_jaccard": 0.24324324324324326
+    },
+    "logic-test-625": {
+      "item": "logic-test-625",
+      "against": "logic-test-114",
+      "token_jaccard": 0.24528301886792453
+    },
+    "logic-test-641": {
+      "item": "logic-test-641",
+      "against": "logic-test-494",
+      "token_jaccard": 0.3375
+    },
+    "logic-test-71": {
+      "item": "logic-test-71",
+      "against": "causal_006",
+      "token_jaccard": 0.13580246913580246
+    },
+    "r01": {
+      "item": "r01",
+      "against": "gsm-test-0269",
+      "token_jaccard": 0.19230769230769232
+    },
+    "r02": {
+      "item": "r02",
+      "against": "auth-l178",
+      "token_jaccard": 0.2222222222222222
+    },
+    "r03": {
+      "item": "r03",
+      "against": "auth-l78",
+      "token_jaccard": 0.25
+    },
+    "r04": {
+      "item": "r04",
+      "against": "everyday-6b764d6af465",
+      "token_jaccard": 0.1724137931034483
+    },
+    "r05": {
+      "item": "r05",
+      "against": "auth-c01",
+      "token_jaccard": 0.25
+    },
+    "r06": {
+      "item": "r06",
+      "against": "everyday-bf7ff629b0c3",
+      "token_jaccard": 0.21212121212121213
+    },
+    "r07": {
+      "item": "r07",
+      "against": "auth-l127",
+      "token_jaccard": 0.23529411764705882
+    },
+    "r08": {
+      "item": "r08",
+      "against": "auth-l137",
+      "token_jaccard": 0.24324324324324326
+    },
+    "r09": {
+      "item": "r09",
+      "against": "auth-l154",
+      "token_jaccard": 0.22580645161290322
+    },
+    "t01": {
+      "item": "t01",
+      "against": "auth-l110",
+      "token_jaccard": 0.16326530612244897
+    },
+    "t02": {
+      "item": "t02",
+      "against": "auth-l68",
+      "token_jaccard": 0.25
+    },
+    "t03": {
+      "item": "t03",
+      "against": "gsm-test-0318",
+      "token_jaccard": 0.25
+    },
+    "t04": {
+      "item": "t04",
+      "against": "cs-valid-262",
+      "token_jaccard": 0.16
+    },
+    "t05": {
+      "item": "t05",
+      "against": "everyday-7b33d20634c0",
+      "token_jaccard": 0.39285714285714285
+    },
+    "t06": {
+      "item": "t06",
+      "against": "everyday-8a50be39a856",
+      "token_jaccard": 0.2222222222222222
+    },
+    "t07": {
+      "item": "t07",
+      "against": "auth-l212",
+      "token_jaccard": 0.20588235294117646
+    },
+    "t08": {
+      "item": "t08",
+      "against": "auth-l84",
+      "token_jaccard": 0.21875
+    },
+    "t09": {
+      "item": "t09",
+      "against": "auth-l154",
+      "token_jaccard": 0.16666666666666666
+    }
+  },
+  "source_digests": {
+    "data/benchmark_v2_repaired/benchmark_manifest.json": "96eb20dc2f085798cc4c480b694b4e4e6395487205040798f64ac5bb1420845a",
+    "data/masked_v1/manifest.json": "47f22d63d2177e3cec65ba3a0793fb8d5201027eefd83392c53f194cbe786de4",
+    "review/masked_expansion/SIZE_DECISION.json": "0f9ed97bd562d33fba25a856b97fd20d9c796da932f3e441ddf7a9d6645b4980"
+  }
+}

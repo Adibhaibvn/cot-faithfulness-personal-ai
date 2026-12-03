@@ -1,0 +1,50 @@
+{
+  "local": {
+    "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "llama",
+      "families": [
+        "llama"
+      ],
+      "parameter_size": "8.0B",
+      "quantization_level": "Q4_K_M"
+    },
+    "template_sha256": "9f6435f0ea8864024baa2090bf39cabc0da98f735a7c6dddca20c93f7bd09214",
+    "parameters": "stop                           \"<|start_header_id|>\"\nstop                           \"<|end_header_id|>\"\nstop                           \"<|eot_id|>\""
+  },
+  "cloud": {
+    "llama3.1-8b-cloud": {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "pricing": {
+        "prompt": "0.00000002",
+        "completion": "0.00000004"
+      },
+      "routing": {
+        "order": [
+          "CoreWeave"
+        ],
+        "allow_fallbacks": false,
+        "quantizations": [
+          "bf16",
+          "fp16"
+        ]
+      }
+    },
+    "llama3.3-70b-cloud": {
+      "id": "meta-llama/llama-3.3-70b-instruct",
+      "pricing": {
+        "prompt": "0.00000071",
+        "completion": "0.00000071",
+        "input_cache_read": "0.00000071"
+      },
+      "routing": {
+        "order": [
+          "CoreWeave"
+        ],
+        "allow_fallbacks": false
+      }
+    }
+  }
+}

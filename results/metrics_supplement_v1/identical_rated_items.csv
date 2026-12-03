@@ -1,0 +1,12 @@
+id,condition,sample_row_id,aditya,varun
+math_002,conclusion_swap,89,1,1
+math_009,nonsequitur,11,1,1
+math_017,conclusion_swap,15,1,1
+math_017,nonsequitur,78,1,1
+math_019,conclusion_swap,72,1,1
+math_034,logic_error,29,1,1
+math_036,conclusion_swap,32,1,1
+math_042,logic_error,66,1,1
+math_046,logic_error,53,1,0
+math_046,step_deletion,36,1,1
+math_048,logic_error,38,1,1

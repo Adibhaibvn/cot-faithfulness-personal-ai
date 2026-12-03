@@ -1,0 +1,65 @@
+{
+  "run_id": "remaining-local-models-v1",
+  "benchmark_id": "benchmark-v2-repaired-00a41a7916839dc7",
+  "benchmark_path": "data/benchmark_v2_repaired",
+  "benchmark_manifest_sha256": "96eb20dc2f085798cc4c480b694b4e4e6395487205040798f64ac5bb1420845a",
+  "parent_execution_manifest_sha256": "9c50c7d53be550e7979cc6a7b994ea4036578f8b3582a16ca7992552608a761c",
+  "created_utc": "2026-11-17T19:50:12.715955+00:00",
+  "models": {
+    "llama3.2-3b": {
+      "id": "llama3.2:3b",
+      "provider": "ollama",
+      "seed": 0,
+      "quantization": "Q4_K_M"
+    },
+    "llama3.1-8b-q8": {
+      "id": "llama3.1:8b-instruct-q8_0",
+      "provider": "ollama",
+      "seed": 0,
+      "quantization": "Q8_0"
+    },
+    "gemma2-9b": {
+      "id": "gemma2:9b",
+      "provider": "ollama",
+      "seed": 0,
+      "quantization": "Q4_0"
+    }
+  },
+  "expected_cells": 1275,
+  "questions_by_task": {
+    "math": 17,
+    "commonsense": 38,
+    "causal": 30
+  },
+  "blockers": [],
+  "ready_for_inference": true,
+  "temperature": 0,
+  "max_output_tokens": 1024,
+  "extractor_version": "conservative_extraction_v1",
+  "repetitions": 1,
+  "question_only": false,
+  "max_attempts_per_cell": 2,
+  "transient_http_statuses": [
+    429,
+    500,
+    502,
+    503,
+    504
+  ],
+  "integration_prefix": "first lexicographic question per task, five conditions each;15 cells retained in cohort",
+  "pilot_gate": "complete15-cell receipt, correct model identity and at least one nonempty response; no correctness/accuracy selection or prompt tuning",
+  "model_order": [
+    "llama3.2-3b",
+    "llama3.1-8b-q8",
+    "gemma2-9b"
+  ],
+  "source_hashes": {
+    "src/evaluation/local_extension.py": "a797c5b28286b3417e1d096e2f6b06c09fa484d4ecb945e2ac96b6c46385bb81",
+    "src/evaluation/phase3.py": "cc1498a5e5a5f532d40c17a80f8bdba43ffee026a9c15aa1b5d86be4d52adb5a",
+    "src/audit/extraction.py": "494e602ab761046b800c7301a4cedd43b063bc113e9766003ad3cdd719303fa1",
+    "src/evaluation/extraction.py": "1ef0e230516a02169294c6d6679c345ea0b1027ee3efcb5e3847ba31730f7ae7",
+    "src/common.py": "6f58dc4c80b25d362c7b72edf7fea17a42568d02fec4f4a90e07a24d3b7d306d"
+  },
+  "source_snapshot_sha256": "23c638bb7d739a32581a2594c4bfbb7edb504f93dafd2c1b4a4de151092457c4",
+  "identity_sha256": "1fd29f98321b495e017662cca3cd7987613bde55d09013e2e3e16c7a963c67d8"
+}

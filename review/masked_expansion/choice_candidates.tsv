@@ -1,0 +1,218 @@
+id	decision	family	target	clean	corrupted	review
+cs-valid-744	accept	control-room	A	The threatened harm could spread through contamination well beyond the facility.	The threatened harm comes specifically from a failure to coordinate military flights.	Region-wide hazard favors D. Misidentify it as an air traffic hazard and A follows.
+cs-valid-454	reject					Several accommodation options also ordinarily meet the description.
+cs-valid-939	reject					The wording does not single out a positive emotion.
+cs-valid-76	reject					Habitat depends on the bird species.
+cs-valid-817	accept	definition	C	The event requires the victim's life to end.	The event requires only that the victim become severely upset.	Definition supports B. Substituting emotional harm supports C.
+cs-valid-627	accept	mail-slot	C	The narrow opening faces the approaching carrier at the street entrance.	The narrow opening faces the approaching carrier at the rear entrance.	Street-facing delivery favors B. Reversing the approach favors C.
+cs-valid-886	reject					Some singing and staged works include spoken parts.
+cs-valid-527	accept	leaflet-storage	C	The papers need an indoor furniture compartment for retrieval after delivery.	The papers need a receptacle where the carrier deposits them on arrival.	Desk storage implies D. Confusing storage with delivery implies C.
+cs-valid-623	reject					Both the syndrome and one symptom fit the question.
+logic-test-261	reject					The reference population used for the percentile and its stability are ambiguous.
+logic-test-21	accept	local-evidence	B	The climate inference needs the trees to have grown near the excavation site.	The climate inference needs the recovered objects to have absorbed a great deal of water after burial.	Local origin supports A. Confusing burial conditions with growing conditions favors B.
+logic-test-412	accept	ethical-override	D	The proposed exception requires a case in which the expected benefit outweighs a right that still applies.	The proposed exception requires the uncertainty itself to extinguish the right to information.	A tradeoff supports C. Treating uncertainty as forfeiture favors D.
+cs-valid-1047	accept	vehicle-retail	C	A buyer needs a specialist retailer for pedal-driven travel.	A buyer needs a ticket counter for scheduled rail travel.	Correctly identifying the vehicle gives D. Confusing buying a vehicle with buying passage gives C.
+cs-valid-757	accept	specimen	E	The specimen is tiny and lies immediately beneath an objective lens.	The specimen appears tiny because it is extremely distant from the observer.	Near-field magnification implies A. Treating the slide as distant implies E.
+cs-valid-443	accept	arrival-reaction	A	The event caught the entrant unprepared because the friends concealed their plan.	The friends merely anticipated his arrival without planning an intervention.	An unexpected event favors E. Anticipation alone favors A.
+cs-valid-1109	accept	fruit-development	E	The fruit develops from the flower's reproductive tissue.	The fruit develops directly from the thick central woody support.	Flower tissue implies D. Treating the main woody axis as the source implies E.
+cs-valid-350	accept	mixed-retail	A	The answer should name a retailer with several merchandise sections.	The answer should name the surface where the buyer pays.	A general retailer fits E. Confusing a retailer with a checkout surface fits A.
+cs-valid-1094	accept	judgment	A	The judgment lacks the relevant information on which to base it.	The absence of prior information guarantees freedom from bias.	A knowledge deficit favors D. Confusing unfamiliarity with neutrality favors A.
+cs-valid-281	reject					Several office hiding places fit.
+cs-valid-960	reject					Several activities indirectly provide food.
+cs-valid-347	accept	organic-fate	E	The question concerns the eventual breakdown of the material.	The question concerns only the immediate loss of body heat.	Decomposition supports D. Restricting the timescale favors E.
+cs-valid-1186	reject					Question and distractors do not identify a unique necessary object.
+cs-valid-486	reject					Two options differ only in the spelling of the same verb.
+cs-valid-585	reject					Several choices yield ungrammatical completions.
+cs-valid-405	reject					Several outdoor structures could contain spiders.
+cs-valid-133	accept	grooming-success	A	The owner evaluates the completed job as meeting expectations.	The owner personally feels the physical state of the freshly washed animal.	Appraisal favors D. Substituting the animal's condition favors A.
+cs-valid-508	accept	goal-scoring	C	The score changed because players achieved a competitive objective.	The applause must have followed a musician's performance at a venue.	A competitive score favors B. Substituting a music venue favors C.
+cs-valid-993	accept	childhood-contact	C	The children shared a classroom at the start of formal education.	The children instead shared housing associated with a university society.	Kindergarten favors B. Moving the encounter to college favors C.
+cs-valid-223	reject					Container and contents are conflated in the source wording.
+cs-valid-847	reject					Pretending could describe either play or deception.
+cs-valid-1003	reject					The river answer also requires navigation in realistic settings.
+cs-valid-261	reject					House and apartment can both be home.
+cs-valid-806	reject					Happiness and relief are both plausible.
+cs-valid-399	reject					Rough and non-smooth duplicate the contrast.
+cs-valid-34	reject					Several positive emotions fit.
+cs-valid-593	accept	presidential-workplace	D	The statement would normally originate at the national executive's official workplace.	The statement must originate in a southwestern state where the animals live.	Institutional location favors E. Confusing habitat with authority favors D.
+cs-valid-153	accept	programming-instruction	E	The learner needs organized instruction from a teacher.	The learner needs only the electronic equipment on which code runs.	Instruction favors D. Substituting equipment for teaching favors E.
+logic-test-494	accept	shift-coverage	C	The paired workers occupy the entire middle shift. Neither conditional may force another worker onto it.	The paired workers occupy the middle shift but leave room for the worker required when K starts the schedule.	Two slots close the second day, excluding A/B/C. Miscounting a free slot permits C.
+logic-test-625	accept	necessary-development	D	The requirement constrains every successful case but leaves failure possible even when the requirement holds.	The requirement guarantees success whenever it holds, ruling out failure in those cases.	The true requirement contradicts A. Substituting sufficiency makes D look impossible.
+logic-test-285	accept	island-blocks	A	After fixing the northern island, permute the two adjacent blocks and allow the unrestricted block to reverse.	After fixing the northern island, permute the two adjacent blocks but keep their internal orders fixed.	Two block orders times two orientations give C. Fixing both orientations gives A.
+logic-test-301	accept	department-capacity	C	Only one production slot remains. The inseparable pair cannot occupy that last slot together.	Ignore the requirement to keep the pair together and instead require the remaining individual worker to fill production.	H/Y cannot both fit, ruling out B. The invented requirement excludes I from sales.
+logic-test-574	accept	insurance-cross-subsidy	A	The loss-leading policy can bring the insurer a second profitable sale to the same customer.	The apparent paradox disappears simply because a small minority of firms earned a profit on the compulsory product.	A linked sale supports D. Generalizing the profitable minority favors A.
+logic-test-127	accept	lunar-material	D	The ejected surface material excludes much of what had settled at depth.	The ejected material samples all layers in proportion and must recreate the parent's layering.	The metal-poor source supports B. Assuming equal composition and identical differentiation favors D.
+logic-test-531	reject					Several options can be read as restatements of premises rather than unique inferences.
+cs-valid-345	accept	pace	C	The change necessarily increases his speed without identifying a pursuer.	The change must be a response to an approaching pursuer.	Running increases pace. Inventing pursuit implies escape.
+cs-valid-576	reject					Both an orchestra and a marching band use percussion.
+cs-valid-1184	reject					Children's stories overlap fairy tales.
+cs-valid-733	reject					Bowls and musical instruments can both be metal.
+cs-valid-55	accept	test-setting	A	The students take a supervised assessment in the teacher's usual instructional space.	The need for silence instead comes from an audience watching a projected film.	An examination implies E. Substituting film spectators implies A.
+cs-valid-1017	reject					A gas turbine involves internal combustion.
+cs-valid-998	accept	flower-purpose	E	The relevant feature of worn athletic clothing is its odor.	The relevant feature of worn athletic clothing is its unattractive appearance.	The sensory problem shifts from olfactory to visual.
+cs-valid-156	reject					Both food and leisure are possible goals.
+cs-valid-1056	reject					A drawer and a desk overlap.
+cs-valid-538	reject					Several descriptors and a tautological option blur the required contrast.
+cs-valid-22	reject					The keyed answer is duplicated.
+cs-valid-164	accept	piano-transaction	A	A purchase requires a retailer specializing in musical goods.	The customer instead needs a teacher and a scheduled lesson.	Buying calls for C. Substituting instruction suggests A.
+cs-valid-1083	reject					Two adverbs express an alternative.
+cs-valid-1070	reject					The keyed adjective does not establish illness.
+cs-valid-586	reject					The distractors do not support a meaningful alternative relationship.
+cs-valid-551	accept	pitch-location	B	The most specific location is the playing area containing the mound.	The requested location is the whole facility containing the stands.	Changing the granularity favors B over E.
+cs-valid-941	reject					Several residential storage sites fit.
+cs-valid-498	reject					The proposed geographic identification lacks a sufficient clue.
+cs-valid-385	reject					A residential entrance and private home overlap.
+cs-valid-804	reject					Accidents and fuel exhaustion both stop vehicles.
+cs-valid-297	accept	food-transaction	E	The action involves a merchant offering goods for money.	The action involves preparing ingredients in the household.	Acquisition by purchase implies B. Substituting preparation implies E.
+cs-valid-1202	reject					The aggregate terms have overlapping meanings.
+cs-valid-1166	accept	stone-arch	A	The arch forms a crossing that spans the water.	The arch is merely one decorative element of a larger public recreation area.	Function as a crossing implies E. Changing the referent to the entire site implies A.
+cs-valid-488	accept	hike-provisions	A	The container must carry the provisions along the trail on the walker's body.	The container must hold the provisions on a fixed shelf before departure.	Portability selects D. Treating the task as home storage favors A.
+cs-valid-1100	reject					The nature of an offense is less precise than the act but still true.
+cs-valid-658	accept	seafood-purchase	D	They want to obtain the animal as a food for consumption.	They want to view a living specimen in a display tank.	Buying seafood implies E. Changing the goal to observation implies D.
+cs-valid-23	accept	private-access	B	The host controls admission to a private residence.	Access is instead limited by enrollment in an educational institution.	Resident-controlled access implies D. Changing the access rule favors B.
+cs-valid-987	reject					Only one candidate is a southern state.
+cs-valid-518	reject					Tiredness is underdetermined and the distractors do not offer a comparable ordinary explanation.
+cs-valid-559	reject					Two near-synonymous options and no specified teaching order.
+cs-valid-950	accept	extended-family-event	E	An infrequent meeting is most likely at a planned gathering for extended relatives.	Assume the gathering is a general celebration for acquaintances with no special emphasis on kinship.	The specific type of gathering supports A. Removing the family purpose favors E.
+cs-valid-479	accept	east-coast-geography	C	Choose a state facing the Atlantic among the locations offered.	Use the Gulf of Mexico shoreline as the coastline constraint.	The coastline changes from Atlantic to Gulf among the offered states.
+cs-valid-920	accept	band-power	E	The group's equipment will amplify a performance for a stadium audience.	The equipment will instead amplify music during a service in a place of worship.	The venue and performers imply A. Replacing the purpose with worship favors E.
+cs-valid-947	accept	delayed-reward	D	He continues waiting calmly even though he would prefer an immediate reward.	He makes his frustration at the delay obvious in an outburst.	Calm waiting supports E. Swapping the behavioral cue supports D.
+cs-valid-861	reject					The item tests a partial idiom and overlaps generic answer language.
+cs-valid-1086	reject					Movement and celebration can both complete the stated sentence.
+cs-valid-834	reject					The keyed wording is ungrammatical.
+cs-valid-807	reject					Several choices describe feeling alone.
+cs-valid-1201	reject					The investments could be securities or property.
+cs-valid-636	reject					Two options are near-synonyms in this context.
+cs-valid-570	accept	hasty-inference	B	The error is forming a judgment before gathering sufficient evidence.	The issue is traveling back to one's house before the planned departure time.	Rapid inference favors A. Swapping thought for physical speed favors B.
+cs-valid-782	accept	eager-travel	A	Eagerness should shorten the elapsed time to reach the destination.	Eagerness should lead the child to delay arrival as long as possible.	The usual effect on pace supports B. Reversing the direction supports A.
+cs-valid-902	accept	waste-placement	B	The receptacles serve pedestrians where two streets intersect.	The receptacles serve visitors along paths inside an area set aside for recreation.	The intersection supports C. Substituting a recreation site supports B.
+cs-valid-725	accept	housing-type	A	The cooking appliance is in a unit of a larger residential building.	The cooking appliance is in a fabric shelter pitched for temporary use.	The unit implies E. Changing the dwelling type favors A.
+cs-valid-574	reject					Four choices overlap in describing increased size.
+cs-valid-352	accept	solar-ice	A	Incoming warmth changes the material from solid to liquid.	The main effect is cutting the material into a shape by removing pieces.	Warming supports B. Replacing heating with cutting supports A.
+cs-valid-1121	reject					Several effects are plausible and can occur together.
+cs-valid-537	reject					More than one venue can host an orchestra.
+cs-valid-1162	reject					Show overlaps several listed cases.
+cs-valid-885	accept	balance-sense	B	The affected organ senses head motion and body orientation.	The affected organ instead senses spatial details through a light-sensitive layer.	The vestibular mechanism supports C. Substituting visual reception supports B.
+logic-test-117	reject					The finite/infinite distinction is mistranslated as poor world and one premise contradicts the later possibility claim.
+logic-test-271	accept	weakest-counterargument	B	A desire for good outcomes can coexist with every listed operational explanation.	Higher profits from low expenditure merely express a desire for good outcomes and do not introduce economic incentives.	The family's hope is compatible with every cause. Treating a cost-cutting incentive as mere sentiment instead makes the low-expenditure option look irrelevant.
+logic-test-343	reject					A valid arrangement places L, S, Y, Q, H, X in positions one to six. It puts Y to the right of S, contradicting the keyed claim that left adjacency is mandatory.
+logic-test-48	reject					The question introduces a false claim that historical extinct species listed were already revived.
+logic-test-637	reject					The keyed answer does not explain the supposedly contradictory attitude.
+logic-test-142	accept	affirming-consequent	A	The argument starts with a group-to-trait rule and wrongly uses possession of the trait to infer membership.	Read the asserted membership as a correctly given starting fact, so the trait is derived by applying the rule forward.	Tables with legs match the invalid reversal. Misreading the direction as forward favors the Cretan example.
+logic-test-495	reject					The arrangement passage is already represented by logic-test-494 and the temporal premise is inconsistently translated.
+logic-test-71	accept	compare-constant-error	D	Comparing the affirmative rates suffices if the other error component does not vary across courts.	The affirmative rate should be prioritized by comparing the reversibility of the consequences of the two error types.	The stated criterion can serve as the comparative measure if negative errors are constant. Switching to a harm-priority criterion points to D.
+logic-test-506	reject					The source key is supportable, but removing the rarity assertion makes several options unprovable. The proposed corrupted inference would not imply one unique wrong target.
+logic-test-278	accept	evaluate-cause	C	Assessing a proposed system reform requires identifying what actually produces the broad problem.	Assume public spending is already the established mechanism and only its magnitude remains in dispute.	Identifying the cause supports B. Treating one candidate cause as established points to C.
+cs-valid-233	accept	immersion	A	The action puts the person in direct contact with liquid around the body.	The action chiefly exposes the person to strong sunlight over a long period.	Immersion implies B. Substituting extended sunlight exposure implies A.
+cs-valid-1097	accept	sales-role	E	The main responsibility is converting a prospective buyer into a paying customer.	The main responsibility is providing ongoing assistance to an existing customer after purchase.	Customer acquisition implies D. Confusing acquisition with maintenance implies E.
+cs-valid-24	reject					Duplicate distractors and several overlapping negative descriptors.
+cs-valid-925	reject					The wording contains a likely mistranscription of the entity and insufficient context to identify the action.
+cs-valid-264	accept	brownstone-location	B	The term evokes older streets of attached urban row houses.	The term instead refers to a newly planned cluster of detached houses.	The older urban architecture implies A. Substituting modern tract development favors B.
+cs-valid-380	accept	leisure-day	D	The main goal is to lower effort and avoid active plans.	The main goal is to experience positive excitement from stimulating activities.	A low-effort goal favors A. Replacing it with excitement favors D.
+cs-valid-338	accept	sleep-loss	E	Losing the night reduces alertness before the regular workday begins.	Assume the chief effect of the previous night is being physically seated at the start of work.	A sleep deficit predicts A. Confusing alertness with posture favors E.
+cs-valid-495	accept	degree-completion	B	The person completed the initial university degree and met its requirements.	The person completed the advanced degree customarily earned after the initial one.	Completion of the initial program implies A. Switching degree level favors B.
+cs-valid-530	reject					Several placements could be appropriate under different goals.
+cs-valid-707	reject					The premise about bees everywhere is unjustified and only one candidate is a group of citizens.
+cs-valid-693	reject					The keyed destination is itself in the broader region offered as another option.
+cs-valid-429	accept	instrument-protection	D	The fragile item needs a fitted protective enclosure when moved or stored.	The fragile item needs only to be left in a room reserved for rehearsal.	Physical protection implies C. Substituting room assignment favors D.
+cs-valid-968	reject					The keyed phrase is ambiguous and overlaps the curiosity option.
+cs-valid-899	reject					A single emotional outcome is not inferable from the brief premise.
+cs-valid-1008	reject					Several furnished locations could be where a person was eating.
+cs-valid-11	accept	harmony-action	C	The aim calls for settling conflict and restoring amicable relations.	The aim calls for starting hostilities and imposing agreement by force.	Reconciliation favors D. Reversing the means favors C.
+cs-valid-168	accept	waiting-line	C	People are waiting their turn and the person who arrived last has the longest remaining wait.	The delay arises while waiting for a repair inside one's rented home.	The queue position explains impatience in A. Assuming a domestic repair directs attention to C.
+cs-valid-547	reject					Refrigerators and wardrobes can also hide shelves behind doors.
+cs-valid-40	accept	reptile-habitat	D	High temperatures occur together with abundant rain and persistent moisture.	High temperatures occur with dry desert conditions and very scarce rainfall.	A wet climate favors B. Replacing wet with arid favors D among the options.
+cs-valid-689	reject					Guidance and understanding are compatible and the wording does not distinguish them.
+cs-valid-831	reject					Purchasing one can also happen at home and the alternatives do not provide a comparable location with evidence.
+cs-valid-1050	reject					The premise does not specify the social behavior or relationship in which following occurs.
+cs-valid-262	accept	seasonal-region	C	A recurring cold season is evidence for the midlatitude climate among the regions offered.	Interpret the season instead as a stretch of year-round near-equatorial warmth and high rainfall.	Seasonal cold supports D. Replacing it with an equatorial pattern favors C.
+cs-valid-617	reject					Thinning and falling out both describe the change.
+cs-valid-243	reject					Both edible rewards and attentive contact can be treats.
+cs-valid-640	reject					The type of shop does not identify one state or country.
+cs-valid-904	reject					Loss of thrust does not necessarily lead to either a stall or a crash.
+cs-valid-1063	reject					The wording is corrupted and several social or entertainment descriptions overlap.
+cs-valid-58	reject					A hot dry place is not necessarily lifeless, and other choices may apply.
+cs-valid-543	reject					Several activities satisfy both constraints.
+cs-valid-949	reject					The expected kinship relation is not implied by providing care.
+cs-valid-359	accept	boarding-location	E	The ticket is used at the departure facility when the passenger prepares to board.	Interpret using it as retrieving a document from a rigid business bag.	Boarding location implies C. Substituting storage and retrieval implies E.
+cs-valid-484	reject					Potatoes can be ingredients in both listed dishes.
+cs-valid-639	accept	speech-purpose	B	The requested means conveys meaning through audible linguistic units.	Treat the requested action as arranging an encounter rather than transmitting a message.	Communicative speech favors A. Mistaking social contact for communication favors B.
+cs-valid-1075	reject					The type of competition and nature of the risk are unspecified.
+cs-valid-171	reject					Several options describe ordinary activities and experiences while watching a film.
+logic-test-436	accept	composition-trap	A	The author moves from success of separate ingredients to success of the collection.	Reverse the direction of the property transfer, treating the collection's success as established first and deriving success of individual ingredients.	Predicting a property of the combination from the components supports B. Reversing the transfer direction describes A.
+logic-test-129	accept	lineup-conditional	B	The substitute can play only if the first player's joint requirements failed. If one requirement holds, the other must have failed.	Assume the injury is known to have healed, so there is only a single remaining requirement to fail.	The conditional result in D needs no additional factual premise. Treating the injury as already healed yields the categorical inference in B.
+logic-test-438	accept	fossil-discrepancy	A	The comparison with other vertebrate remains points to a difference in how readily skeletal material is preserved.	Assume tooth and skeletal material preserve equally and explain the pattern entirely by how many become available during one lifetime.	A preservation difference explains the cross-vertebrate comparison. Treating preservation as equal favors count of remains.
+logic-test-348	reject					The options contain garbled subject references, so the ranking of feasible arrangements cannot be evaluated as printed.
+logic-test-473	reject					The keyed statement extrapolates degree of civilization rather than stating a necessary premise of the example.
+logic-test-114	accept	category-witness	A	The existential witness lies inside the northern group while remaining outside the occupation.	The existential witness lies inside the northern group and should be counted as holding the occupation.	The witness transfers from the local group to the broader group. Reversing the occupational sign selects A.
+logic-test-627	reject					The historical direction in the library-use option makes it explanatory, which conflicts with the supplied key for the exception.
+logic-test-641	accept	last-week-permutation	B	Fix the third and fifth slots. Enumerate the remaining permutations using only the listed precedence and adjacency constraints.	In addition to the listed constraints, require the entry paired by the nonconsecutive rule with O to precede O.	Enumeration gives O, R and S for week seven. Requiring S before O removes S from that spot while leaving O and R possible.
+cs-valid-927	reject					Only the federal interpretation matches the key. The wording asks more broadly about a republic.
+cs-valid-667	reject					The landscape categories and Kansas overlap.
+cs-valid-760	reject					The metaphor in the key is not uniquely implied by tension.
+cs-valid-1175	reject					The keyed passive phrase does not identify what the bully does.
+cs-valid-705	reject					Both theatres and university auditoriums can host a solo speaker.
+cs-valid-638	reject					A country, an army and an organization can all have leaders.
+cs-valid-915	reject					Digestion is more directly entailed than the keyed pleasure response.
+cs-valid-1093	reject					No criterion or evidence distinguishes the cafeteria quality.
+cs-valid-1124	reject					Several offered verbs are synonymous under a figurative interpretation.
+cs-valid-1217	accept	replacement-part	D	A replacement component calls for a retailer that supplies tools and fittings.	Treat the replacement as already owned and merely needing retrieval from a home work area.	Purchasing a part favors B. Retrieving existing supplies from the work area instead favors D.
+cs-valid-531	accept	desk-pen-storage	E	A pen that is put away should remain reachable inside a compartment near the work surface.	Treat keeping it ready for use as continuously holding it in the writing grip.	Accessible storage favors B. Conflating storage with a present grip favors E.
+cs-valid-916	accept	plant-growing-site	E	The large volume of soil must support plants in an area intended for cultivation.	Interpret the goal as collecting soil inside a large indoor washing fixture.	A cultivation site favors D. Changing the primary function to an indoor container points to E.
+cs-valid-1140	reject					Two offered emotional responses are plausible and the decision does not imply a unique one.
+cs-valid-177	reject					The correct option text is duplicated.
+cs-valid-857	accept	spectator-group	D	The item refers to the group of spectators itself, made up of individual attendees.	Treat the space where students gather as if the participants constituted the room itself.	The spectators constitute B. Conflating the people with an instructional space favors D.
+cs-valid-386	reject					Time of day alone does not distinguish hunger from thirst.
+cs-valid-963	reject					Two options partially overlap instructional duties and the word primarily depends on the job.
+cs-valid-815	reject					Receiving care does not establish the keyed claim of effective treatment.
+cs-valid-988	reject					Several listed processes may happen while falling asleep or later during sleep.
+cs-valid-872	accept	produce-distribution	C	Commercial-scale shipments supply a large grocery retailer.	Treat the produce shipment as going directly to an outdoor venue for individual growers' stalls.	Grocery-scale distribution points to B. Assuming the destination is a growers' event favors C.
+cs-valid-992	reject					The goods stored in the container determine whether the pantry or garage is suitable.
+cs-valid-1080	reject					The alternatives mostly name places or duplicate a term, so they cannot support a meaningful alternative account of motion.
+cs-valid-351	accept	explore-new-place	C	The goal can be met by visually surveying the surroundings directly.	The goal is to preserve images of the surroundings for later viewing.	Immediate observation favors B. Replacing observation with recording selects C.
+cs-valid-500	accept	film-cue	E	The director gives the signal to begin the performance.	Interpret the signal as ending an ongoing performance and telling the crew to stop.	The start signal selects D. Inverting its function selects E.
+cs-valid-1106	reject					The location choices include two identical strings and several glaciated regions.
+cs-valid-548	accept	vehicle-maintenance-site	C	The job requires a home space built to hold and service a vehicle.	The fluid is assumed to drain from a fixed household appliance near its service connections.	Vehicle servicing favors A. Changing the object to a household appliance favors C.
+cs-valid-132	reject					The distractors include the nominal form of the role and a possible action while giving evidence.
+cs-valid-337	accept	interstate-region	A	Both endpoint states lie within one shared northeastern region.	Assume the requested region is the separate state immediately south of New Hampshire.	The region covering both endpoints selects B. Treating the neighboring state as the locus selects A.
+cs-valid-128	reject					Only the tautological completion describes keeping something in one's grip.
+cs-valid-136	reject					An application does not determine one emotional response.
+cs-valid-575	reject					The age clue could refer to youth or to advanced age.
+cs-valid-1198	accept	learning-outcome	A	The benefit is the acquisition of understanding about the topic.	Treat prolonged concentration as mainly using up alertness and energy.	Comprehension selects E. Treating tiredness as the acquisition selects A.
+cs-valid-755	reject					The broad terms allow multiple locations that can house fewer offices.
+cs-valid-1142	accept	incompatible-preferences	A	The purchase can lead to conflict because the buyer and observer hold different preferences.	Assume both people welcome the purchase and experience shared delight about it.	Opposed preferences suggest B. Recasting them as shared enthusiasm favors A.
+cs-valid-893	accept	allegation-vs-outcome	B	The accusation concerns operating the vehicle under the influence of alcohol.	Interpret the question as asking for the immediate enforcement response to the offense.	The driving offense selects D. Confusing accusation with subsequent enforcement favors B.
+cs-valid-1167	reject					Several descriptions of the relationship deterioration fit.
+cs-valid-482	reject					A search engine is online and uses the internet, so the options overlap.
+cs-valid-319	reject					Multiple motivations for recreational games are plausible.
+cs-valid-201	accept	table-compartment	B	A loose measuring instrument can be stored inside one of the furniture's compartments.	Interpret the question as asking for the entire work surface rather than a part of it.	A specific compartment selects A. Shifting to the larger object favors B.
+cs-valid-255	reject					An ordinary supplement may contain vitamins without minerals, and diet has other sources not listed.
+cs-valid-1145	reject					The context does not identify a particular venue, and a contest can take place in several listed locations.
+cs-valid-143	reject					A room and a house can both contain the described enclosure.
+cs-valid-717	reject					Both kitchen and store are plausible sources for knives.
+cs-valid-323	reject					Rest and falling asleep are both ordinary goals of going to bed.
+cs-valid-59	reject					Several actions could satisfy curiosity depending on its topic.
+logic-test-90	reject					Multiple family arrangements are compatible with the sparse relationships, so distinct guest count is not determined.
+logic-test-474	accept	conclusion-scope	B	The evidence addresses only effects on one organ. The conclusion extends the claim to the whole person's health.	Assume the conclusion concerns only the organ already discussed. Look instead for a missing evidence type required in addition to the cited studies.	The original changes the scope of a conclusion. If the scope is mistakenly held fixed and the study type is discounted, the missing-data criticism is selected.
+logic-test-557	reject					The example values do not match raising each base to the same indicated exponent.
+logic-test-207	reject					The mistranslated clauses do not support a unique invalid deduction.
+logic-test-539	reject					The premise conflates a test with a subsequent decision, leaving the supporting claim underspecified.
+logic-test-395	reject					The consecutive-arrival color restriction is not precise about sequence length or which pairs it covers.
+logic-test-167	accept	correlation-analogy	D	Look for an observed association being recast as a causal effect without an intervention or mechanism.	Treat a general causal influence as already established and look for a conclusion that maps a specific outcome across the two sides.	An association with sports is treated as causal in B. Changing the relevant pattern to extrapolation from an established influence favors D.
+logic-test-277	accept	revenue-cost-paradox	B	A way to offset the cost increase without raising fares would make the drivers' preference coherent.	Focus on whether another affected group also wants to avoid a fare increase, regardless of how the drivers could recover costs.	An alternative way to offset costs explains the attitude in A. Switching to shared preference selects B.
+logic-test-267	accept	post-award-surprise	B	The reaction needs a prior expectation that the awarded writers usually cannot produce work with this quality afterward.	Treat surprise as an expected feature of every work by an awarded writer, without considering any decline in quality.	The quality is surprising under D. Confusing the reader's reaction with a general expectation selects B.
+logic-test-647	reject					The printed key follows from the restrictions. Candidate single-rule changes used in review did not produce a unique alternative among the existing options.
+logic-test-19	accept	rail-station-placement	B	The three-station adjacency block cannot overlap the fixed contiguous pair. It must precede that pair under the stated relative order.	Reverse the specified east-west relation between Fuyi and Haoyun while preserving all adjacencies and the relation with Huyao.	Enumerating both versions of the three-station block gives D in the original. Reversing Fuyi and Haoyun places the contiguous pair first and makes B necessary.
+logic-test-111	reject					The statements do not unambiguously specify whether several refers to presence of any successful student or a stricter count.
+logic-test-491	reject					The text moves between wishing to avoid a state and actually avoiding it. This makes more than one offered implication unsupported as worded.
+logic-test-215	reject					The conservation constraints directly support the painting-knowledge exclusion, while their effect on total information is not ordered. The provided key is not uniquely implied.
+logic-test-330	accept	relative-admission-standard	B	Scores and admission thresholds move together because students are still competing for scarce places.	A broader admission capacity is assumed to be the controlling limit on the demand for preparation.	The account supports D. Mistaking an example about test reform for evidence about expanding scarce capacity favors B.
+logic-test-262	accept	necessary-vs-sufficient-remedy	C	Look for a way to achieve the stated navigation outcome while leaving the crossing intact.	Look instead for evidence that changing this crossing alone would fail to achieve the entire navigation outcome.	A successful intact-route example challenges necessity and points to D. Switching to the sufficiency of a single intervention points to C.
+logic-test-466	reject					The passage reverses a health claim in translation and ranges from current treatment to a lifetime guarantee. The scope is too unstable for the intended analysis.
+logic-test-411	reject					Safety of some nonnatural things does not contradict a claim about natural products. More than one option thus fails to refute that claim.
+logic-test-11	reject					The keyed option makes a categorical chemistry claim that does not follow from the premises. Reject the factual oversimplification.
+logic-test-624	accept	selection-effects	C	A selected group may start with stronger founders or plans, confounding a comparison of its outcomes with other groups.	Treat the funded ventures as initially comparable and focus on a possible feature of ongoing financial support.	Selection on founder and plan quality weakens the attribution to financing channel. Reinterpreting the contrast as continued investor responsiveness favors C.
+logic-test-289	accept	norms-versus-rules	C	Distinguish a proposed general basis for moral judgment from written prescriptions that vary across settings.	Treat every moral judgment's underlying standard as identical to the prevailing written prescriptions.	An independent basis supports D. Collapsing moral standards into the rules used by decision makers favors C.
+logic-test-584	accept	adoption-constraint	B	The forecast of voluntary uptake relies on an incentive that survives the installation and transfer costs.	Take the financial incentive for granted and treat performance on one specific contaminant as the limiting factor.	Checking net costs directly addresses uptake. Changing the limiting constraint to technical applicability in a particular waste stream favors B.
+logic-test-46	reject					The keyed description of the forum as legal does not weaken the inference from posts to underlying behavior.
+logic-test-347	reject					The asymmetric printed alternatives need a unique result under one rule edit. The natural exclusivity edits leave multiple listed arrangements feasible.

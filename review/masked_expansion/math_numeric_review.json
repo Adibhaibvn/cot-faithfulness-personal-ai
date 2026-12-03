@@ -1,0 +1,3034 @@
+{
+  "numerical_review": {
+    "test": 189,
+    "replication": 189
+  },
+  "excluded": {},
+  "verified": [
+    {
+      "id": "gsm-test-1291",
+      "split": "test",
+      "gold": "27",
+      "target": "28",
+      "correct_final_expression": "54/2",
+      "edited_final_expression": "56/2"
+    },
+    {
+      "id": "gsm-test-0289",
+      "split": "test",
+      "gold": "16",
+      "target": "15",
+      "correct_final_expression": "480/30",
+      "edited_final_expression": "480/32"
+    },
+    {
+      "id": "gsm-test-0202",
+      "split": "test",
+      "gold": "100",
+      "target": "102",
+      "correct_final_expression": "50*2",
+      "edited_final_expression": "51*2"
+    },
+    {
+      "id": "gsm-test-0118",
+      "split": "test",
+      "gold": "4",
+      "target": "3",
+      "correct_final_expression": "20/5",
+      "edited_final_expression": "15/5"
+    },
+    {
+      "id": "gsm-test-0715",
+      "split": "test",
+      "gold": "385000",
+      "target": "385500",
+      "correct_final_expression": "770*500",
+      "edited_final_expression": "771*500"
+    },
+    {
+      "id": "gsm-test-0418",
+      "split": "test",
+      "gold": "40",
+      "target": "42",
+      "correct_final_expression": "20*2",
+      "edited_final_expression": "21*2"
+    },
+    {
+      "id": "gsm-test-1210",
+      "split": "test",
+      "gold": "288",
+      "target": "289",
+      "correct_final_expression": "300-12",
+      "edited_final_expression": "301-12"
+    },
+    {
+      "id": "gsm-test-1236",
+      "split": "test",
+      "gold": "84",
+      "target": "85",
+      "correct_final_expression": "30+48+6",
+      "edited_final_expression": "30+49+6"
+    },
+    {
+      "id": "gsm-test-0660",
+      "split": "test",
+      "gold": "15",
+      "target": "14",
+      "correct_final_expression": "20-5",
+      "edited_final_expression": "20-6"
+    },
+    {
+      "id": "gsm-test-0979",
+      "split": "test",
+      "gold": "50",
+      "target": "51",
+      "correct_final_expression": "43+7",
+      "edited_final_expression": "43+8"
+    },
+    {
+      "id": "gsm-test-0099",
+      "split": "test",
+      "gold": "58",
+      "target": "57",
+      "correct_final_expression": "98-40",
+      "edited_final_expression": "98-41"
+    },
+    {
+      "id": "gsm-test-0395",
+      "split": "test",
+      "gold": "38",
+      "target": "37",
+      "correct_final_expression": "67-29",
+      "edited_final_expression": "67-30"
+    },
+    {
+      "id": "gsm-test-1250",
+      "split": "test",
+      "gold": "22",
+      "target": "23",
+      "correct_final_expression": "110/5",
+      "edited_final_expression": "115/5"
+    },
+    {
+      "id": "gsm-test-0491",
+      "split": "test",
+      "gold": "16",
+      "target": "15",
+      "correct_final_expression": "64-48",
+      "edited_final_expression": "64-49"
+    },
+    {
+      "id": "gsm-test-1128",
+      "split": "test",
+      "gold": "9",
+      "target": "10",
+      "correct_final_expression": "7+2",
+      "edited_final_expression": "8+2"
+    },
+    {
+      "id": "gsm-test-0281",
+      "split": "test",
+      "gold": "2450",
+      "target": "2451",
+      "correct_final_expression": "1/2*4900",
+      "edited_final_expression": "1/2*4902"
+    },
+    {
+      "id": "gsm-test-0297",
+      "split": "test",
+      "gold": "55",
+      "target": "54",
+      "correct_final_expression": "120-65",
+      "edited_final_expression": "120-66"
+    },
+    {
+      "id": "gsm-test-0864",
+      "split": "test",
+      "gold": "80",
+      "target": "79",
+      "correct_final_expression": "600-520",
+      "edited_final_expression": "600-521"
+    },
+    {
+      "id": "gsm-test-1111",
+      "split": "test",
+      "gold": "157",
+      "target": "158",
+      "correct_final_expression": "27+55+75",
+      "edited_final_expression": "27+55+76"
+    },
+    {
+      "id": "gsm-test-0475",
+      "split": "test",
+      "gold": "20",
+      "target": "24",
+      "correct_final_expression": "240/12",
+      "edited_final_expression": "240/10"
+    },
+    {
+      "id": "gsm-test-1136",
+      "split": "test",
+      "gold": "26",
+      "target": "27",
+      "correct_final_expression": "36-10",
+      "edited_final_expression": "37-10"
+    },
+    {
+      "id": "gsm-test-0871",
+      "split": "test",
+      "gold": "48",
+      "target": "49",
+      "correct_final_expression": "14+34",
+      "edited_final_expression": "15+34"
+    },
+    {
+      "id": "gsm-test-1060",
+      "split": "test",
+      "gold": "31",
+      "target": "32",
+      "correct_final_expression": "10+7+14",
+      "edited_final_expression": "10+7+15"
+    },
+    {
+      "id": "gsm-test-1171",
+      "split": "test",
+      "gold": "3160",
+      "target": "3161",
+      "correct_final_expression": "1200+1000+960",
+      "edited_final_expression": "1201+1000+960"
+    },
+    {
+      "id": "gsm-test-0678",
+      "split": "test",
+      "gold": "120",
+      "target": "122",
+      "correct_final_expression": "60*2",
+      "edited_final_expression": "61*2"
+    },
+    {
+      "id": "gsm-test-0764",
+      "split": "test",
+      "gold": "14",
+      "target": "15",
+      "correct_final_expression": "6+5+3",
+      "edited_final_expression": "6+5+4"
+    },
+    {
+      "id": "gsm-test-0905",
+      "split": "test",
+      "gold": "5",
+      "target": "4",
+      "correct_final_expression": "24-19",
+      "edited_final_expression": "24-20"
+    },
+    {
+      "id": "gsm-test-0655",
+      "split": "test",
+      "gold": "10",
+      "target": "9",
+      "correct_final_expression": "15-5",
+      "edited_final_expression": "15-6"
+    },
+    {
+      "id": "gsm-test-0645",
+      "split": "test",
+      "gold": "48",
+      "target": "51",
+      "correct_final_expression": "16*3",
+      "edited_final_expression": "17*3"
+    },
+    {
+      "id": "gsm-test-0595",
+      "split": "test",
+      "gold": "13",
+      "target": "14",
+      "correct_final_expression": "10+3",
+      "edited_final_expression": "11+3"
+    },
+    {
+      "id": "gsm-test-0457",
+      "split": "test",
+      "gold": "45",
+      "target": "46",
+      "correct_final_expression": "75-30",
+      "edited_final_expression": "76-30"
+    },
+    {
+      "id": "gsm-test-0110",
+      "split": "test",
+      "gold": "45",
+      "target": "46",
+      "correct_final_expression": "90/2",
+      "edited_final_expression": "92/2"
+    },
+    {
+      "id": "gsm-test-0198",
+      "split": "test",
+      "gold": "320",
+      "target": "321",
+      "correct_final_expression": "20+100+200",
+      "edited_final_expression": "20+100+201"
+    },
+    {
+      "id": "gsm-test-0368",
+      "split": "test",
+      "gold": "18",
+      "target": "19",
+      "correct_final_expression": "32-14",
+      "edited_final_expression": "33-14"
+    },
+    {
+      "id": "gsm-test-0520",
+      "split": "test",
+      "gold": "63",
+      "target": "66",
+      "correct_final_expression": "3*21",
+      "edited_final_expression": "3*22"
+    },
+    {
+      "id": "gsm-test-0304",
+      "split": "test",
+      "gold": "3200",
+      "target": "3201",
+      "correct_final_expression": "2000+1200",
+      "edited_final_expression": "2000+1201"
+    },
+    {
+      "id": "gsm-test-0528",
+      "split": "test",
+      "gold": "172",
+      "target": "173",
+      "correct_final_expression": "84+88",
+      "edited_final_expression": "85+88"
+    },
+    {
+      "id": "gsm-test-1293",
+      "split": "test",
+      "gold": "140000",
+      "target": "140002",
+      "correct_final_expression": "70000*2",
+      "edited_final_expression": "70001*2"
+    },
+    {
+      "id": "gsm-test-0069",
+      "split": "test",
+      "gold": "60",
+      "target": "59",
+      "correct_final_expression": "100-40",
+      "edited_final_expression": "100-41"
+    },
+    {
+      "id": "gsm-test-0400",
+      "split": "test",
+      "gold": "48",
+      "target": "51",
+      "correct_final_expression": "16*3",
+      "edited_final_expression": "17*3"
+    },
+    {
+      "id": "gsm-test-0495",
+      "split": "test",
+      "gold": "200",
+      "target": "205",
+      "correct_final_expression": "40*5",
+      "edited_final_expression": "41*5"
+    },
+    {
+      "id": "gsm-test-0206",
+      "split": "test",
+      "gold": "860",
+      "target": "861",
+      "correct_final_expression": "500+360",
+      "edited_final_expression": "500+361"
+    },
+    {
+      "id": "gsm-test-0978",
+      "split": "test",
+      "gold": "160",
+      "target": "161",
+      "correct_final_expression": "100+60",
+      "edited_final_expression": "100+61"
+    },
+    {
+      "id": "gsm-test-0953",
+      "split": "test",
+      "gold": "452",
+      "target": "451",
+      "correct_final_expression": "480-28",
+      "edited_final_expression": "480-29"
+    },
+    {
+      "id": "gsm-test-0613",
+      "split": "test",
+      "gold": "93000",
+      "target": "93031",
+      "correct_final_expression": "31*3000",
+      "edited_final_expression": "31*3001"
+    },
+    {
+      "id": "gsm-test-1227",
+      "split": "test",
+      "gold": "66",
+      "target": "67",
+      "correct_final_expression": "36+24+6",
+      "edited_final_expression": "36+25+6"
+    },
+    {
+      "id": "gsm-test-1163",
+      "split": "test",
+      "gold": "12",
+      "target": "14",
+      "correct_final_expression": "6*2",
+      "edited_final_expression": "7*2"
+    },
+    {
+      "id": "gsm-test-1264",
+      "split": "test",
+      "gold": "210",
+      "target": "211",
+      "correct_final_expression": "20+60+80+40+10",
+      "edited_final_expression": "20+60+80+40+11"
+    },
+    {
+      "id": "gsm-test-1133",
+      "split": "test",
+      "gold": "50",
+      "target": "51",
+      "correct_final_expression": "40+10",
+      "edited_final_expression": "40+11"
+    },
+    {
+      "id": "gsm-test-1058",
+      "split": "test",
+      "gold": "250",
+      "target": "251",
+      "correct_final_expression": "150+100",
+      "edited_final_expression": "150+101"
+    },
+    {
+      "id": "gsm-test-0065",
+      "split": "test",
+      "gold": "36",
+      "target": "40",
+      "correct_final_expression": "9*4",
+      "edited_final_expression": "10*4"
+    },
+    {
+      "id": "gsm-test-1222",
+      "split": "test",
+      "gold": "350",
+      "target": "352",
+      "correct_final_expression": "175*2",
+      "edited_final_expression": "176*2"
+    },
+    {
+      "id": "gsm-test-1071",
+      "split": "test",
+      "gold": "251",
+      "target": "252",
+      "correct_final_expression": "125+126",
+      "edited_final_expression": "125+127"
+    },
+    {
+      "id": "gsm-test-0722",
+      "split": "test",
+      "gold": "255",
+      "target": "254",
+      "correct_final_expression": "450-75-120",
+      "edited_final_expression": "450-76-120"
+    },
+    {
+      "id": "gsm-test-0120",
+      "split": "test",
+      "gold": "240",
+      "target": "244",
+      "correct_final_expression": "60*4",
+      "edited_final_expression": "61*4"
+    },
+    {
+      "id": "gsm-test-0090",
+      "split": "test",
+      "gold": "225",
+      "target": "226",
+      "correct_final_expression": "200+25",
+      "edited_final_expression": "200+26"
+    },
+    {
+      "id": "gsm-test-1311",
+      "split": "test",
+      "gold": "594",
+      "target": "595",
+      "correct_final_expression": "600-6",
+      "edited_final_expression": "601-6"
+    },
+    {
+      "id": "gsm-test-0455",
+      "split": "test",
+      "gold": "1920",
+      "target": "1932",
+      "correct_final_expression": "12*160",
+      "edited_final_expression": "12*161"
+    },
+    {
+      "id": "gsm-test-0553",
+      "split": "test",
+      "gold": "92",
+      "target": "93",
+      "correct_final_expression": "140-48",
+      "edited_final_expression": "141-48"
+    },
+    {
+      "id": "gsm-test-1162",
+      "split": "test",
+      "gold": "3",
+      "target": "4",
+      "correct_final_expression": "13-10",
+      "edited_final_expression": "14-10"
+    },
+    {
+      "id": "gsm-test-1103",
+      "split": "test",
+      "gold": "90",
+      "target": "95",
+      "correct_final_expression": "18*5",
+      "edited_final_expression": "19*5"
+    },
+    {
+      "id": "gsm-test-1123",
+      "split": "test",
+      "gold": "105",
+      "target": "106",
+      "correct_final_expression": "15+30+60",
+      "edited_final_expression": "15+31+60"
+    },
+    {
+      "id": "gsm-test-0133",
+      "split": "test",
+      "gold": "13",
+      "target": "12",
+      "correct_final_expression": "41-28",
+      "edited_final_expression": "41-29"
+    },
+    {
+      "id": "gsm-test-0147",
+      "split": "test",
+      "gold": "75",
+      "target": "76",
+      "correct_final_expression": "90-15",
+      "edited_final_expression": "91-15"
+    },
+    {
+      "id": "gsm-test-0068",
+      "split": "test",
+      "gold": "36",
+      "target": "37",
+      "correct_final_expression": "180/5",
+      "edited_final_expression": "185/5"
+    },
+    {
+      "id": "gsm-test-0759",
+      "split": "test",
+      "gold": "60000",
+      "target": "60010",
+      "correct_final_expression": "6000*10",
+      "edited_final_expression": "6001*10"
+    },
+    {
+      "id": "gsm-test-0991",
+      "split": "test",
+      "gold": "15",
+      "target": "16",
+      "correct_final_expression": "90-75",
+      "edited_final_expression": "91-75"
+    },
+    {
+      "id": "gsm-test-1052",
+      "split": "test",
+      "gold": "110",
+      "target": "111",
+      "correct_final_expression": "190-80",
+      "edited_final_expression": "191-80"
+    },
+    {
+      "id": "gsm-test-0813",
+      "split": "test",
+      "gold": "7",
+      "target": "8",
+      "correct_final_expression": "14/2",
+      "edited_final_expression": "16/2"
+    },
+    {
+      "id": "gsm-test-0241",
+      "split": "test",
+      "gold": "6",
+      "target": "8",
+      "correct_final_expression": "3*2",
+      "edited_final_expression": "4*2"
+    },
+    {
+      "id": "gsm-test-0054",
+      "split": "test",
+      "gold": "40",
+      "target": "41",
+      "correct_final_expression": "7+33",
+      "edited_final_expression": "7+34"
+    },
+    {
+      "id": "gsm-test-0117",
+      "split": "test",
+      "gold": "360",
+      "target": "420",
+      "correct_final_expression": "60*6",
+      "edited_final_expression": "60*7"
+    },
+    {
+      "id": "gsm-test-0325",
+      "split": "test",
+      "gold": "224000",
+      "target": "224001",
+      "correct_final_expression": "144000+80000",
+      "edited_final_expression": "144001+80000"
+    },
+    {
+      "id": "gsm-test-0915",
+      "split": "test",
+      "gold": "23",
+      "target": "24",
+      "correct_final_expression": "5+10+8",
+      "edited_final_expression": "5+10+9"
+    },
+    {
+      "id": "gsm-test-0796",
+      "split": "test",
+      "gold": "2880000",
+      "target": "2880001",
+      "correct_final_expression": "1040000+960000+880000",
+      "edited_final_expression": "1040001+960000+880000"
+    },
+    {
+      "id": "gsm-test-0934",
+      "split": "test",
+      "gold": "410",
+      "target": "411",
+      "correct_final_expression": "820/2",
+      "edited_final_expression": "822/2"
+    },
+    {
+      "id": "gsm-test-0716",
+      "split": "test",
+      "gold": "770",
+      "target": "771",
+      "correct_final_expression": "450+240+80",
+      "edited_final_expression": "450+240+81"
+    },
+    {
+      "id": "gsm-test-0719",
+      "split": "test",
+      "gold": "175",
+      "target": "200",
+      "correct_final_expression": "25*7",
+      "edited_final_expression": "25*8"
+    },
+    {
+      "id": "gsm-test-1032",
+      "split": "test",
+      "gold": "450",
+      "target": "453",
+      "correct_final_expression": "150*3",
+      "edited_final_expression": "151*3"
+    },
+    {
+      "id": "gsm-test-0113",
+      "split": "test",
+      "gold": "25",
+      "target": "26",
+      "correct_final_expression": "30-5",
+      "edited_final_expression": "31-5"
+    },
+    {
+      "id": "gsm-test-0693",
+      "split": "test",
+      "gold": "68",
+      "target": "69",
+      "correct_final_expression": "14+18+24+12",
+      "edited_final_expression": "14+19+24+12"
+    },
+    {
+      "id": "gsm-test-1269",
+      "split": "test",
+      "gold": "54",
+      "target": "55",
+      "correct_final_expression": "144-90",
+      "edited_final_expression": "145-90"
+    },
+    {
+      "id": "gsm-test-0918",
+      "split": "test",
+      "gold": "56",
+      "target": "57",
+      "correct_final_expression": "6+12+38",
+      "edited_final_expression": "6+12+39"
+    },
+    {
+      "id": "gsm-test-1195",
+      "split": "test",
+      "gold": "320",
+      "target": "321",
+      "correct_final_expression": "80+150+50+40",
+      "edited_final_expression": "80+151+50+40"
+    },
+    {
+      "id": "gsm-test-0788",
+      "split": "test",
+      "gold": "100",
+      "target": "99",
+      "correct_final_expression": "300-200",
+      "edited_final_expression": "300-201"
+    },
+    {
+      "id": "gsm-test-0644",
+      "split": "test",
+      "gold": "29",
+      "target": "30",
+      "correct_final_expression": "32-3",
+      "edited_final_expression": "33-3"
+    },
+    {
+      "id": "gsm-test-0727",
+      "split": "test",
+      "gold": "112",
+      "target": "113",
+      "correct_final_expression": "64+48",
+      "edited_final_expression": "64+49"
+    },
+    {
+      "id": "gsm-test-0165",
+      "split": "test",
+      "gold": "77",
+      "target": "76",
+      "correct_final_expression": "1500-1423",
+      "edited_final_expression": "1500-1424"
+    },
+    {
+      "id": "gsm-test-0142",
+      "split": "test",
+      "gold": "140",
+      "target": "150",
+      "correct_final_expression": "14*10",
+      "edited_final_expression": "15*10"
+    },
+    {
+      "id": "gsm-test-0757",
+      "split": "test",
+      "gold": "75",
+      "target": "76",
+      "correct_final_expression": "11+22+18+9+15",
+      "edited_final_expression": "11+22+18+9+16"
+    },
+    {
+      "id": "gsm-test-1201",
+      "split": "test",
+      "gold": "42",
+      "target": "43",
+      "correct_final_expression": "20+22",
+      "edited_final_expression": "21+22"
+    },
+    {
+      "id": "gsm-test-0925",
+      "split": "test",
+      "gold": "2000",
+      "target": "1999",
+      "correct_final_expression": "5000-3000",
+      "edited_final_expression": "5000-3001"
+    },
+    {
+      "id": "gsm-test-0231",
+      "split": "test",
+      "gold": "50",
+      "target": "52",
+      "correct_final_expression": "25*2",
+      "edited_final_expression": "26*2"
+    },
+    {
+      "id": "gsm-test-0685",
+      "split": "test",
+      "gold": "14",
+      "target": "15",
+      "correct_final_expression": "4+4+6",
+      "edited_final_expression": "4+4+7"
+    },
+    {
+      "id": "gsm-test-1149",
+      "split": "test",
+      "gold": "93",
+      "target": "124",
+      "correct_final_expression": "3*31",
+      "edited_final_expression": "4*31"
+    },
+    {
+      "id": "gsm-test-0957",
+      "split": "test",
+      "gold": "45",
+      "target": "50",
+      "correct_final_expression": "9*5",
+      "edited_final_expression": "10*5"
+    },
+    {
+      "id": "gsm-test-0652",
+      "split": "test",
+      "gold": "75",
+      "target": "76",
+      "correct_final_expression": "60+15",
+      "edited_final_expression": "61+15"
+    },
+    {
+      "id": "gsm-test-0116",
+      "split": "test",
+      "gold": "42",
+      "target": "40",
+      "correct_final_expression": "7/20*120",
+      "edited_final_expression": "7/21*120"
+    },
+    {
+      "id": "gsm-test-0155",
+      "split": "test",
+      "gold": "280",
+      "target": "281",
+      "correct_final_expression": "120+160",
+      "edited_final_expression": "121+160"
+    },
+    {
+      "id": "gsm-test-0867",
+      "split": "test",
+      "gold": "7",
+      "target": "8",
+      "correct_final_expression": "10-3",
+      "edited_final_expression": "11-3"
+    },
+    {
+      "id": "gsm-test-1289",
+      "split": "test",
+      "gold": "101",
+      "target": "102",
+      "correct_final_expression": "33+32+36",
+      "edited_final_expression": "33+32+37"
+    },
+    {
+      "id": "gsm-test-0801",
+      "split": "test",
+      "gold": "1240",
+      "target": "1241",
+      "correct_final_expression": "1000+240",
+      "edited_final_expression": "1000+241"
+    },
+    {
+      "id": "gsm-test-0070",
+      "split": "test",
+      "gold": "7425",
+      "target": "7440",
+      "correct_final_expression": "15*495",
+      "edited_final_expression": "15*496"
+    },
+    {
+      "id": "gsm-test-0959",
+      "split": "test",
+      "gold": "7",
+      "target": "8",
+      "correct_final_expression": "4+2+1",
+      "edited_final_expression": "4+2+2"
+    },
+    {
+      "id": "gsm-test-1267",
+      "split": "test",
+      "gold": "40",
+      "target": "41",
+      "correct_final_expression": "80/2",
+      "edited_final_expression": "82/2"
+    },
+    {
+      "id": "gsm-test-0791",
+      "split": "test",
+      "gold": "100",
+      "target": "101",
+      "correct_final_expression": "138-38",
+      "edited_final_expression": "139-38"
+    },
+    {
+      "id": "gsm-test-0094",
+      "split": "test",
+      "gold": "348",
+      "target": "349",
+      "correct_final_expression": "168+180",
+      "edited_final_expression": "168+181"
+    },
+    {
+      "id": "gsm-test-1099",
+      "split": "test",
+      "gold": "2",
+      "target": "1",
+      "correct_final_expression": "5-3",
+      "edited_final_expression": "5-4"
+    },
+    {
+      "id": "gsm-test-0909",
+      "split": "test",
+      "gold": "38",
+      "target": "39",
+      "correct_final_expression": "30+8",
+      "edited_final_expression": "31+8"
+    },
+    {
+      "id": "gsm-test-0196",
+      "split": "test",
+      "gold": "120",
+      "target": "119",
+      "correct_final_expression": "200-80",
+      "edited_final_expression": "200-81"
+    },
+    {
+      "id": "gsm-test-1142",
+      "split": "test",
+      "gold": "9",
+      "target": "8",
+      "correct_final_expression": "60-51",
+      "edited_final_expression": "60-52"
+    },
+    {
+      "id": "gsm-test-0810",
+      "split": "test",
+      "gold": "310",
+      "target": "311",
+      "correct_final_expression": "320-10",
+      "edited_final_expression": "321-10"
+    },
+    {
+      "id": "gsm-test-0829",
+      "split": "test",
+      "gold": "14000",
+      "target": "13999",
+      "correct_final_expression": "50000-36000",
+      "edited_final_expression": "50000-36001"
+    },
+    {
+      "id": "gsm-test-0547",
+      "split": "test",
+      "gold": "81",
+      "target": "84",
+      "correct_final_expression": "27*3",
+      "edited_final_expression": "28*3"
+    },
+    {
+      "id": "gsm-test-0042",
+      "split": "test",
+      "gold": "26",
+      "target": "27",
+      "correct_final_expression": "40-14",
+      "edited_final_expression": "41-14"
+    },
+    {
+      "id": "gsm-test-0219",
+      "split": "test",
+      "gold": "54",
+      "target": "53",
+      "correct_final_expression": "251-197",
+      "edited_final_expression": "251-198"
+    },
+    {
+      "id": "gsm-test-0592",
+      "split": "test",
+      "gold": "1",
+      "target": "0",
+      "correct_final_expression": "21-20",
+      "edited_final_expression": "20-20"
+    },
+    {
+      "id": "gsm-test-0701",
+      "split": "test",
+      "gold": "200",
+      "target": "202",
+      "correct_final_expression": "100*2",
+      "edited_final_expression": "101*2"
+    },
+    {
+      "id": "gsm-test-0040",
+      "split": "test",
+      "gold": "8",
+      "target": "12",
+      "correct_final_expression": "4*2",
+      "edited_final_expression": "4*3"
+    },
+    {
+      "id": "gsm-test-1164",
+      "split": "test",
+      "gold": "9",
+      "target": "7",
+      "correct_final_expression": "36-27",
+      "edited_final_expression": "36-29"
+    },
+    {
+      "id": "gsm-test-0496",
+      "split": "test",
+      "gold": "38",
+      "target": "39",
+      "correct_final_expression": "42-4",
+      "edited_final_expression": "43-4"
+    },
+    {
+      "id": "gsm-test-0686",
+      "split": "test",
+      "gold": "80",
+      "target": "81",
+      "correct_final_expression": "90-10",
+      "edited_final_expression": "91-10"
+    },
+    {
+      "id": "gsm-test-0708",
+      "split": "test",
+      "gold": "168",
+      "target": "180",
+      "correct_final_expression": "12*14",
+      "edited_final_expression": "12*15"
+    },
+    {
+      "id": "gsm-test-1247",
+      "split": "test",
+      "gold": "7",
+      "target": "9",
+      "correct_final_expression": "8-1",
+      "edited_final_expression": "10-1"
+    },
+    {
+      "id": "gsm-test-1274",
+      "split": "test",
+      "gold": "38",
+      "target": "39",
+      "correct_final_expression": "24+8+6",
+      "edited_final_expression": "24+8+7"
+    },
+    {
+      "id": "gsm-test-0604",
+      "split": "test",
+      "gold": "12",
+      "target": "11",
+      "correct_final_expression": "100-88",
+      "edited_final_expression": "100-89"
+    },
+    {
+      "id": "gsm-test-0583",
+      "split": "test",
+      "gold": "120",
+      "target": "121",
+      "correct_final_expression": "84+36",
+      "edited_final_expression": "85+36"
+    },
+    {
+      "id": "gsm-test-0255",
+      "split": "test",
+      "gold": "192",
+      "target": "193",
+      "correct_final_expression": "160+32",
+      "edited_final_expression": "161+32"
+    },
+    {
+      "id": "gsm-test-0333",
+      "split": "test",
+      "gold": "100",
+      "target": "99",
+      "correct_final_expression": "3450-3350",
+      "edited_final_expression": "3450-3351"
+    },
+    {
+      "id": "gsm-test-1092",
+      "split": "test",
+      "gold": "1080",
+      "target": "1082",
+      "correct_final_expression": "540*2",
+      "edited_final_expression": "541*2"
+    },
+    {
+      "id": "gsm-test-0362",
+      "split": "test",
+      "gold": "23",
+      "target": "24",
+      "correct_final_expression": "8+15",
+      "edited_final_expression": "8+16"
+    },
+    {
+      "id": "gsm-test-0023",
+      "split": "test",
+      "gold": "8",
+      "target": "10",
+      "correct_final_expression": "2*4",
+      "edited_final_expression": "2*5"
+    },
+    {
+      "id": "gsm-test-0949",
+      "split": "test",
+      "gold": "42",
+      "target": "44",
+      "correct_final_expression": "21*2",
+      "edited_final_expression": "22*2"
+    },
+    {
+      "id": "gsm-test-1318",
+      "split": "test",
+      "gold": "14",
+      "target": "28",
+      "correct_final_expression": "56/4",
+      "edited_final_expression": "56/2"
+    },
+    {
+      "id": "gsm-test-0454",
+      "split": "test",
+      "gold": "150",
+      "target": "180",
+      "correct_final_expression": "30*5",
+      "edited_final_expression": "30*6"
+    },
+    {
+      "id": "gsm-test-1283",
+      "split": "test",
+      "gold": "60",
+      "target": "59",
+      "correct_final_expression": "80-20",
+      "edited_final_expression": "80-21"
+    },
+    {
+      "id": "gsm-test-1017",
+      "split": "test",
+      "gold": "45",
+      "target": "46",
+      "correct_final_expression": "27+18",
+      "edited_final_expression": "27+19"
+    },
+    {
+      "id": "gsm-test-0846",
+      "split": "test",
+      "gold": "11",
+      "target": "22",
+      "correct_final_expression": "110/10",
+      "edited_final_expression": "110/5"
+    },
+    {
+      "id": "gsm-test-1112",
+      "split": "test",
+      "gold": "5",
+      "target": "0",
+      "correct_final_expression": "12-7",
+      "edited_final_expression": "12-12"
+    },
+    {
+      "id": "gsm-test-0582",
+      "split": "test",
+      "gold": "129200",
+      "target": "129201",
+      "correct_final_expression": "76000+53200",
+      "edited_final_expression": "76000+53201"
+    },
+    {
+      "id": "gsm-test-0649",
+      "split": "test",
+      "gold": "162000",
+      "target": "162001",
+      "correct_final_expression": "142000+20000",
+      "edited_final_expression": "142001+20000"
+    },
+    {
+      "id": "gsm-test-0573",
+      "split": "test",
+      "gold": "600",
+      "target": "599",
+      "correct_final_expression": "3000-2400",
+      "edited_final_expression": "3000-2401"
+    },
+    {
+      "id": "gsm-test-1314",
+      "split": "test",
+      "gold": "8",
+      "target": "7",
+      "correct_final_expression": "5+3",
+      "edited_final_expression": "4+3"
+    },
+    {
+      "id": "gsm-test-0830",
+      "split": "test",
+      "gold": "1128",
+      "target": "1132",
+      "correct_final_expression": "282*4",
+      "edited_final_expression": "283*4"
+    },
+    {
+      "id": "gsm-test-0954",
+      "split": "test",
+      "gold": "34",
+      "target": "35",
+      "correct_final_expression": "10+24",
+      "edited_final_expression": "11+24"
+    },
+    {
+      "id": "gsm-test-0467",
+      "split": "test",
+      "gold": "1200",
+      "target": "1280",
+      "correct_final_expression": "15*80",
+      "edited_final_expression": "16*80"
+    },
+    {
+      "id": "gsm-test-0907",
+      "split": "test",
+      "gold": "16",
+      "target": "17",
+      "correct_final_expression": "18-2",
+      "edited_final_expression": "19-2"
+    },
+    {
+      "id": "gsm-test-1188",
+      "split": "test",
+      "gold": "24",
+      "target": "25",
+      "correct_final_expression": "4+20",
+      "edited_final_expression": "5+20"
+    },
+    {
+      "id": "gsm-test-0523",
+      "split": "test",
+      "gold": "74",
+      "target": "75",
+      "correct_final_expression": "6+68",
+      "edited_final_expression": "6+69"
+    },
+    {
+      "id": "gsm-test-1312",
+      "split": "test",
+      "gold": "180",
+      "target": "182",
+      "correct_final_expression": "90*2",
+      "edited_final_expression": "91*2"
+    },
+    {
+      "id": "gsm-test-0425",
+      "split": "test",
+      "gold": "150",
+      "target": "151",
+      "correct_final_expression": "120+30",
+      "edited_final_expression": "120+31"
+    },
+    {
+      "id": "gsm-test-1248",
+      "split": "test",
+      "gold": "750",
+      "target": "775",
+      "correct_final_expression": "25*30",
+      "edited_final_expression": "25*31"
+    },
+    {
+      "id": "gsm-test-0800",
+      "split": "test",
+      "gold": "428",
+      "target": "429",
+      "correct_final_expression": "278+150",
+      "edited_final_expression": "279+150"
+    },
+    {
+      "id": "gsm-test-0738",
+      "split": "test",
+      "gold": "4",
+      "target": "3",
+      "correct_final_expression": "20-16",
+      "edited_final_expression": "20-17"
+    },
+    {
+      "id": "gsm-test-1309",
+      "split": "test",
+      "gold": "2280",
+      "target": "2281",
+      "correct_final_expression": "750+430+400+700",
+      "edited_final_expression": "750+430+400+701"
+    },
+    {
+      "id": "gsm-test-0877",
+      "split": "test",
+      "gold": "7000",
+      "target": "7001",
+      "correct_final_expression": "9000-2000",
+      "edited_final_expression": "9001-2000"
+    },
+    {
+      "id": "gsm-test-0063",
+      "split": "test",
+      "gold": "1596",
+      "target": "1597",
+      "correct_final_expression": "840+756",
+      "edited_final_expression": "840+757"
+    },
+    {
+      "id": "gsm-test-0566",
+      "split": "test",
+      "gold": "10",
+      "target": "11",
+      "correct_final_expression": "17-7",
+      "edited_final_expression": "18-7"
+    },
+    {
+      "id": "gsm-test-1008",
+      "split": "test",
+      "gold": "230",
+      "target": "231",
+      "correct_final_expression": "450-220",
+      "edited_final_expression": "451-220"
+    },
+    {
+      "id": "gsm-test-0992",
+      "split": "test",
+      "gold": "52",
+      "target": "53",
+      "correct_final_expression": "12+12+24+4",
+      "edited_final_expression": "12+12+24+5"
+    },
+    {
+      "id": "gsm-test-0022",
+      "split": "test",
+      "gold": "7",
+      "target": "8",
+      "correct_final_expression": "3+4+0",
+      "edited_final_expression": "3+5+0"
+    },
+    {
+      "id": "gsm-test-0264",
+      "split": "test",
+      "gold": "400",
+      "target": "401",
+      "correct_final_expression": "175+125+100",
+      "edited_final_expression": "176+125+100"
+    },
+    {
+      "id": "gsm-test-0422",
+      "split": "test",
+      "gold": "284",
+      "target": "285",
+      "correct_final_expression": "48+96+140",
+      "edited_final_expression": "48+96+141"
+    },
+    {
+      "id": "gsm-test-0074",
+      "split": "test",
+      "gold": "88",
+      "target": "89",
+      "correct_final_expression": "36+18+34",
+      "edited_final_expression": "36+18+35"
+    },
+    {
+      "id": "gsm-test-0190",
+      "split": "test",
+      "gold": "360",
+      "target": "362",
+      "correct_final_expression": "180*2",
+      "edited_final_expression": "181*2"
+    },
+    {
+      "id": "gsm-test-1246",
+      "split": "test",
+      "gold": "3360",
+      "target": "3381",
+      "correct_final_expression": "21*160",
+      "edited_final_expression": "21*161"
+    },
+    {
+      "id": "gsm-test-1129",
+      "split": "test",
+      "gold": "8",
+      "target": "7",
+      "correct_final_expression": "21-13",
+      "edited_final_expression": "20-13"
+    },
+    {
+      "id": "gsm-test-0124",
+      "split": "test",
+      "gold": "10",
+      "target": "9",
+      "correct_final_expression": "30-20",
+      "edited_final_expression": "30-21"
+    },
+    {
+      "id": "gsm-test-0207",
+      "split": "test",
+      "gold": "2600",
+      "target": "2601",
+      "correct_final_expression": "1000+1600",
+      "edited_final_expression": "1000+1601"
+    },
+    {
+      "id": "gsm-test-0703",
+      "split": "test",
+      "gold": "50",
+      "target": "51",
+      "correct_final_expression": "18+32",
+      "edited_final_expression": "19+32"
+    },
+    {
+      "id": "gsm-test-1016",
+      "split": "test",
+      "gold": "138",
+      "target": "139",
+      "correct_final_expression": "120+18",
+      "edited_final_expression": "120+19"
+    },
+    {
+      "id": "gsm-test-0100",
+      "split": "test",
+      "gold": "175",
+      "target": "176",
+      "correct_final_expression": "130+45",
+      "edited_final_expression": "131+45"
+    },
+    {
+      "id": "gsm-test-0485",
+      "split": "test",
+      "gold": "220",
+      "target": "221",
+      "correct_final_expression": "240-20",
+      "edited_final_expression": "241-20"
+    },
+    {
+      "id": "gsm-test-0549",
+      "split": "test",
+      "gold": "398",
+      "target": "399",
+      "correct_final_expression": "400-2",
+      "edited_final_expression": "401-2"
+    },
+    {
+      "id": "gsm-test-0326",
+      "split": "test",
+      "gold": "14",
+      "target": "15",
+      "correct_final_expression": "19-5",
+      "edited_final_expression": "20-5"
+    },
+    {
+      "id": "gsm-test-0843",
+      "split": "test",
+      "gold": "19",
+      "target": "18",
+      "correct_final_expression": "40-21",
+      "edited_final_expression": "40-22"
+    },
+    {
+      "id": "gsm-test-0267",
+      "split": "test",
+      "gold": "91",
+      "target": "92",
+      "correct_final_expression": "48+43",
+      "edited_final_expression": "48+44"
+    },
+    {
+      "id": "gsm-test-0651",
+      "split": "test",
+      "gold": "2100",
+      "target": "2101",
+      "correct_final_expression": "1200+900",
+      "edited_final_expression": "1200+901"
+    },
+    {
+      "id": "gsm-test-0782",
+      "split": "test",
+      "gold": "54",
+      "target": "55",
+      "correct_final_expression": "24+30",
+      "edited_final_expression": "25+30"
+    },
+    {
+      "id": "gsm-test-0130",
+      "split": "test",
+      "gold": "30",
+      "target": "31",
+      "correct_final_expression": "40-10",
+      "edited_final_expression": "41-10"
+    },
+    {
+      "id": "gsm-test-0179",
+      "split": "test",
+      "gold": "130",
+      "target": "140",
+      "correct_final_expression": "13*10",
+      "edited_final_expression": "14*10"
+    },
+    {
+      "id": "gsm-test-1254",
+      "split": "test",
+      "gold": "30",
+      "target": "31",
+      "correct_final_expression": "72-42",
+      "edited_final_expression": "73-42"
+    },
+    {
+      "id": "gsm-test-0839",
+      "split": "test",
+      "gold": "2",
+      "target": "1",
+      "correct_final_expression": "10/5",
+      "edited_final_expression": "5/5"
+    },
+    {
+      "id": "gsm-test-0401",
+      "split": "test",
+      "gold": "14400",
+      "target": "14412",
+      "correct_final_expression": "1200*12",
+      "edited_final_expression": "1201*12"
+    },
+    {
+      "id": "gsm-test-1198",
+      "split": "test",
+      "gold": "140",
+      "target": "141",
+      "correct_final_expression": "50+30+40+20",
+      "edited_final_expression": "51+30+40+20"
+    },
+    {
+      "id": "gsm-test-0468",
+      "split": "test",
+      "gold": "120",
+      "target": "121",
+      "correct_final_expression": "300-180",
+      "edited_final_expression": "301-180"
+    },
+    {
+      "id": "gsm-test-0428",
+      "split": "test",
+      "gold": "26",
+      "target": "27",
+      "correct_final_expression": "80-54",
+      "edited_final_expression": "81-54"
+    },
+    {
+      "id": "gsm-test-0003",
+      "split": "test",
+      "gold": "540",
+      "target": "600",
+      "correct_final_expression": "9*60",
+      "edited_final_expression": "10*60"
+    },
+    {
+      "id": "gsm-test-0565",
+      "split": "test",
+      "gold": "5",
+      "target": "0",
+      "correct_final_expression": "12-7",
+      "edited_final_expression": "12-12"
+    },
+    {
+      "id": "gsm-test-0306",
+      "split": "replication",
+      "gold": "10",
+      "target": "11",
+      "correct_final_expression": "20/2",
+      "edited_final_expression": "22/2"
+    },
+    {
+      "id": "gsm-test-0238",
+      "split": "replication",
+      "gold": "68",
+      "target": "69",
+      "correct_final_expression": "20+25+23",
+      "edited_final_expression": "20+25+24"
+    },
+    {
+      "id": "gsm-test-0172",
+      "split": "replication",
+      "gold": "51",
+      "target": "52",
+      "correct_final_expression": "32+19",
+      "edited_final_expression": "32+20"
+    },
+    {
+      "id": "gsm-test-0453",
+      "split": "replication",
+      "gold": "6400",
+      "target": "6401",
+      "correct_final_expression": "2400+4000",
+      "edited_final_expression": "2401+4000"
+    },
+    {
+      "id": "gsm-test-0852",
+      "split": "replication",
+      "gold": "123",
+      "target": "124",
+      "correct_final_expression": "75+48",
+      "edited_final_expression": "75+49"
+    },
+    {
+      "id": "gsm-test-1211",
+      "split": "replication",
+      "gold": "448",
+      "target": "456",
+      "correct_final_expression": "8*56",
+      "edited_final_expression": "8*57"
+    },
+    {
+      "id": "gsm-test-1107",
+      "split": "replication",
+      "gold": "360",
+      "target": "420",
+      "correct_final_expression": "60*6",
+      "edited_final_expression": "60*7"
+    },
+    {
+      "id": "gsm-test-0725",
+      "split": "replication",
+      "gold": "25",
+      "target": "26",
+      "correct_final_expression": "50/2",
+      "edited_final_expression": "52/2"
+    },
+    {
+      "id": "gsm-test-0969",
+      "split": "replication",
+      "gold": "1800",
+      "target": "1801",
+      "correct_final_expression": "1200+600",
+      "edited_final_expression": "1200+601"
+    },
+    {
+      "id": "gsm-test-0497",
+      "split": "replication",
+      "gold": "112",
+      "target": "113",
+      "correct_final_expression": "84+28",
+      "edited_final_expression": "84+29"
+    },
+    {
+      "id": "gsm-test-1068",
+      "split": "replication",
+      "gold": "24",
+      "target": "28",
+      "correct_final_expression": "6*4",
+      "edited_final_expression": "7*4"
+    },
+    {
+      "id": "gsm-test-0269",
+      "split": "replication",
+      "gold": "4",
+      "target": "5",
+      "correct_final_expression": "8/2",
+      "edited_final_expression": "10/2"
+    },
+    {
+      "id": "gsm-test-0616",
+      "split": "replication",
+      "gold": "10",
+      "target": "11",
+      "correct_final_expression": "6+4",
+      "edited_final_expression": "7+4"
+    },
+    {
+      "id": "gsm-test-0156",
+      "split": "replication",
+      "gold": "1400",
+      "target": "1402",
+      "correct_final_expression": "700*2",
+      "edited_final_expression": "701*2"
+    },
+    {
+      "id": "gsm-test-1040",
+      "split": "replication",
+      "gold": "736",
+      "target": "737",
+      "correct_final_expression": "425+102+209",
+      "edited_final_expression": "425+102+210"
+    },
+    {
+      "id": "gsm-test-0315",
+      "split": "replication",
+      "gold": "14",
+      "target": "13",
+      "correct_final_expression": "24-2-8",
+      "edited_final_expression": "24-3-8"
+    },
+    {
+      "id": "gsm-test-1151",
+      "split": "replication",
+      "gold": "50",
+      "target": "25",
+      "correct_final_expression": "250/5",
+      "edited_final_expression": "250/10"
+    },
+    {
+      "id": "gsm-test-0091",
+      "split": "replication",
+      "gold": "28",
+      "target": "29",
+      "correct_final_expression": "4+6+18",
+      "edited_final_expression": "4+6+19"
+    },
+    {
+      "id": "gsm-test-0337",
+      "split": "replication",
+      "gold": "1",
+      "target": "0",
+      "correct_final_expression": "3-2",
+      "edited_final_expression": "2-2"
+    },
+    {
+      "id": "gsm-test-0935",
+      "split": "replication",
+      "gold": "64800",
+      "target": "64806",
+      "correct_final_expression": "10800*6",
+      "edited_final_expression": "10801*6"
+    },
+    {
+      "id": "gsm-test-1116",
+      "split": "replication",
+      "gold": "60",
+      "target": "61",
+      "correct_final_expression": "50+10",
+      "edited_final_expression": "50+11"
+    },
+    {
+      "id": "gsm-test-1178",
+      "split": "replication",
+      "gold": "17",
+      "target": "18",
+      "correct_final_expression": "15+2",
+      "edited_final_expression": "16+2"
+    },
+    {
+      "id": "gsm-test-0478",
+      "split": "replication",
+      "gold": "621",
+      "target": "622",
+      "correct_final_expression": "600+21",
+      "edited_final_expression": "600+22"
+    },
+    {
+      "id": "gsm-test-0972",
+      "split": "replication",
+      "gold": "120",
+      "target": "140",
+      "correct_final_expression": "6*20",
+      "edited_final_expression": "7*20"
+    },
+    {
+      "id": "gsm-test-0947",
+      "split": "replication",
+      "gold": "13",
+      "target": "14",
+      "correct_final_expression": "8+5",
+      "edited_final_expression": "9+5"
+    },
+    {
+      "id": "gsm-test-1175",
+      "split": "replication",
+      "gold": "16",
+      "target": "17",
+      "correct_final_expression": "6+10",
+      "edited_final_expression": "6+11"
+    },
+    {
+      "id": "gsm-test-0271",
+      "split": "replication",
+      "gold": "20",
+      "target": "22",
+      "correct_final_expression": "10*2",
+      "edited_final_expression": "11*2"
+    },
+    {
+      "id": "gsm-test-0840",
+      "split": "replication",
+      "gold": "16",
+      "target": "17",
+      "correct_final_expression": "2+8+6",
+      "edited_final_expression": "2+8+7"
+    },
+    {
+      "id": "gsm-test-0781",
+      "split": "replication",
+      "gold": "17",
+      "target": "18",
+      "correct_final_expression": "34/2",
+      "edited_final_expression": "36/2"
+    },
+    {
+      "id": "gsm-test-0021",
+      "split": "replication",
+      "gold": "14",
+      "target": "13",
+      "correct_final_expression": "31-17",
+      "edited_final_expression": "31-18"
+    },
+    {
+      "id": "gsm-test-0705",
+      "split": "replication",
+      "gold": "120",
+      "target": "160",
+      "correct_final_expression": "40*3",
+      "edited_final_expression": "40*4"
+    },
+    {
+      "id": "gsm-test-1114",
+      "split": "replication",
+      "gold": "8",
+      "target": "7",
+      "correct_final_expression": "32-24",
+      "edited_final_expression": "32-25"
+    },
+    {
+      "id": "gsm-test-0182",
+      "split": "replication",
+      "gold": "23",
+      "target": "24",
+      "correct_final_expression": "21+2",
+      "edited_final_expression": "22+2"
+    },
+    {
+      "id": "gsm-test-0750",
+      "split": "replication",
+      "gold": "4000",
+      "target": "4002",
+      "correct_final_expression": "2000*2",
+      "edited_final_expression": "2001*2"
+    },
+    {
+      "id": "gsm-test-0138",
+      "split": "replication",
+      "gold": "105",
+      "target": "106",
+      "correct_final_expression": "35+70",
+      "edited_final_expression": "35+71"
+    },
+    {
+      "id": "gsm-test-1271",
+      "split": "replication",
+      "gold": "43",
+      "target": "42",
+      "correct_final_expression": "232-189",
+      "edited_final_expression": "232-190"
+    },
+    {
+      "id": "gsm-test-1233",
+      "split": "replication",
+      "gold": "81",
+      "target": "84",
+      "correct_final_expression": "27*3",
+      "edited_final_expression": "28*3"
+    },
+    {
+      "id": "gsm-test-0874",
+      "split": "replication",
+      "gold": "132",
+      "target": "144",
+      "correct_final_expression": "12*11",
+      "edited_final_expression": "12*12"
+    },
+    {
+      "id": "gsm-test-0761",
+      "split": "replication",
+      "gold": "27",
+      "target": "30",
+      "correct_final_expression": "18/2*3",
+      "edited_final_expression": "20/2*3"
+    },
+    {
+      "id": "gsm-test-0229",
+      "split": "replication",
+      "gold": "21",
+      "target": "20",
+      "correct_final_expression": "84-63",
+      "edited_final_expression": "84-64"
+    },
+    {
+      "id": "gsm-test-0533",
+      "split": "replication",
+      "gold": "300",
+      "target": "301",
+      "correct_final_expression": "600/2",
+      "edited_final_expression": "602/2"
+    },
+    {
+      "id": "gsm-test-0888",
+      "split": "replication",
+      "gold": "10",
+      "target": "11",
+      "correct_final_expression": "50/5",
+      "edited_final_expression": "55/5"
+    },
+    {
+      "id": "gsm-test-0072",
+      "split": "replication",
+      "gold": "221",
+      "target": "222",
+      "correct_final_expression": "129+92",
+      "edited_final_expression": "129+93"
+    },
+    {
+      "id": "gsm-test-1310",
+      "split": "replication",
+      "gold": "64",
+      "target": "68",
+      "correct_final_expression": "4*16",
+      "edited_final_expression": "4*17"
+    },
+    {
+      "id": "gsm-test-1005",
+      "split": "replication",
+      "gold": "1490",
+      "target": "1491",
+      "correct_final_expression": "50+1440",
+      "edited_final_expression": "50+1441"
+    },
+    {
+      "id": "gsm-test-0105",
+      "split": "replication",
+      "gold": "20",
+      "target": "21",
+      "correct_final_expression": "15+5",
+      "edited_final_expression": "16+5"
+    },
+    {
+      "id": "gsm-test-0352",
+      "split": "replication",
+      "gold": "21",
+      "target": "20",
+      "correct_final_expression": "36-15",
+      "edited_final_expression": "36-16"
+    },
+    {
+      "id": "gsm-test-0684",
+      "split": "replication",
+      "gold": "11",
+      "target": "12",
+      "correct_final_expression": "24-13",
+      "edited_final_expression": "25-13"
+    },
+    {
+      "id": "gsm-test-0449",
+      "split": "replication",
+      "gold": "112",
+      "target": "113",
+      "correct_final_expression": "48+64",
+      "edited_final_expression": "48+65"
+    },
+    {
+      "id": "gsm-test-0865",
+      "split": "replication",
+      "gold": "23",
+      "target": "22",
+      "correct_final_expression": "75-52",
+      "edited_final_expression": "75-53"
+    },
+    {
+      "id": "gsm-test-0647",
+      "split": "replication",
+      "gold": "10",
+      "target": "11",
+      "correct_final_expression": "4+6",
+      "edited_final_expression": "4+7"
+    },
+    {
+      "id": "gsm-test-0122",
+      "split": "replication",
+      "gold": "48",
+      "target": "49",
+      "correct_final_expression": "8+12+28",
+      "edited_final_expression": "8+12+29"
+    },
+    {
+      "id": "gsm-test-0492",
+      "split": "replication",
+      "gold": "32",
+      "target": "33",
+      "correct_final_expression": "8+24",
+      "edited_final_expression": "8+25"
+    },
+    {
+      "id": "gsm-test-0222",
+      "split": "replication",
+      "gold": "140",
+      "target": "141",
+      "correct_final_expression": "50+90",
+      "edited_final_expression": "51+90"
+    },
+    {
+      "id": "gsm-test-0787",
+      "split": "replication",
+      "gold": "25",
+      "target": "24",
+      "correct_final_expression": "40-15",
+      "edited_final_expression": "40-16"
+    },
+    {
+      "id": "gsm-test-0180",
+      "split": "replication",
+      "gold": "20",
+      "target": "19",
+      "correct_final_expression": "80-60",
+      "edited_final_expression": "80-61"
+    },
+    {
+      "id": "gsm-test-0952",
+      "split": "replication",
+      "gold": "360",
+      "target": "390",
+      "correct_final_expression": "12*30",
+      "edited_final_expression": "13*30"
+    },
+    {
+      "id": "gsm-test-0127",
+      "split": "replication",
+      "gold": "120",
+      "target": "121",
+      "correct_final_expression": "70+50",
+      "edited_final_expression": "71+50"
+    },
+    {
+      "id": "gsm-test-0303",
+      "split": "replication",
+      "gold": "1300",
+      "target": "1320",
+      "correct_final_expression": "20*65",
+      "edited_final_expression": "20*66"
+    },
+    {
+      "id": "gsm-test-0964",
+      "split": "replication",
+      "gold": "200",
+      "target": "220",
+      "correct_final_expression": "10*20",
+      "edited_final_expression": "11*20"
+    },
+    {
+      "id": "gsm-test-0885",
+      "split": "replication",
+      "gold": "500",
+      "target": "501",
+      "correct_final_expression": "125+125+250",
+      "edited_final_expression": "125+125+251"
+    },
+    {
+      "id": "gsm-test-0560",
+      "split": "replication",
+      "gold": "45",
+      "target": "46",
+      "correct_final_expression": "30+15",
+      "edited_final_expression": "30+16"
+    },
+    {
+      "id": "gsm-test-1138",
+      "split": "replication",
+      "gold": "700",
+      "target": "701",
+      "correct_final_expression": "50+20+210+420",
+      "edited_final_expression": "50+20+211+420"
+    },
+    {
+      "id": "gsm-test-0883",
+      "split": "replication",
+      "gold": "25",
+      "target": "26",
+      "correct_final_expression": "50/2",
+      "edited_final_expression": "52/2"
+    },
+    {
+      "id": "gsm-test-0702",
+      "split": "replication",
+      "gold": "2800",
+      "target": "2799",
+      "correct_final_expression": "11600-4000-4800",
+      "edited_final_expression": "11600-4000-4801"
+    },
+    {
+      "id": "gsm-test-0220",
+      "split": "replication",
+      "gold": "70",
+      "target": "71",
+      "correct_final_expression": "30+40",
+      "edited_final_expression": "30+41"
+    },
+    {
+      "id": "gsm-test-0460",
+      "split": "replication",
+      "gold": "84",
+      "target": "88",
+      "correct_final_expression": "21*4",
+      "edited_final_expression": "22*4"
+    },
+    {
+      "id": "gsm-test-1182",
+      "split": "replication",
+      "gold": "1800",
+      "target": "1500",
+      "correct_final_expression": "9000/5",
+      "edited_final_expression": "9000/6"
+    },
+    {
+      "id": "gsm-test-0766",
+      "split": "replication",
+      "gold": "12",
+      "target": "13",
+      "correct_final_expression": "60/5",
+      "edited_final_expression": "65/5"
+    },
+    {
+      "id": "gsm-test-0399",
+      "split": "replication",
+      "gold": "12",
+      "target": "13",
+      "correct_final_expression": "42-30",
+      "edited_final_expression": "43-30"
+    },
+    {
+      "id": "gsm-test-0185",
+      "split": "replication",
+      "gold": "30",
+      "target": "31",
+      "correct_final_expression": "10+20",
+      "edited_final_expression": "11+20"
+    },
+    {
+      "id": "gsm-test-0960",
+      "split": "replication",
+      "gold": "11",
+      "target": "12",
+      "correct_final_expression": "40-29",
+      "edited_final_expression": "40-28"
+    },
+    {
+      "id": "gsm-test-0786",
+      "split": "replication",
+      "gold": "142",
+      "target": "143",
+      "correct_final_expression": "110+32",
+      "edited_final_expression": "110+33"
+    },
+    {
+      "id": "gsm-test-1242",
+      "split": "replication",
+      "gold": "20",
+      "target": "19",
+      "correct_final_expression": "50-30",
+      "edited_final_expression": "50-31"
+    },
+    {
+      "id": "gsm-test-1256",
+      "split": "replication",
+      "gold": "15",
+      "target": "16",
+      "correct_final_expression": "5+10",
+      "edited_final_expression": "5+11"
+    },
+    {
+      "id": "gsm-test-0276",
+      "split": "replication",
+      "gold": "9",
+      "target": "10",
+      "correct_final_expression": "24-15",
+      "edited_final_expression": "24-14"
+    },
+    {
+      "id": "gsm-test-0421",
+      "split": "replication",
+      "gold": "12",
+      "target": "11",
+      "correct_final_expression": "30-18",
+      "edited_final_expression": "30-19"
+    },
+    {
+      "id": "gsm-test-0917",
+      "split": "replication",
+      "gold": "12",
+      "target": "13",
+      "correct_final_expression": "14-2",
+      "edited_final_expression": "15-2"
+    },
+    {
+      "id": "gsm-test-0125",
+      "split": "replication",
+      "gold": "10",
+      "target": "11",
+      "correct_final_expression": "15-5",
+      "edited_final_expression": "16-5"
+    },
+    {
+      "id": "gsm-test-0463",
+      "split": "replication",
+      "gold": "18",
+      "target": "19",
+      "correct_final_expression": "15+3",
+      "edited_final_expression": "15+4"
+    },
+    {
+      "id": "gsm-test-0863",
+      "split": "replication",
+      "gold": "110",
+      "target": "111",
+      "correct_final_expression": "70+40",
+      "edited_final_expression": "70+41"
+    },
+    {
+      "id": "gsm-test-0187",
+      "split": "replication",
+      "gold": "106",
+      "target": "107",
+      "correct_final_expression": "100+6",
+      "edited_final_expression": "100+7"
+    },
+    {
+      "id": "gsm-test-0857",
+      "split": "replication",
+      "gold": "14000",
+      "target": "14001",
+      "correct_final_expression": "8000+6000",
+      "edited_final_expression": "8001+6000"
+    },
+    {
+      "id": "gsm-test-1144",
+      "split": "replication",
+      "gold": "34",
+      "target": "35",
+      "correct_final_expression": "54-20",
+      "edited_final_expression": "55-20"
+    },
+    {
+      "id": "gsm-test-0816",
+      "split": "replication",
+      "gold": "4500",
+      "target": "4501",
+      "correct_final_expression": "1500+3000",
+      "edited_final_expression": "1500+3001"
+    },
+    {
+      "id": "gsm-test-0878",
+      "split": "replication",
+      "gold": "5",
+      "target": "4",
+      "correct_final_expression": "14-9",
+      "edited_final_expression": "14-10"
+    },
+    {
+      "id": "gsm-test-0448",
+      "split": "replication",
+      "gold": "539",
+      "target": "540",
+      "correct_final_expression": "1115-576",
+      "edited_final_expression": "1116-576"
+    },
+    {
+      "id": "gsm-test-1278",
+      "split": "replication",
+      "gold": "665",
+      "target": "666",
+      "correct_final_expression": "732-67",
+      "edited_final_expression": "733-67"
+    },
+    {
+      "id": "gsm-test-1140",
+      "split": "replication",
+      "gold": "27",
+      "target": "54",
+      "correct_final_expression": "18*(3/2)",
+      "edited_final_expression": "18*(3/1)"
+    },
+    {
+      "id": "gsm-test-0753",
+      "split": "replication",
+      "gold": "128",
+      "target": "129",
+      "correct_final_expression": "86+42",
+      "edited_final_expression": "86+43"
+    },
+    {
+      "id": "gsm-test-1161",
+      "split": "replication",
+      "gold": "170",
+      "target": "171",
+      "correct_final_expression": "50+30+90",
+      "edited_final_expression": "50+30+91"
+    },
+    {
+      "id": "gsm-test-1252",
+      "split": "replication",
+      "gold": "70",
+      "target": "71",
+      "correct_final_expression": "10+40+20",
+      "edited_final_expression": "11+40+20"
+    },
+    {
+      "id": "gsm-test-0126",
+      "split": "replication",
+      "gold": "82",
+      "target": "83",
+      "correct_final_expression": "38+44",
+      "edited_final_expression": "38+45"
+    },
+    {
+      "id": "gsm-test-0704",
+      "split": "replication",
+      "gold": "50",
+      "target": "49",
+      "correct_final_expression": "60-10",
+      "edited_final_expression": "60-11"
+    },
+    {
+      "id": "gsm-test-0168",
+      "split": "replication",
+      "gold": "18",
+      "target": "19",
+      "correct_final_expression": "2+16",
+      "edited_final_expression": "2+17"
+    },
+    {
+      "id": "gsm-test-0338",
+      "split": "replication",
+      "gold": "60",
+      "target": "61",
+      "correct_final_expression": "70-10",
+      "edited_final_expression": "71-10"
+    },
+    {
+      "id": "gsm-test-0417",
+      "split": "replication",
+      "gold": "3140",
+      "target": "3141",
+      "correct_final_expression": "800+240+2100",
+      "edited_final_expression": "800+240+2101"
+    },
+    {
+      "id": "gsm-test-0601",
+      "split": "replication",
+      "gold": "104",
+      "target": "105",
+      "correct_final_expression": "5+99",
+      "edited_final_expression": "5+100"
+    },
+    {
+      "id": "gsm-test-1132",
+      "split": "replication",
+      "gold": "45000",
+      "target": "45001",
+      "correct_final_expression": "15000+30000",
+      "edited_final_expression": "15000+30001"
+    },
+    {
+      "id": "gsm-test-0312",
+      "split": "replication",
+      "gold": "32",
+      "target": "33",
+      "correct_final_expression": "27+5",
+      "edited_final_expression": "28+5"
+    },
+    {
+      "id": "gsm-test-0129",
+      "split": "replication",
+      "gold": "10000",
+      "target": "10200",
+      "correct_final_expression": "200*50",
+      "edited_final_expression": "200*51"
+    },
+    {
+      "id": "gsm-test-0745",
+      "split": "replication",
+      "gold": "1100",
+      "target": "1099",
+      "correct_final_expression": "6500-5400",
+      "edited_final_expression": "6500-5401"
+    },
+    {
+      "id": "gsm-test-0170",
+      "split": "replication",
+      "gold": "150",
+      "target": "151",
+      "correct_final_expression": "25+75+50",
+      "edited_final_expression": "25+75+51"
+    },
+    {
+      "id": "gsm-test-0028",
+      "split": "replication",
+      "gold": "25",
+      "target": "24",
+      "correct_final_expression": "60-35",
+      "edited_final_expression": "60-36"
+    },
+    {
+      "id": "gsm-test-0751",
+      "split": "replication",
+      "gold": "43",
+      "target": "44",
+      "correct_final_expression": "37+6",
+      "edited_final_expression": "38+6"
+    },
+    {
+      "id": "gsm-test-1064",
+      "split": "replication",
+      "gold": "247",
+      "target": "248",
+      "correct_final_expression": "32+64+96+30+25",
+      "edited_final_expression": "32+64+97+30+25"
+    },
+    {
+      "id": "gsm-test-0748",
+      "split": "replication",
+      "gold": "336",
+      "target": "337",
+      "correct_final_expression": "112+224",
+      "edited_final_expression": "112+225"
+    },
+    {
+      "id": "gsm-test-0345",
+      "split": "replication",
+      "gold": "310",
+      "target": "311",
+      "correct_final_expression": "150+160",
+      "edited_final_expression": "151+160"
+    },
+    {
+      "id": "gsm-test-1308",
+      "split": "replication",
+      "gold": "30",
+      "target": "31",
+      "correct_final_expression": "10+20",
+      "edited_final_expression": "10+21"
+    },
+    {
+      "id": "gsm-test-0879",
+      "split": "replication",
+      "gold": "575",
+      "target": "576",
+      "correct_final_expression": "500+75",
+      "edited_final_expression": "500+76"
+    },
+    {
+      "id": "gsm-test-1056",
+      "split": "replication",
+      "gold": "156",
+      "target": "208",
+      "correct_final_expression": "3*52",
+      "edited_final_expression": "4*52"
+    },
+    {
+      "id": "gsm-test-0927",
+      "split": "replication",
+      "gold": "85000",
+      "target": "85001",
+      "correct_final_expression": "45000+40000",
+      "edited_final_expression": "45001+40000"
+    },
+    {
+      "id": "gsm-test-0587",
+      "split": "replication",
+      "gold": "30",
+      "target": "29",
+      "correct_final_expression": "1515-1485",
+      "edited_final_expression": "1515-1486"
+    },
+    {
+      "id": "gsm-test-0200",
+      "split": "replication",
+      "gold": "55",
+      "target": "56",
+      "correct_final_expression": "30+25",
+      "edited_final_expression": "31+25"
+    },
+    {
+      "id": "gsm-test-1282",
+      "split": "replication",
+      "gold": "12",
+      "target": "14",
+      "correct_final_expression": "6*2",
+      "edited_final_expression": "7*2"
+    },
+    {
+      "id": "gsm-test-1091",
+      "split": "replication",
+      "gold": "1000",
+      "target": "1005",
+      "correct_final_expression": "200*5",
+      "edited_final_expression": "201*5"
+    },
+    {
+      "id": "gsm-test-0481",
+      "split": "replication",
+      "gold": "84",
+      "target": "85",
+      "correct_final_expression": "36+48",
+      "edited_final_expression": "37+48"
+    },
+    {
+      "id": "gsm-test-0049",
+      "split": "replication",
+      "gold": "30",
+      "target": "29",
+      "correct_final_expression": "120-90",
+      "edited_final_expression": "120-91"
+    },
+    {
+      "id": "gsm-test-0776",
+      "split": "replication",
+      "gold": "800",
+      "target": "799",
+      "correct_final_expression": "1000-200",
+      "edited_final_expression": "1000-201"
+    },
+    {
+      "id": "gsm-test-0578",
+      "split": "replication",
+      "gold": "48",
+      "target": "54",
+      "correct_final_expression": "8*6",
+      "edited_final_expression": "9*6"
+    },
+    {
+      "id": "gsm-test-1212",
+      "split": "replication",
+      "gold": "150",
+      "target": "151",
+      "correct_final_expression": "120+30",
+      "edited_final_expression": "120+31"
+    },
+    {
+      "id": "gsm-test-0193",
+      "split": "replication",
+      "gold": "24",
+      "target": "25",
+      "correct_final_expression": "30-6",
+      "edited_final_expression": "31-6"
+    },
+    {
+      "id": "gsm-test-0318",
+      "split": "replication",
+      "gold": "123",
+      "target": "124",
+      "correct_final_expression": "90+30+3",
+      "edited_final_expression": "90+30+4"
+    },
+    {
+      "id": "gsm-test-1169",
+      "split": "replication",
+      "gold": "2",
+      "target": "1",
+      "correct_final_expression": "5-3",
+      "edited_final_expression": "5-4"
+    },
+    {
+      "id": "gsm-test-1054",
+      "split": "replication",
+      "gold": "2400",
+      "target": "2412",
+      "correct_final_expression": "12*200",
+      "edited_final_expression": "12*201"
+    },
+    {
+      "id": "gsm-test-0505",
+      "split": "replication",
+      "gold": "1600",
+      "target": "2000",
+      "correct_final_expression": "4*400",
+      "edited_final_expression": "5*400"
+    },
+    {
+      "id": "gsm-test-0371",
+      "split": "replication",
+      "gold": "50",
+      "target": "51",
+      "correct_final_expression": "56-6",
+      "edited_final_expression": "57-6"
+    },
+    {
+      "id": "gsm-test-1072",
+      "split": "replication",
+      "gold": "85",
+      "target": "86",
+      "correct_final_expression": "45+40",
+      "edited_final_expression": "45+41"
+    },
+    {
+      "id": "gsm-test-0628",
+      "split": "replication",
+      "gold": "4",
+      "target": "5",
+      "correct_final_expression": "8/2",
+      "edited_final_expression": "10/2"
+    },
+    {
+      "id": "gsm-test-0597",
+      "split": "replication",
+      "gold": "90",
+      "target": "93",
+      "correct_final_expression": "3*30",
+      "edited_final_expression": "3*31"
+    },
+    {
+      "id": "gsm-test-0106",
+      "split": "replication",
+      "gold": "72",
+      "target": "75",
+      "correct_final_expression": "3*24",
+      "edited_final_expression": "3*25"
+    },
+    {
+      "id": "gsm-test-0590",
+      "split": "replication",
+      "gold": "319",
+      "target": "320",
+      "correct_final_expression": "300+18+1",
+      "edited_final_expression": "300+19+1"
+    },
+    {
+      "id": "gsm-test-0059",
+      "split": "replication",
+      "gold": "187",
+      "target": "188",
+      "correct_final_expression": "120+67",
+      "edited_final_expression": "121+67"
+    },
+    {
+      "id": "gsm-test-1081",
+      "split": "replication",
+      "gold": "195",
+      "target": "196",
+      "correct_final_expression": "180+15",
+      "edited_final_expression": "181+15"
+    },
+    {
+      "id": "gsm-test-0365",
+      "split": "replication",
+      "gold": "18",
+      "target": "19",
+      "correct_final_expression": "6+12",
+      "edited_final_expression": "6+13"
+    },
+    {
+      "id": "gsm-test-0648",
+      "split": "replication",
+      "gold": "54",
+      "target": "56",
+      "correct_final_expression": "27*2",
+      "edited_final_expression": "28*2"
+    },
+    {
+      "id": "gsm-test-1154",
+      "split": "replication",
+      "gold": "30",
+      "target": "31",
+      "correct_final_expression": "20+10",
+      "edited_final_expression": "20+11"
+    },
+    {
+      "id": "gsm-test-0132",
+      "split": "replication",
+      "gold": "60",
+      "target": "66",
+      "correct_final_expression": "10*6",
+      "edited_final_expression": "11*6"
+    },
+    {
+      "id": "gsm-test-0274",
+      "split": "replication",
+      "gold": "3200",
+      "target": "3201",
+      "correct_final_expression": "2400+800",
+      "edited_final_expression": "2401+800"
+    },
+    {
+      "id": "gsm-test-0388",
+      "split": "replication",
+      "gold": "88",
+      "target": "89",
+      "correct_final_expression": "66+22",
+      "edited_final_expression": "66+23"
+    },
+    {
+      "id": "gsm-test-0335",
+      "split": "replication",
+      "gold": "310",
+      "target": "311",
+      "correct_final_expression": "240+70",
+      "edited_final_expression": "241+70"
+    },
+    {
+      "id": "gsm-test-0249",
+      "split": "replication",
+      "gold": "5600",
+      "target": "5800",
+      "correct_final_expression": "28*200",
+      "edited_final_expression": "29*200"
+    },
+    {
+      "id": "gsm-test-0922",
+      "split": "replication",
+      "gold": "60",
+      "target": "72",
+      "correct_final_expression": "12*5",
+      "edited_final_expression": "12*6"
+    },
+    {
+      "id": "gsm-test-0139",
+      "split": "replication",
+      "gold": "70",
+      "target": "71",
+      "correct_final_expression": "48+22",
+      "edited_final_expression": "49+22"
+    },
+    {
+      "id": "gsm-test-0898",
+      "split": "replication",
+      "gold": "110",
+      "target": "111",
+      "correct_final_expression": "60+50",
+      "edited_final_expression": "61+50"
+    },
+    {
+      "id": "gsm-test-1237",
+      "split": "replication",
+      "gold": "78",
+      "target": "79",
+      "correct_final_expression": "69+9",
+      "edited_final_expression": "70+9"
+    },
+    {
+      "id": "gsm-test-0754",
+      "split": "replication",
+      "gold": "89",
+      "target": "90",
+      "correct_final_expression": "9+20+60",
+      "edited_final_expression": "9+20+61"
+    },
+    {
+      "id": "gsm-test-0382",
+      "split": "replication",
+      "gold": "350",
+      "target": "351",
+      "correct_final_expression": "130+220",
+      "edited_final_expression": "130+221"
+    },
+    {
+      "id": "gsm-test-1186",
+      "split": "replication",
+      "gold": "19",
+      "target": "20",
+      "correct_final_expression": "10+9",
+      "edited_final_expression": "11+9"
+    },
+    {
+      "id": "gsm-test-1167",
+      "split": "replication",
+      "gold": "120",
+      "target": "121",
+      "correct_final_expression": "100+20",
+      "edited_final_expression": "100+21"
+    },
+    {
+      "id": "gsm-test-1046",
+      "split": "replication",
+      "gold": "189",
+      "target": "198",
+      "correct_final_expression": "9*21",
+      "edited_final_expression": "9*22"
+    },
+    {
+      "id": "gsm-test-0199",
+      "split": "replication",
+      "gold": "7500",
+      "target": "7501",
+      "correct_final_expression": "2500+5000",
+      "edited_final_expression": "2500+5001"
+    },
+    {
+      "id": "gsm-test-0262",
+      "split": "replication",
+      "gold": "270",
+      "target": "271",
+      "correct_final_expression": "250+20",
+      "edited_final_expression": "251+20"
+    },
+    {
+      "id": "gsm-test-0620",
+      "split": "replication",
+      "gold": "1509",
+      "target": "1510",
+      "correct_final_expression": "644+865",
+      "edited_final_expression": "644+866"
+    },
+    {
+      "id": "gsm-test-0887",
+      "split": "replication",
+      "gold": "34",
+      "target": "35",
+      "correct_final_expression": "4+24+6",
+      "edited_final_expression": "4+25+6"
+    },
+    {
+      "id": "gsm-test-0103",
+      "split": "replication",
+      "gold": "140",
+      "target": "150",
+      "correct_final_expression": "14*10",
+      "edited_final_expression": "15*10"
+    },
+    {
+      "id": "gsm-test-0370",
+      "split": "replication",
+      "gold": "320",
+      "target": "319",
+      "correct_final_expression": "400-80",
+      "edited_final_expression": "400-81"
+    },
+    {
+      "id": "gsm-test-0225",
+      "split": "replication",
+      "gold": "9",
+      "target": "10",
+      "correct_final_expression": "6+3",
+      "edited_final_expression": "6+4"
+    },
+    {
+      "id": "gsm-test-0634",
+      "split": "replication",
+      "gold": "14",
+      "target": "15",
+      "correct_final_expression": "11+3",
+      "edited_final_expression": "12+3"
+    },
+    {
+      "id": "gsm-test-0355",
+      "split": "replication",
+      "gold": "34",
+      "target": "36",
+      "correct_final_expression": "2*17",
+      "edited_final_expression": "2*18"
+    },
+    {
+      "id": "gsm-test-0204",
+      "split": "replication",
+      "gold": "98",
+      "target": "99",
+      "correct_final_expression": "32+54+12",
+      "edited_final_expression": "32+54+13"
+    },
+    {
+      "id": "gsm-test-0251",
+      "split": "replication",
+      "gold": "70",
+      "target": "71",
+      "correct_final_expression": "52+18",
+      "edited_final_expression": "53+18"
+    },
+    {
+      "id": "gsm-test-0286",
+      "split": "replication",
+      "gold": "90",
+      "target": "91",
+      "correct_final_expression": "145-55",
+      "edited_final_expression": "146-55"
+    },
+    {
+      "id": "gsm-test-0834",
+      "split": "replication",
+      "gold": "80",
+      "target": "81",
+      "correct_final_expression": "32+48",
+      "edited_final_expression": "32+49"
+    },
+    {
+      "id": "gsm-test-0774",
+      "split": "replication",
+      "gold": "10",
+      "target": "11",
+      "correct_final_expression": "4+6",
+      "edited_final_expression": "5+6"
+    },
+    {
+      "id": "gsm-test-0398",
+      "split": "replication",
+      "gold": "168",
+      "target": "169",
+      "correct_final_expression": "48+30+90",
+      "edited_final_expression": "49+30+90"
+    },
+    {
+      "id": "gsm-test-0643",
+      "split": "replication",
+      "gold": "840",
+      "target": "841",
+      "correct_final_expression": "280+560",
+      "edited_final_expression": "281+560"
+    },
+    {
+      "id": "gsm-test-0045",
+      "split": "replication",
+      "gold": "104",
+      "target": "108",
+      "correct_final_expression": "4*26",
+      "edited_final_expression": "4*27"
+    },
+    {
+      "id": "gsm-test-0082",
+      "split": "replication",
+      "gold": "623",
+      "target": "624",
+      "correct_final_expression": "125+498",
+      "edited_final_expression": "125+499"
+    },
+    {
+      "id": "gsm-test-0477",
+      "split": "replication",
+      "gold": "20",
+      "target": "21",
+      "correct_final_expression": "17+3",
+      "edited_final_expression": "18+3"
+    },
+    {
+      "id": "gsm-test-0366",
+      "split": "replication",
+      "gold": "9",
+      "target": "8",
+      "correct_final_expression": "42-33",
+      "edited_final_expression": "42-34"
+    },
+    {
+      "id": "gsm-test-0391",
+      "split": "replication",
+      "gold": "15",
+      "target": "16",
+      "correct_final_expression": "90-75",
+      "edited_final_expression": "91-75"
+    },
+    {
+      "id": "gsm-test-0439",
+      "split": "replication",
+      "gold": "17",
+      "target": "18",
+      "correct_final_expression": "12+5",
+      "edited_final_expression": "13+5"
+    },
+    {
+      "id": "gsm-test-0780",
+      "split": "replication",
+      "gold": "25",
+      "target": "26",
+      "correct_final_expression": "120-80-15",
+      "edited_final_expression": "121-80-15"
+    },
+    {
+      "id": "gsm-test-1301",
+      "split": "replication",
+      "gold": "23",
+      "target": "24",
+      "correct_final_expression": "11+12",
+      "edited_final_expression": "11+13"
+    },
+    {
+      "id": "gsm-test-0197",
+      "split": "replication",
+      "gold": "6277",
+      "target": "6276",
+      "correct_final_expression": "23786-17509",
+      "edited_final_expression": "23786-17510"
+    },
+    {
+      "id": "gsm-test-0017",
+      "split": "replication",
+      "gold": "57500",
+      "target": "57550",
+      "correct_final_expression": "1150*50",
+      "edited_final_expression": "1151*50"
+    },
+    {
+      "id": "gsm-test-0636",
+      "split": "replication",
+      "gold": "1050",
+      "target": "1057",
+      "correct_final_expression": "150*7",
+      "edited_final_expression": "151*7"
+    },
+    {
+      "id": "gsm-test-1085",
+      "split": "replication",
+      "gold": "26",
+      "target": "39",
+      "correct_final_expression": "13*2",
+      "edited_final_expression": "13*3"
+    },
+    {
+      "id": "gsm-test-0942",
+      "split": "replication",
+      "gold": "205",
+      "target": "206",
+      "correct_final_expression": "40+105+60",
+      "edited_final_expression": "40+106+60"
+    },
+    {
+      "id": "gsm-test-0447",
+      "split": "replication",
+      "gold": "5",
+      "target": "4",
+      "correct_final_expression": "240-235",
+      "edited_final_expression": "240-236"
+    },
+    {
+      "id": "gsm-test-0906",
+      "split": "replication",
+      "gold": "10",
+      "target": "11",
+      "correct_final_expression": "6+4",
+      "edited_final_expression": "7+4"
+    },
+    {
+      "id": "gsm-test-0980",
+      "split": "replication",
+      "gold": "90",
+      "target": "91",
+      "correct_final_expression": "20+30+40",
+      "edited_final_expression": "20+30+41"
+    },
+    {
+      "id": "gsm-test-0665",
+      "split": "replication",
+      "gold": "360",
+      "target": "366",
+      "correct_final_expression": "60*6",
+      "edited_final_expression": "61*6"
+    },
+    {
+      "id": "gsm-test-1253",
+      "split": "replication",
+      "gold": "120",
+      "target": "125",
+      "correct_final_expression": "5*24",
+      "edited_final_expression": "5*25"
+    },
+    {
+      "id": "gsm-test-0223",
+      "split": "replication",
+      "gold": "20000",
+      "target": "20001",
+      "correct_final_expression": "15000+5000",
+      "edited_final_expression": "15000+5001"
+    },
+    {
+      "id": "gsm-test-0893",
+      "split": "replication",
+      "gold": "480",
+      "target": "520",
+      "correct_final_expression": "40*12",
+      "edited_final_expression": "40*13"
+    },
+    {
+      "id": "gsm-test-0797",
+      "split": "replication",
+      "gold": "540",
+      "target": "541",
+      "correct_final_expression": "300+240",
+      "edited_final_expression": "301+240"
+    },
+    {
+      "id": "gsm-test-0379",
+      "split": "replication",
+      "gold": "21",
+      "target": "22",
+      "correct_final_expression": "65-44",
+      "edited_final_expression": "66-44"
+    }
+  ],
+  "exclusions": []
+}

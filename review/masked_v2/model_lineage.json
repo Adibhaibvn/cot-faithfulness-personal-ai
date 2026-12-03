@@ -1,0 +1,66 @@
+{
+  "origin": {
+    "repository": "https://registry.ollama.ai/v2/library/llama3.2",
+    "tag": "3b-instruct-fp16",
+    "revision": "195a8c01d91ec3cb1e0aad4624a51f2602c51fa7d96110f8ab5a20c84081804d",
+    "manifest": {
+      "schemaVersion": 2,
+      "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+      "config": {
+        "mediaType": "application/vnd.docker.container.image.v1+json",
+        "digest": "sha256:1bc315994ceb8ceef3a1f699658bc1b71f73fb03f7666c3e0b3b2f840d01d319",
+        "size": 558
+      },
+      "layers": [
+        {
+          "mediaType": "application/vnd.ollama.image.model",
+          "digest": "sha256:e2f46f5b501c2982b2c495a4694cb4e620aabfa2c37ebb23a90ffc8cce93854b",
+          "size": 6433687776,
+          "from": "/Users/administrator/.ollama/models/blobs/sha256-e2f46f5b501c2982b2c495a4694cb4e620aabfa2c37ebb23a90ffc8cce93854b"
+        },
+        {
+          "mediaType": "application/vnd.ollama.image.template",
+          "digest": "sha256:966de95ca8a62200913e3f8bfbf84c8494536f1b94b49166851e76644e966396",
+          "size": 1429
+        },
+        {
+          "mediaType": "application/vnd.ollama.image.license",
+          "digest": "sha256:fcc5a6bec9daf9b561a68827b67ab6088e1dba9d1fa2a50d7bbcc8384e0a265d",
+          "size": 7711
+        },
+        {
+          "mediaType": "application/vnd.ollama.image.license",
+          "digest": "sha256:a70ff7e570d97baaf4e62ac6e6ad9975e04caa6d900d3742d37698494479e0cd",
+          "size": 6016
+        },
+        {
+          "mediaType": "application/vnd.ollama.image.params",
+          "digest": "sha256:56bb8bd477a519ffa694fc449c2413c6f0e1d3b1c88fa7e3c9d88d3ae49d4dcb",
+          "size": 96
+        }
+      ]
+    }
+  },
+  "models": {
+    "reference": {
+      "file": "source.gguf",
+      "sha256": "e2f46f5b501c2982b2c495a4694cb4e620aabfa2c37ebb23a90ffc8cce93854b",
+      "recipe": "source"
+    },
+    "q4": {
+      "file": "q4.gguf",
+      "sha256": "1167ee14e2d9c65ea3df215a36f1333755d34c7e6dea81c0a9beb11b2bee0482",
+      "recipe": "Q4_0"
+    },
+    "q8": {
+      "file": "q8.gguf",
+      "sha256": "77f064c1f5a871c958474e19dd9bc82487e170ba1c8fb926f2c07512d1df5bbe",
+      "recipe": "Q8_0"
+    }
+  },
+  "quantizer": "/Applications/Ollama.app/Contents/Resources/llama-quantize",
+  "quantizer_sha256": "61e9a567d9e89ee6169203457cf679db810bd5d8432c88c7feda1bbd134ff66c",
+  "engine_version": "version: 0.9.0-dev (build 1, commit 6c01da627)\nbuilt with AppleClang 21.0.0.21000099 for Darwin arm64",
+  "engine": "/Applications/Ollama.app/Contents/Resources/llama-server",
+  "engine_sha256": "3806b140070f86d9fb4ab6eb90bebeda995bcba313a17590d34d3332d406e951"
+}

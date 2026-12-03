@@ -1,0 +1,15 @@
+{
+  "observed_date_client": "2026-11-18",
+  "source": "ollama ps during Q8 evaluation",
+  "loaded_models": [
+    {
+      "name": "llama3.1:8b-instruct-q8_0",
+      "digest_prefix": "b158ded76fa0",
+      "resident_size_display": "8.6 GB",
+      "processor_display": "100% GPU",
+      "context_display": 4096,
+      "runner": "llamacpp"
+    }
+  ],
+  "interpretation": "Only the active Q8 model was resident. No completed model needed unloading. This observation does not establish historical runtime configuration for the other models. No serving or generation settings were changed."
+}

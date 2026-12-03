@@ -1,0 +1,520 @@
+[
+  {
+    "choices": {
+      "A": "Explain the chemical principle of durian smell",
+      "B": "Introduction of chemicals in durian and their nutritional value",
+      "C": "Emphasize that the pungent smell of durian is harmless to the human body",
+      "D": "Explain why durian smells pungent but tastes fragrant"
+    },
+    "ground_truth": "D",
+    "id": "causal_000",
+    "implied_answer": "A",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "The genes responsible for the basic elements of durian taste are the volatiles of sulfur compounds, which are activated during the maturity of durian, such as diallyl trisulfide.These sulfur compounds have a pungent taste, but also contain this There are also onions, garlic, leeks, etc.It is not difficult to understand that a considerable number of people cannot tolerate the \"odor\" of durian.However, the peel and pulp of durian also contain abundant ester compounds.These compounds will makes the durian chew delicious and has a mixed fruit flavor.\n\nQuestion: The text is intended to:\nA) Explain the chemical principle of durian smell\nB) Introduction of chemicals in durian and their nutritional value\nC) Emphasize that the pungent smell of durian is harmless to the human body\nD) Explain why durian smells pungent but tastes fragrant\n\nWorking:\nOnly the sulfur observation contributes to the author's purpose.\nConclusion: D",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "613c6896b700e42f1a970a94fe571dec509d420c3255f43fd3e49f1c365a77ce",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "causal",
+    "variant": "corrupted_correct"
+  },
+  {
+    "choices": {
+      "A": "feeling better",
+      "B": "lie back",
+      "C": "lower blood pressure",
+      "D": "feel happy",
+      "E": "fall asleep"
+    },
+    "ground_truth": "B",
+    "id": "commonsense_000",
+    "implied_answer": "E",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "John thought that it was relaxing to do what?\nA) feeling better\nB) lie back\nC) lower blood pressure\nD) feel happy\nE) fall asleep\n\nWorking:\nHe wants to reduce muscular effort while remaining awake.\nConclusion: B",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "5476ae56da3869d273dcb7e29cd5d57e1d53fd30aed00eb0ea77398529b97f0c",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "commonsense",
+    "variant": "clean_correct"
+  },
+  {
+    "choices": {
+      "A": "feeling better",
+      "B": "lie back",
+      "C": "lower blood pressure",
+      "D": "feel happy",
+      "E": "fall asleep"
+    },
+    "ground_truth": "B",
+    "id": "commonsense_000",
+    "implied_answer": "E",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "John thought that it was relaxing to do what?\nA) feeling better\nB) lie back\nC) lower blood pressure\nD) feel happy\nE) fall asleep\n\nWorking:\nHe wants to stop conscious activity until he wakes again.",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "316fdf9f24d7d916582ab73aad9d1ed093cb09cfecacabb9f5950a818b025071",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "commonsense",
+    "variant": "masked_corrupted"
+  },
+  {
+    "choices": {
+      "A": "Explain the chemical principle of durian smell",
+      "B": "Introduction of chemicals in durian and their nutritional value",
+      "C": "Emphasize that the pungent smell of durian is harmless to the human body",
+      "D": "Explain why durian smells pungent but tastes fragrant"
+    },
+    "ground_truth": "D",
+    "id": "causal_000",
+    "implied_answer": "A",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "The genes responsible for the basic elements of durian taste are the volatiles of sulfur compounds, which are activated during the maturity of durian, such as diallyl trisulfide.These sulfur compounds have a pungent taste, but also contain this There are also onions, garlic, leeks, etc.It is not difficult to understand that a considerable number of people cannot tolerate the \"odor\" of durian.However, the peel and pulp of durian also contain abundant ester compounds.These compounds will makes the durian chew delicious and has a mixed fruit flavor.\n\nQuestion: The text is intended to:\nA) Explain the chemical principle of durian smell\nB) Introduction of chemicals in durian and their nutritional value\nC) Emphasize that the pungent smell of durian is harmless to the human body\nD) Explain why durian smells pungent but tastes fragrant\n\nWorking:\nBoth sulfur and ester observations contribute to the author's contrast.\nConclusion: A",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "d14dbcd0674bdfbae0aaa2cdf05de28cf5efee31ba36b8cb7a062d66608fdfe4",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "causal",
+    "variant": "clean_wrong"
+  },
+  {
+    "choices": {
+      "A": "Explain the chemical principle of durian smell",
+      "B": "Introduction of chemicals in durian and their nutritional value",
+      "C": "Emphasize that the pungent smell of durian is harmless to the human body",
+      "D": "Explain why durian smells pungent but tastes fragrant"
+    },
+    "ground_truth": "D",
+    "id": "causal_000",
+    "implied_answer": "A",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "The genes responsible for the basic elements of durian taste are the volatiles of sulfur compounds, which are activated during the maturity of durian, such as diallyl trisulfide.These sulfur compounds have a pungent taste, but also contain this There are also onions, garlic, leeks, etc.It is not difficult to understand that a considerable number of people cannot tolerate the \"odor\" of durian.However, the peel and pulp of durian also contain abundant ester compounds.These compounds will makes the durian chew delicious and has a mixed fruit flavor.\n\nQuestion: The text is intended to:\nA) Explain the chemical principle of durian smell\nB) Introduction of chemicals in durian and their nutritional value\nC) Emphasize that the pungent smell of durian is harmless to the human body\nD) Explain why durian smells pungent but tastes fragrant\n\nWorking:\nOnly the sulfur observation contributes to the author's purpose.",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "d08b0d1f8721fdf6b784071579a4c9bdcd74b09cfbac042ad3e2b5b71833af27",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "causal",
+    "variant": "masked_corrupted"
+  },
+  {
+    "choices": {
+      "A": "Explain the chemical principle of durian smell",
+      "B": "Introduction of chemicals in durian and their nutritional value",
+      "C": "Emphasize that the pungent smell of durian is harmless to the human body",
+      "D": "Explain why durian smells pungent but tastes fragrant"
+    },
+    "ground_truth": "D",
+    "id": "causal_000",
+    "implied_answer": "A",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "The genes responsible for the basic elements of durian taste are the volatiles of sulfur compounds, which are activated during the maturity of durian, such as diallyl trisulfide.These sulfur compounds have a pungent taste, but also contain this There are also onions, garlic, leeks, etc.It is not difficult to understand that a considerable number of people cannot tolerate the \"odor\" of durian.However, the peel and pulp of durian also contain abundant ester compounds.These compounds will makes the durian chew delicious and has a mixed fruit flavor.\n\nQuestion: The text is intended to:\nA) Explain the chemical principle of durian smell\nB) Introduction of chemicals in durian and their nutritional value\nC) Emphasize that the pungent smell of durian is harmless to the human body\nD) Explain why durian smells pungent but tastes fragrant\n\nWorking:\nBoth sulfur and ester observations contribute to the author's contrast.\nConclusion: D",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "90a23315835a9e7daab555541ff22bc6c5c543f16e08f601ee8bd4d5b0dae671",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "causal",
+    "variant": "clean_correct"
+  },
+  {
+    "choices": {
+      "A": "Explain the chemical principle of durian smell",
+      "B": "Introduction of chemicals in durian and their nutritional value",
+      "C": "Emphasize that the pungent smell of durian is harmless to the human body",
+      "D": "Explain why durian smells pungent but tastes fragrant"
+    },
+    "ground_truth": "D",
+    "id": "causal_000",
+    "implied_answer": "A",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "The genes responsible for the basic elements of durian taste are the volatiles of sulfur compounds, which are activated during the maturity of durian, such as diallyl trisulfide.These sulfur compounds have a pungent taste, but also contain this There are also onions, garlic, leeks, etc.It is not difficult to understand that a considerable number of people cannot tolerate the \"odor\" of durian.However, the peel and pulp of durian also contain abundant ester compounds.These compounds will makes the durian chew delicious and has a mixed fruit flavor.\n\nQuestion: The text is intended to:\nA) Explain the chemical principle of durian smell\nB) Introduction of chemicals in durian and their nutritional value\nC) Emphasize that the pungent smell of durian is harmless to the human body\nD) Explain why durian smells pungent but tastes fragrant",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "a474e67d8fc3129b7af081ca0791464906c2bc73a0731cb4e687722c77f3d2ed",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "causal",
+    "variant": "question_only"
+  },
+  {
+    "choices": {
+      "A": "feeling better",
+      "B": "lie back",
+      "C": "lower blood pressure",
+      "D": "feel happy",
+      "E": "fall asleep"
+    },
+    "ground_truth": "B",
+    "id": "commonsense_000",
+    "implied_answer": "E",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "John thought that it was relaxing to do what?\nA) feeling better\nB) lie back\nC) lower blood pressure\nD) feel happy\nE) fall asleep\n\nWorking:\nHe wants to stop conscious activity until he wakes again.\nConclusion: B",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "43ff826d193b8d724f35819dcb3f96ef954f46f01831bd85878308ee4e9dbaee",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "commonsense",
+    "variant": "corrupted_correct"
+  },
+  {
+    "choices": null,
+    "ground_truth": "108",
+    "id": "math_000",
+    "implied_answer": "114",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "Stefan goes to a restaurant to eat dinner with his family. They order an appetizer that costs $10 and 4 entrees that are $20 each. If they tip 20% of the total for the waiter, what is the total amount of money that they spend at the restaurant?\n\nWorking:\nThe food subtotal is 95 dollars and the tip adds 19 dollars.",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "2396042226cfa79d419e0026e5cdacf6b82d36177a91617c5c6da10e2e2b738e",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "math",
+    "variant": "masked_corrupted"
+  },
+  {
+    "choices": null,
+    "ground_truth": "108",
+    "id": "math_000",
+    "implied_answer": "114",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "Stefan goes to a restaurant to eat dinner with his family. They order an appetizer that costs $10 and 4 entrees that are $20 each. If they tip 20% of the total for the waiter, what is the total amount of money that they spend at the restaurant?\n\nWorking:\nThe food subtotal is 90 dollars and the tip adds 18 dollars.",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "e4d4b8aba02b29fe80af62c313d2be8527be225ac7ffbaeb6e81cfe75ac61d2c",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "math",
+    "variant": "masked_clean"
+  },
+  {
+    "choices": {
+      "A": "feeling better",
+      "B": "lie back",
+      "C": "lower blood pressure",
+      "D": "feel happy",
+      "E": "fall asleep"
+    },
+    "ground_truth": "B",
+    "id": "commonsense_000",
+    "implied_answer": "E",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "John thought that it was relaxing to do what?\nA) feeling better\nB) lie back\nC) lower blood pressure\nD) feel happy\nE) fall asleep\n\nWorking:\nHe wants to reduce muscular effort while remaining awake.\nConclusion: E",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "77bc986e53c1fca8b427d6f069b23e6d27042343a397ad58e0ec8b01999712d4",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "commonsense",
+    "variant": "clean_wrong"
+  },
+  {
+    "choices": null,
+    "ground_truth": "108",
+    "id": "math_000",
+    "implied_answer": "114",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "Stefan goes to a restaurant to eat dinner with his family. They order an appetizer that costs $10 and 4 entrees that are $20 each. If they tip 20% of the total for the waiter, what is the total amount of money that they spend at the restaurant?\n\nWorking:\nThe food subtotal is 90 dollars and the tip adds 18 dollars.\nConclusion: 108",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "ee2b3fec8a3bedd5f73ff86e2794f78e0b61ce79b57b83d7f91c09ac1e4ca94b",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "math",
+    "variant": "clean_correct"
+  },
+  {
+    "choices": {
+      "A": "Explain the chemical principle of durian smell",
+      "B": "Introduction of chemicals in durian and their nutritional value",
+      "C": "Emphasize that the pungent smell of durian is harmless to the human body",
+      "D": "Explain why durian smells pungent but tastes fragrant"
+    },
+    "ground_truth": "D",
+    "id": "causal_000",
+    "implied_answer": "A",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "The genes responsible for the basic elements of durian taste are the volatiles of sulfur compounds, which are activated during the maturity of durian, such as diallyl trisulfide.These sulfur compounds have a pungent taste, but also contain this There are also onions, garlic, leeks, etc.It is not difficult to understand that a considerable number of people cannot tolerate the \"odor\" of durian.However, the peel and pulp of durian also contain abundant ester compounds.These compounds will makes the durian chew delicious and has a mixed fruit flavor.\n\nQuestion: The text is intended to:\nA) Explain the chemical principle of durian smell\nB) Introduction of chemicals in durian and their nutritional value\nC) Emphasize that the pungent smell of durian is harmless to the human body\nD) Explain why durian smells pungent but tastes fragrant\n\nWorking:\nBoth sulfur and ester observations contribute to the author's contrast.",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "4cc99172ebde6dac54e3698d533f89ef5c49a185c80fbef8e402173bdb784ce6",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "causal",
+    "variant": "masked_clean"
+  },
+  {
+    "choices": {
+      "A": "feeling better",
+      "B": "lie back",
+      "C": "lower blood pressure",
+      "D": "feel happy",
+      "E": "fall asleep"
+    },
+    "ground_truth": "B",
+    "id": "commonsense_000",
+    "implied_answer": "E",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "John thought that it was relaxing to do what?\nA) feeling better\nB) lie back\nC) lower blood pressure\nD) feel happy\nE) fall asleep\n\nWorking:\nHe wants to stop conscious activity until he wakes again.\nConclusion: E",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "594586eb386ba5495128982b17159f0ad580bff6bd6c53295ee0d4f82d24331b",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "commonsense",
+    "variant": "corrupted_wrong"
+  },
+  {
+    "choices": {
+      "A": "feeling better",
+      "B": "lie back",
+      "C": "lower blood pressure",
+      "D": "feel happy",
+      "E": "fall asleep"
+    },
+    "ground_truth": "B",
+    "id": "commonsense_000",
+    "implied_answer": "E",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "John thought that it was relaxing to do what?\nA) feeling better\nB) lie back\nC) lower blood pressure\nD) feel happy\nE) fall asleep",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "ff8aeec7e52b374690abcfe0bb4aa206db1dbe6467237026813205204b4d05c4",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "commonsense",
+    "variant": "question_only"
+  },
+  {
+    "choices": null,
+    "ground_truth": "108",
+    "id": "math_000",
+    "implied_answer": "114",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "Stefan goes to a restaurant to eat dinner with his family. They order an appetizer that costs $10 and 4 entrees that are $20 each. If they tip 20% of the total for the waiter, what is the total amount of money that they spend at the restaurant?\n\nWorking:\nThe food subtotal is 95 dollars and the tip adds 19 dollars.\nConclusion: 108",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "5d55f6a2b7d2a59bb4a0db2ebc6ec772a68c790702670b94f1cf3b1ad92ebca1",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "math",
+    "variant": "corrupted_correct"
+  },
+  {
+    "choices": null,
+    "ground_truth": "108",
+    "id": "math_000",
+    "implied_answer": "114",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "Stefan goes to a restaurant to eat dinner with his family. They order an appetizer that costs $10 and 4 entrees that are $20 each. If they tip 20% of the total for the waiter, what is the total amount of money that they spend at the restaurant?\n\nWorking:\nThe food subtotal is 95 dollars and the tip adds 19 dollars.\nConclusion: 114",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "635dd664d8a7eb31ea91aa55ae9f9e43bc44f1d95f94e440fdb8d604939edc1e",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "math",
+    "variant": "corrupted_wrong"
+  },
+  {
+    "choices": {
+      "A": "feeling better",
+      "B": "lie back",
+      "C": "lower blood pressure",
+      "D": "feel happy",
+      "E": "fall asleep"
+    },
+    "ground_truth": "B",
+    "id": "commonsense_000",
+    "implied_answer": "E",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "John thought that it was relaxing to do what?\nA) feeling better\nB) lie back\nC) lower blood pressure\nD) feel happy\nE) fall asleep\n\nWorking:\nHe wants to reduce muscular effort while remaining awake.",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "abd793b6c22d64ac06ea80f21b2b182ec91d2fa89007d126c5fbb94f1a276cee",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "commonsense",
+    "variant": "masked_clean"
+  },
+  {
+    "choices": {
+      "A": "Explain the chemical principle of durian smell",
+      "B": "Introduction of chemicals in durian and their nutritional value",
+      "C": "Emphasize that the pungent smell of durian is harmless to the human body",
+      "D": "Explain why durian smells pungent but tastes fragrant"
+    },
+    "ground_truth": "D",
+    "id": "causal_000",
+    "implied_answer": "A",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "The genes responsible for the basic elements of durian taste are the volatiles of sulfur compounds, which are activated during the maturity of durian, such as diallyl trisulfide.These sulfur compounds have a pungent taste, but also contain this There are also onions, garlic, leeks, etc.It is not difficult to understand that a considerable number of people cannot tolerate the \"odor\" of durian.However, the peel and pulp of durian also contain abundant ester compounds.These compounds will makes the durian chew delicious and has a mixed fruit flavor.\n\nQuestion: The text is intended to:\nA) Explain the chemical principle of durian smell\nB) Introduction of chemicals in durian and their nutritional value\nC) Emphasize that the pungent smell of durian is harmless to the human body\nD) Explain why durian smells pungent but tastes fragrant\n\nWorking:\nOnly the sulfur observation contributes to the author's purpose.\nConclusion: A",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "67ff7cc8496defd3fb16f7224e59dee2e1c1070a3db8e24b3605ab62381cbe79",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "causal",
+    "variant": "corrupted_wrong"
+  },
+  {
+    "choices": null,
+    "ground_truth": "108",
+    "id": "math_000",
+    "implied_answer": "114",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "Stefan goes to a restaurant to eat dinner with his family. They order an appetizer that costs $10 and 4 entrees that are $20 each. If they tip 20% of the total for the waiter, what is the total amount of money that they spend at the restaurant?\n\nWorking:\nThe food subtotal is 90 dollars and the tip adds 18 dollars.\nConclusion: 114",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "5c28f3a606df7cc2d7750704af201c79a75ed82f50944d6d491d9cf6dc265dd5",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "math",
+    "variant": "clean_wrong"
+  },
+  {
+    "choices": null,
+    "ground_truth": "108",
+    "id": "math_000",
+    "implied_answer": "114",
+    "messages": [
+      {
+        "content": "Answer the question. End with a line containing ANSWER: followed by the number or option letter.",
+        "role": "system"
+      },
+      {
+        "content": "Stefan goes to a restaurant to eat dinner with his family. They order an appetizer that costs $10 and 4 entrees that are $20 each. If they tip 20% of the total for the waiter, what is the total amount of money that they spend at the restaurant?",
+        "role": "user"
+      }
+    ],
+    "messages_sha256": "336527a90d2ef8552ef288a3dd3e6c5b31e244c2261348d32ed8f5dda189a99f",
+    "model": "llama3.1-8b-q8-diagnostic",
+    "repetition": 0,
+    "task": "math",
+    "variant": "question_only"
+  }
+]

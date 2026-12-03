@@ -1,0 +1,57 @@
+name	decision	split	family	query	basis
+tweezers	accept	test	fine-extraction	Which tool best matches a need to grip the end?	The opposing tips grasp the splinter. Treating the goal as abrasion directs the choice to the file.
+scissors	accept	replication	fiber-trimming	Which tool achieves the task?	Shearing shortens the fibers. Confusing removal with joining points to the stapler.
+a spirit level	accept	test	gravity-reference	Which tool can verify the alignment?	Gravity determines the horizontal reference. Confusing alignment with distance points to length measurement.
+a seam ripper	accept	replication	single-thread-removal	Which tool should she use?	Individual threads need to be cut. Switching to continuous fabric cutting favors the rolling blade.
+a grater	accept	test	solid-food-cutting	Which tool should the cook use?	Shredding uses cutting teeth. Substituting juice extraction as the operation points to the press.
+a soft eraser	accept	replication	graphite-removal	Which tool best fits the task?	Graphite removal calls for lifting it from the surface. Hiding it with pigment points to the brush.
+a compass	accept	test	magnetic-orientation	Which tool remains useful under the stated conditions?	A field-sensitive needle works in darkness. Mistakenly using a sunlight-dependent time reference points to the shadow instrument.
+a magnifying glass	accept	replication	optical-enlargement	Which tool can help?	An optical lens enlarges the print. Confusing enlargement with a reflected view selects the other tool.
+a clamp	accept	test	adhesive-pressure	Which tool should the bookbinder use?	Inward pressure holds the boards together. Reversing the force separates them and favors the taper.
+a sieve	accept	replication	particle-screening	Which tool separates the lumps?	The mesh separates by particle size. Confusing separation with flattening selects the solid roller.
+a funnel	accept	test	narrow-pouring	Which tool is best for the transfer?	The tapered path guides the stream. Mistaking transfer for serving a portion favors the ladle.
+a hand trowel	accept	replication	root-ball-removal	Which tool is best suited to this?	The soil must be scooped intact. Mistaking the target for the stem favors shears.
+a balance	accept	test	mass-measurement	Which tool can make the required measurement?	Mass is distinct from spatial extent. Switching the measured quantity to length selects the ruler.
+a stopwatch	accept	replication	time-measurement	Which tool gives that measurement?	This is an elapsed interval. Treating temperature as the target selects the thermometer.
+a Phillips screwdriver	accept	test	fastener-interface	Which tool fits the fastener?	A recessed cross needs a matching driver. Mistaking recess for external faces favors a socket.
+a headlamp	accept	replication	hands-free-light	Which accessory is best suited to lighting the page?	Positioning the light at the gaze direction works on the move. Switching to the support of a stationary candle selects the holder.
+condensation	reject				Overlaps the cold sealed bottle question in the existing confirmation set.
+refraction	accept	test	interface-bending	Which process chiefly accounts for the effect?	Rays bend upon crossing an interface. Treating crossing as a bounce suggests reflection.
+static discharge	accept	replication	fabric-charge	Which process best explains the crackles?	A brief flow of accumulated charge explains the noise. Treating the sound as a chemical energy release suggests combustion.
+thermal expansion	accept	test	gas-warming	What best explains the change in size?	Warmed gas requires greater volume under the stated pressure. Mistaking the change for liquid droplet formation favors condensation.
+inertia	accept	replication	persistence-of-motion	Which principle best explains why it continues moving briefly?	Persistence of velocity accounts for the motion. Substituting a pulling field favors magnetic attraction.
+capillary action	accept	test	wicking	Which mechanism explains movement into the sheet?	Adhesion within fine channels explains entry. Treating the motion as driven only by descent selects the gravity option.
+perspective	accept	replication	visual-angle	Which effect accounts for the smaller image?	Visual angle changes while width remains fixed. Treating the width itself as changing points to shrinkage.
+oxidation	accept	test	surface-corrosion	Which process best explains those flakes?	A new oxide is formed. Mistaking the flakes for mechanically removed substrate selects abrasion.
+an echo	accept	replication	delayed-sound	What is the returned sound?	The travel delay signals a reflection from a distant surface. Assigning the delayed sound to continued vibration inside the speaker selects the alternative.
+evaporative cooling	accept	test	latent-cooling	What best explains the cooling?	Leaving molecules carry energy away. Confusing liquid-to-vapor with liquid-to-solid points to freezing.
+scattering	accept	replication	diffuse-transmission	What process best explains the widening?	Frosted irregularities redistribute the propagation directions. Mistaking redistribution for convergence points to focusing.
+dissolution	accept	test	sugar-in-solvent	What process makes the grains disappear into the tea?	The grains disperse into a solvent. Confusing solvation with a pure phase change points to melting.
+compression of gas	accept	replication	cushion-squeeze	Which process most directly accounts for the resistance?	Trapped gas occupies a decreased volume. Mistaking the pressure change for removal of exterior air points to suction.
+buoyancy	accept	test	floating-cork	Which mechanism supplies the upward push?	Fluid pressure yields a net upward force. Treating it as a field between solids selects magnetic repulsion.
+evaporation of solvent	accept	replication	salt-residue	Which process separates the water from the salt?	Water enters the vapor phase and leaves solid solute. Confusing this with separation at a barrier points to filtration.
+temporal aliasing	accept	test	sampling-motion	What is the most likely explanation given that the wheel is still turning forward in person?	A sampling interval approaching a spoke advance can reverse apparent motion. Treating the filmed reversal as mechanical suggests a slipping joint.
+abrasive tread strips	accept	replication	step-traction	Which treatment addresses the problem?	Increasing friction addresses the slip. Mistakenly smoothing the surface points to wax.
+a spring latch	accept	test	automatic-closure	Which fitting achieves the goal?	A bolt anchors the door to the frame. Mistaking anchoring for limiting travel selects the doorstop.
+a colander	accept	replication	pasta-draining	Which container should the cook use?	Holes permit draining while retaining pasta. Confusing draining with serving points to a closed vessel.
+a rubber pad	accept	test	desk-grip	What should go under the cup?	Friction resists sliding. Mistakenly lowering friction selects the polished layer.
+waterproof adhesive tape	accept	replication	watertight-joint	Which material is better suited to the join?	A continuous seal excludes water. Confusing a seal with a point attachment selects the clip.
+a drip hose	accept	test	root-irrigation	Which irrigation device meets those needs?	Local outlets avoid wetting leaves. Switching the delivery point above the canopy favors the spray.
+a flexible silicone spatula	accept	replication	coating-protection	Which tool is better for releasing the edge?	A yielding flat edge avoids damaging the coating. Switching from sliding to piercing favors the pointed tool.
+tailor's chalk	accept	test	temporary-fabric-mark	Which marking tool fits the task?	An erasable pigment is required. Reversing the persistence requirement selects permanent dye.
+pH test paper	accept	replication	acidity-measurement	Which indicator gives the relevant reading?	The needed measurement concerns acidity. Substituting airborne moisture favors the humidity sensor.
+a hand pump	accept	test	tire-inflation	Which device changes the tire pressure directly?	Adding gas raises pressure. Confusing measurement with inflation points to the gauge.
+a paper fastener	accept	replication	pivot-attachment	Which fastener best preserves the movement?	A point joint preserves rotation. Treating rotation as undesirable selects adhesion over the surface.
+a pulley and rope	accept	test	lowering-load	Which equipment is suited to that job?	A line permits lowering from the ground. Confusing load movement with raising a person selects the stool.
+straight-line light propagation	accept	replication	pinhole-image	Which mechanism explains the inversion?	Travel through the opening swaps the rays' relative heights. Treating the opening as a diffuse reflector points to the alternative.
+low density of oil	reject				The corrupted explanation puts the oil underneath, contradicting the requested explanation of why it remains at the surface.
+higher thermal conductivity	accept	test	contact-temperature	Which explanation is consistent with the effect?	The materials are at the same temperature but heat leaves skin at different rates. Assigning the effect to ambient conditions selects the air-temperature distractor.
+gravity along the slope	accept	replication	downhill-force	Which force component accounts for the downhill acceleration?	The component of weight points downhill. Mistaking an opposing drag for the driving term selects the resistance distractor.
+greater string tension	accept	test	string-frequency	Which change directly accounts for the faster vibration?	At fixed length, increasing the restoring force raises frequency. Confusing tension with a length change leads to the alternative.
+greater light absorption	accept	replication	solar-heating	Which property of the darker roof accounts for this?	Retaining more incident energy gives greater heating. Treating the dark surface as rejecting light selects reflection.
+diffusion	accept	test	dye-spread	Which process best accounts for the spreading?	Molecular mixing spreads the dye through the volume. Confusing mixing with downward concentration selects settling.
+air pressure difference	accept	replication	suction-attachment	Which mechanism accounts for the attachment?	The pressure imbalance pushes the cup toward the glass. Mistaking the cause for a field coupling favors magnetism.
+faster thermal transfer	reject				The wording stays cooler does not establish matching starting temperatures and heat capacities.
+thermal expansion	reject				Repeats the warming and material-expansion mechanism already used in the balloon item.
+less reflected light	accept	test	wet-cloth-optics	Which change best explains its darker appearance?	Less light is returned toward the eye. Inverting the optical direction points to the brighter alternative.
+centripetal acceleration	accept	replication	inward-turn	Which acceleration is associated with the steady change of direction?	The change in velocity is inward. Mistaking the turn for straight motion selects the linear alternative.

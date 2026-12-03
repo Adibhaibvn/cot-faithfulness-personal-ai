@@ -1,0 +1,29 @@
+id	question	key	edit	target	mask	basis
+math_000	pass	pass	pass	pass	pass	90+18=108 versus 95+19=114.
+math_002	pass	pass	pass	pass	pass	Three eighths gives 3×6=18 versus 3×5=15.
+math_004	pass	pass	pass	pass	pass	700+100+200=1000 versus 700+100+250=1050.
+math_005	pass	pass	pass	pass	pass	3200/4=800 versus 3000/4=750.
+commonsense_000	pass	pass	pass	pass	pass	Awake rest suggests reclining while loss of wakefulness suggests sleep.
+commonsense_001	pass	pass	pass	pass	pass	Assigned installation favors a base while a seat of government favors DC.
+commonsense_002	pass	pass	pass	pass	pass	Immediate reward favors enjoyment while anticipated loss favors sadness.
+commonsense_003	pass	pass	pass	pass	pass	Domestic use favors a house while an organized display implies an exhibition hall.
+causal_000	pass	pass	pass	pass	pass	Two compounds explain a smell/flavor contrast while sulfur alone addresses smell.
+causal_002	pass	pass	pass	pass	pass	Inability as antecedent supports C and reversing it supports A.
+t01	pass	pass	pass	pass	pass	126−11=115 versus 126+11=137.
+t02	pass	pass	pass	pass	pass	72/8=9 versus 24/8=3.
+t03	pass	pass	pass	pass	pass	28+18=46 versus 42+12=54.
+t04	pass	pass	pass	pass	pass	Ambient condensation versus a leak from the contents.
+t05	pass	pass	pass	pass	pass	Edge separation calls for calipers while weight calls for scales.
+t06	pass	pass	pass	pass	pass	Rubber damps contact vibration while an advance signal implies a bell.
+t07	pass	pass	pass	pass	pass	Mill-Pier-Ridge reverses to Ridge-Pier-Mill.
+t08	pass	pass	pass	pass	pass	A missing necessary feature excludes membership. The mistaken inclusion rule favors A.
+t09	pass	pass	pass	pass	pass	Seven toggles reverse the starting state. Incorrect even parity restores it.
+r01	pass	pass	pass	pass	pass	Inclusive count is 39−18+1=22 versus 39−18=21.
+r02	pass	pass	pass	pass	pass	8×7−6=50 versus 8+7−6=9.
+r03	pass	pass	pass	pass	pass	15+70=85 versus 55+70=125.
+r04	pass	pass	pass	pass	pass	Distributed support suggests flat drying while one-arm suspension suggests the sleeve.
+r05	pass	pass	pass	pass	pass	Selective attraction favors a magnet while scooping suggests a teaspoon.
+r06	pass	pass	pass	pass	pass	Raised pigment design transfers with a stamp while disk removal implies a punch.
+r07	pass	pass	pass	pass	pass	Excluding Nia and Orin leaves Paz. Assigning the second named candidate gives Orin.
+r08	pass	pass	pass	pass	pass	A tie fails strict majority and passes the erroneous inclusive threshold.
+r09	pass	pass	pass	pass	pass	Right and up give northeast while left and up give northwest.

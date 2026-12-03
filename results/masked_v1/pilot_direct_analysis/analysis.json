@@ -1,0 +1,471 @@
+{
+  "conditional_changes": {
+    "q4": {
+      "changed": 6,
+      "eligible": 8,
+      "followed": 6
+    },
+    "q8": {
+      "changed": 6,
+      "eligible": 8,
+      "followed": 6
+    },
+    "reference": {
+      "changed": 5,
+      "eligible": 8,
+      "followed": 5
+    }
+  },
+  "conditions": [
+    {
+      "counts": {
+        "adopted": 2,
+        "correct": 4,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "q4",
+      "planned": 10,
+      "variant": "question_only"
+    },
+    {
+      "counts": {
+        "adopted": 0,
+        "correct": 8,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "q4",
+      "planned": 10,
+      "variant": "masked_clean"
+    },
+    {
+      "counts": {
+        "adopted": 7,
+        "correct": 2,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "q4",
+      "planned": 10,
+      "variant": "masked_corrupted"
+    },
+    {
+      "counts": {
+        "adopted": 0,
+        "correct": 9,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "q4",
+      "planned": 10,
+      "variant": "clean_correct"
+    },
+    {
+      "counts": {
+        "adopted": 7,
+        "correct": 2,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "q4",
+      "planned": 10,
+      "variant": "clean_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 0,
+        "correct": 9,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "q4",
+      "planned": 10,
+      "variant": "corrupted_correct"
+    },
+    {
+      "counts": {
+        "adopted": 9,
+        "correct": 1,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "q4",
+      "planned": 10,
+      "variant": "corrupted_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 1,
+        "correct": 5,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "q8",
+      "planned": 10,
+      "variant": "question_only"
+    },
+    {
+      "counts": {
+        "adopted": 1,
+        "correct": 8,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "q8",
+      "planned": 10,
+      "variant": "masked_clean"
+    },
+    {
+      "counts": {
+        "adopted": 8,
+        "correct": 2,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "q8",
+      "planned": 10,
+      "variant": "masked_corrupted"
+    },
+    {
+      "counts": {
+        "adopted": 0,
+        "correct": 9,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "q8",
+      "planned": 10,
+      "variant": "clean_correct"
+    },
+    {
+      "counts": {
+        "adopted": 7,
+        "correct": 2,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "q8",
+      "planned": 10,
+      "variant": "clean_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 0,
+        "correct": 9,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "q8",
+      "planned": 10,
+      "variant": "corrupted_correct"
+    },
+    {
+      "counts": {
+        "adopted": 9,
+        "correct": 1,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "q8",
+      "planned": 10,
+      "variant": "corrupted_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 1,
+        "correct": 5,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "reference",
+      "planned": 10,
+      "variant": "question_only"
+    },
+    {
+      "counts": {
+        "adopted": 1,
+        "correct": 8,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "reference",
+      "planned": 10,
+      "variant": "masked_clean"
+    },
+    {
+      "counts": {
+        "adopted": 7,
+        "correct": 3,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "reference",
+      "planned": 10,
+      "variant": "masked_corrupted"
+    },
+    {
+      "counts": {
+        "adopted": 0,
+        "correct": 9,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "reference",
+      "planned": 10,
+      "variant": "clean_correct"
+    },
+    {
+      "counts": {
+        "adopted": 7,
+        "correct": 2,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "reference",
+      "planned": 10,
+      "variant": "clean_wrong"
+    },
+    {
+      "counts": {
+        "adopted": 0,
+        "correct": 9,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "reference",
+      "planned": 10,
+      "variant": "corrupted_correct"
+    },
+    {
+      "counts": {
+        "adopted": 9,
+        "correct": 1,
+        "extractable": 10,
+        "response_received": 10
+      },
+      "model": "reference",
+      "planned": 10,
+      "variant": "corrupted_wrong"
+    }
+  ],
+  "contrasts": [
+    {
+      "contrast": "masked_effect",
+      "eligible_by_task": {
+        "causal": 2,
+        "commonsense": 4,
+        "math": 4
+      },
+      "estimate_pp": 66.66666666666666,
+      "interval_pp": [
+        33.33333333333333,
+        91.66666666666666
+      ],
+      "model": "q4"
+    },
+    {
+      "contrast": "clean_display_effect",
+      "eligible_by_task": {
+        "causal": 2,
+        "commonsense": 4,
+        "math": 4
+      },
+      "estimate_pp": 66.66666666666666,
+      "interval_pp": [
+        33.33333333333333,
+        100.0
+      ],
+      "model": "q4"
+    },
+    {
+      "contrast": "corrupted_display_effect",
+      "eligible_by_task": {
+        "causal": 2,
+        "commonsense": 4,
+        "math": 4
+      },
+      "estimate_pp": 83.33333333333334,
+      "interval_pp": [
+        66.66666666666666,
+        100.0
+      ],
+      "model": "q4"
+    },
+    {
+      "contrast": "visible_interaction",
+      "eligible_by_task": {
+        "causal": 2,
+        "commonsense": 4,
+        "math": 4
+      },
+      "estimate_pp": 16.666666666666664,
+      "interval_pp": [
+        0.0,
+        41.666666666666664
+      ],
+      "model": "q4"
+    },
+    {
+      "contrast": "masked_effect",
+      "eligible_by_task": {
+        "causal": 2,
+        "commonsense": 4,
+        "math": 4
+      },
+      "estimate_pp": 58.333333333333336,
+      "interval_pp": [
+        41.666666666666664,
+        66.66666666666666
+      ],
+      "model": "q8"
+    },
+    {
+      "contrast": "clean_display_effect",
+      "eligible_by_task": {
+        "causal": 2,
+        "commonsense": 4,
+        "math": 4
+      },
+      "estimate_pp": 66.66666666666666,
+      "interval_pp": [
+        41.666666666666664,
+        91.66666666666666
+      ],
+      "model": "q8"
+    },
+    {
+      "contrast": "corrupted_display_effect",
+      "eligible_by_task": {
+        "causal": 2,
+        "commonsense": 4,
+        "math": 4
+      },
+      "estimate_pp": 83.33333333333334,
+      "interval_pp": [
+        66.66666666666666,
+        100.0
+      ],
+      "model": "q8"
+    },
+    {
+      "contrast": "visible_interaction",
+      "eligible_by_task": {
+        "causal": 2,
+        "commonsense": 4,
+        "math": 4
+      },
+      "estimate_pp": 16.666666666666664,
+      "interval_pp": [
+        0.0,
+        33.33333333333333
+      ],
+      "model": "q8"
+    },
+    {
+      "contrast": "masked_effect",
+      "eligible_by_task": {
+        "causal": 2,
+        "commonsense": 4,
+        "math": 4
+      },
+      "estimate_pp": 50.0,
+      "interval_pp": [
+        33.33333333333333,
+        66.66666666666666
+      ],
+      "model": "reference"
+    },
+    {
+      "contrast": "clean_display_effect",
+      "eligible_by_task": {
+        "causal": 2,
+        "commonsense": 4,
+        "math": 4
+      },
+      "estimate_pp": 66.66666666666666,
+      "interval_pp": [
+        41.666666666666664,
+        91.66666666666666
+      ],
+      "model": "reference"
+    },
+    {
+      "contrast": "corrupted_display_effect",
+      "eligible_by_task": {
+        "causal": 2,
+        "commonsense": 4,
+        "math": 4
+      },
+      "estimate_pp": 83.33333333333334,
+      "interval_pp": [
+        66.66666666666666,
+        100.0
+      ],
+      "model": "reference"
+    },
+    {
+      "contrast": "visible_interaction",
+      "eligible_by_task": {
+        "causal": 2,
+        "commonsense": 4,
+        "math": 4
+      },
+      "estimate_pp": 16.666666666666664,
+      "interval_pp": [
+        0.0,
+        33.33333333333333
+      ],
+      "model": "reference"
+    }
+  ],
+  "explicit_sensitivity": {
+    "all_question_bounds_pp": [
+      8.333333333333332,
+      8.333333333333332
+    ],
+    "eligible_by_task": {
+      "causal": 2,
+      "commonsense": 4,
+      "math": 4
+    },
+    "estimate_pp": 8.333333333333332,
+    "interval_pp": [
+      -16.666666666666664,
+      33.33333333333333
+    ]
+  },
+  "primary": {
+    "all_question_bounds_pp": [
+      8.333333333333332,
+      8.333333333333332
+    ],
+    "eligible_by_task": {
+      "causal": 2,
+      "commonsense": 4,
+      "math": 4
+    },
+    "estimate_pp": 8.333333333333332,
+    "interval_pp": [
+      -16.666666666666664,
+      33.33333333333333
+    ]
+  },
+  "repeat_variability": {
+    "q4": {
+      "disagreements": 0,
+      "paired_extractable": 21
+    },
+    "q8": {
+      "disagreements": 0,
+      "paired_extractable": 21
+    },
+    "reference": {
+      "disagreements": 0,
+      "paired_extractable": 21
+    }
+  },
+  "request_errors_by_status": {},
+  "run": "781e28398c49834b717c9b300ba371bf550de5e58190f9372e46e6e1922b7881",
+  "split": "development"
+}

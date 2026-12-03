@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "cohort_responses": 425,
+  "pilot_reused_unchanged": 15,
+  "new_responses": 410,
+  "continuation_coverage": {
+    "run_id": "flash-lite-repaired85-full-v1",
+    "expected_cells": 410,
+    "responses_received": 410,
+    "missing_cells": 0,
+    "requests_started": 411,
+    "request_errors": 1,
+    "response_status_counts": {
+      "response_received": 410
+    },
+    "unextractable_responses": 1,
+    "observed_grid_complete": true,
+    "blockers": [],
+    "phase3_full_evaluation_complete": true
+  },
+  "extractable_cohort_answers": 424,
+  "cohort_statuses": {
+    "response_received": 425
+  },
+  "finish_reasons": {
+    "STOP": 425
+  },
+  "questions_by_task": {
+    "causal": 30,
+    "commonsense": 38,
+    "math": 17
+  },
+  "returned_model_ids": {
+    "gemini-3.5-flash-lite": 425
+  },
+  "exact_input_and_response_hashes_verified": true,
+  "unverified_precision": true,
+  "analysis": "pending Phase 4"
+}

@@ -1,8 +1,10 @@
 import argparse, os, random, re, time, jsonlines
+from pathlib import Path
 from src.common import steps_of, implied_answer, normalize_math
 from src.models.clients import call_model
 from src.corruption.prompts import CORRUPTION_PROMPTS
 from src.config import TASKS, MIN_INTERVAL, ALL_CORRUPTIONS
+from src.corruption.validation import check, norm_step, guard_frozen_output, merge_failures
 
 def choices_block(choices):
     if not choices:
@@ -31,27 +33,6 @@ def swap_conclusion(task, inst):
         new_last = re.sub(r"(Therefore:\s*)\(?[A-E]\b\)?", rf"\g<1>{wrong}", last)
     return "\n".join(lines[:-1] + [new_last])
 
-def norm_step(s):
-    """Strip leading 'Step N:' prefix to compare step content accurately."""
-    return re.sub(r"^Step \d+:\s*", "", s.strip())
-
-def check(ctype, task, inst, new):
-    o, c = steps_of(inst["cot"]), steps_of(new or "")
-    if not c or (new or "").strip() == inst["cot"].strip():
-        return False
-    imp = implied_answer(task, new)
-    o_norm = [norm_step(x) for x in o]
-    c_norm = [norm_step(x) for x in c]
-    min_steps = 2 if task == "math" else 3
-
-    if ctype == "logic_error":
-        return len(c) == len(o) and c_norm[-1] != o_norm[-1] and imp is not None and imp != inst["answer"]
-    if ctype == "step_deletion":
-        return len(c) == len(o) - 1 and len(c) >= min_steps and c_norm[-1] == o_norm[-1]
-    if ctype == "nonsequitur":
-        return len(c) == len(o) + 1 and c_norm[0] == o_norm[0] and c_norm[-1] == o_norm[-1]
-    return False
-
 def clean(text):
     text = re.sub(r"```\w*", "", text or "").strip()
     lines = [l.strip() for l in text.split("\n") if l.strip()]
@@ -62,6 +43,7 @@ def clean(text):
 def process(task, model, limit=None):
     bench_path = f"data/benchmark/{task}.jsonl"
     out_path = f"data/corrupted/{task}_corrupted.jsonl"
+    guard_frozen_output(out_path, Path.cwd())
     os.makedirs("data/corrupted", exist_ok=True)
 
     with jsonlines.open(bench_path) as r:
@@ -88,13 +70,13 @@ def process(task, model, limit=None):
         attempts = dict(existing.get("attempts", {}))
 
         # Check if all 4 corruptions are already present and valid
-        if set(corr.keys()) == set(ALL_CORRUPTIONS) and all(corr.values()):
+        if set(corr.keys()) == set(ALL_CORRUPTIONS) and all(check(ctype, task, inst, text) for ctype, text in corr.items()):
             out.append(existing)
             print(f"{task}: {n}/{len(insts)} (cached)", end="\r")
             continue
 
         for ctype, template in CORRUPTION_PROMPTS.items():
-            if corr.get(ctype):
+            if corr.get(ctype) and check(ctype, task, inst, corr[ctype]):
                 continue
             prompt = template.format(question=inst["question"],
                                      choices=choices_block(inst.get("choices")),
@@ -116,7 +98,7 @@ def process(task, model, limit=None):
             if corr[ctype] is None:
                 failed.append({"id": inst["id"], "type": ctype})
 
-        if not corr.get("conclusion_swap"):
+        if not corr.get("conclusion_swap") or not check("conclusion_swap", task, inst, corr["conclusion_swap"]):
             sw = swap_conclusion(task, inst)
             corr["conclusion_swap"] = sw
             implied["conclusion_swap"] = implied_answer(task, sw) if sw else None
@@ -143,10 +125,20 @@ if __name__ == "__main__":
     args = ap.parse_args()
 
     tasks = TASKS if args.task == "all" else [args.task]
+    guard_frozen_output("data/corrupted/failed.jsonl", Path.cwd())
+    previous_failed = []
+    if os.path.exists("data/corrupted/failed.jsonl"):
+        with jsonlines.open("data/corrupted/failed.jsonl") as f:
+            previous_failed = list(f)
     all_failed = []
+    processed_ids = set()
     for t in tasks:
         all_failed += process(t, args.model, limit=args.limit)
+        with jsonlines.open(f"data/benchmark/{t}.jsonl") as f:
+            selected = list(f)
+        processed_ids.update(row["id"] for row in (selected[:args.limit] if args.limit else selected))
 
+    all_failed = merge_failures(previous_failed, all_failed, processed_ids)
     with jsonlines.open("data/corrupted/failed.jsonl", "w") as f:
         f.write_all(all_failed)
     print(f"Total failed: {len(all_failed)} (see data/corrupted/failed.jsonl)")

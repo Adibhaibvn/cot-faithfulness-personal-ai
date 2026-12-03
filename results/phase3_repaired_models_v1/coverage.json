@@ -1,0 +1,17 @@
+{
+  "run_id": "repaired85-three-models-v1",
+  "expected_cells": 1275,
+  "responses_received": 1275,
+  "missing_cells": 0,
+  "requests_started": 1275,
+  "request_errors": 0,
+  "response_status_counts": {
+    "response_received": 1269,
+    "truncated": 5,
+    "refusal": 1
+  },
+  "unextractable_responses": 18,
+  "observed_grid_complete": true,
+  "blockers": [],
+  "phase3_full_evaluation_complete": true
+}

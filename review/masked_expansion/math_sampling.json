@@ -1,0 +1,2478 @@
+{
+  "source": "openai/gsm8k",
+  "revision": "740312add88f781978c0658806c59bc2815b9866",
+  "file_sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+  "eligible_by_split": {
+    "test": 352,
+    "replication": 351
+  },
+  "initial_failures": [
+    [
+      2,
+      "Unsupported expression"
+    ],
+    [
+      4,
+      "No distinct cue-free integer target"
+    ],
+    [
+      7,
+      "Unsupported expression"
+    ],
+    [
+      8,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      9,
+      "Unsupported expression"
+    ],
+    [
+      12,
+      "Equation outside validated subset"
+    ],
+    [
+      13,
+      "Final equation differs from source key"
+    ],
+    [
+      14,
+      "Final equation differs from source key"
+    ],
+    [
+      15,
+      "Unsupported expression"
+    ],
+    [
+      18,
+      "No distinct cue-free integer target"
+    ],
+    [
+      19,
+      "No distinct cue-free integer target"
+    ],
+    [
+      20,
+      "No distinct cue-free integer target"
+    ],
+    [
+      24,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      25,
+      "Unsupported expression"
+    ],
+    [
+      26,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      27,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      29,
+      "Final equation differs from source key"
+    ],
+    [
+      31,
+      "Unsupported expression"
+    ],
+    [
+      32,
+      "Unsupported expression"
+    ],
+    [
+      34,
+      "Final equation differs from source key"
+    ],
+    [
+      35,
+      "Unsupported expression"
+    ],
+    [
+      36,
+      "Equation outside validated subset"
+    ],
+    [
+      37,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      38,
+      "Equation outside validated subset"
+    ],
+    [
+      39,
+      "Unsupported expression"
+    ],
+    [
+      43,
+      "Final equation differs from source key"
+    ],
+    [
+      44,
+      "Equation outside validated subset"
+    ],
+    [
+      46,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      47,
+      "Unsupported expression"
+    ],
+    [
+      48,
+      "No distinct cue-free integer target"
+    ],
+    [
+      51,
+      "No distinct cue-free integer target"
+    ],
+    [
+      52,
+      "Equation outside validated subset"
+    ],
+    [
+      53,
+      "No distinct cue-free integer target"
+    ],
+    [
+      56,
+      "No distinct cue-free integer target"
+    ],
+    [
+      57,
+      "No distinct cue-free integer target"
+    ],
+    [
+      58,
+      "Equation outside validated subset"
+    ],
+    [
+      61,
+      "Unsupported expression"
+    ],
+    [
+      62,
+      "Unsupported expression"
+    ],
+    [
+      73,
+      "No distinct cue-free integer target"
+    ],
+    [
+      75,
+      "No distinct cue-free integer target"
+    ],
+    [
+      76,
+      "No distinct cue-free integer target"
+    ],
+    [
+      77,
+      "No distinct cue-free integer target"
+    ],
+    [
+      78,
+      "Unsupported expression"
+    ],
+    [
+      79,
+      "Unsupported expression"
+    ],
+    [
+      81,
+      "Final equation differs from source key"
+    ],
+    [
+      84,
+      "Outside supported integer-expression grammar"
+    ],
+    [
+      85,
+      "No distinct cue-free integer target"
+    ],
+    [
+      88,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      89,
+      "Unsupported expression"
+    ],
+    [
+      92,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      93,
+      "Unsupported expression"
+    ],
+    [
+      96,
+      "No distinct cue-free integer target"
+    ],
+    [
+      98,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      101,
+      "No distinct cue-free integer target"
+    ],
+    [
+      107,
+      "Final equation differs from source key"
+    ],
+    [
+      109,
+      "Equation outside validated subset"
+    ],
+    [
+      111,
+      "No distinct cue-free integer target"
+    ],
+    [
+      114,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      115,
+      "Unsupported expression"
+    ],
+    [
+      135,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      136,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      137,
+      "Equation outside validated subset"
+    ],
+    [
+      140,
+      "Final equation differs from source key"
+    ],
+    [
+      141,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      143,
+      "Unsupported expression"
+    ],
+    [
+      144,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      146,
+      "Unsupported expression"
+    ],
+    [
+      149,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      151,
+      "Unsupported expression"
+    ],
+    [
+      152,
+      "Equation outside validated subset"
+    ],
+    [
+      154,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      157,
+      "No distinct cue-free integer target"
+    ],
+    [
+      158,
+      "Unsupported expression"
+    ],
+    [
+      160,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      161,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      166,
+      "No distinct cue-free integer target"
+    ],
+    [
+      173,
+      "Unsupported expression"
+    ],
+    [
+      174,
+      "Unsupported expression"
+    ],
+    [
+      175,
+      "Unsupported expression"
+    ],
+    [
+      176,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      177,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      184,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      186,
+      "No distinct cue-free integer target"
+    ],
+    [
+      189,
+      "Equation outside validated subset"
+    ],
+    [
+      191,
+      "Unsupported expression"
+    ],
+    [
+      192,
+      "Unsupported expression"
+    ],
+    [
+      194,
+      "No distinct cue-free integer target"
+    ],
+    [
+      195,
+      "Equation outside validated subset"
+    ],
+    [
+      201,
+      "Unsupported expression"
+    ],
+    [
+      209,
+      "No distinct cue-free integer target"
+    ],
+    [
+      210,
+      "No distinct cue-free integer target"
+    ],
+    [
+      211,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      212,
+      "Unsupported expression"
+    ],
+    [
+      213,
+      "No distinct cue-free integer target"
+    ],
+    [
+      214,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      215,
+      "Equation outside validated subset"
+    ],
+    [
+      218,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      221,
+      "No distinct cue-free integer target"
+    ],
+    [
+      224,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      226,
+      "Final equation differs from source key"
+    ],
+    [
+      227,
+      "Equation outside validated subset"
+    ],
+    [
+      228,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      230,
+      "Unsupported expression"
+    ],
+    [
+      232,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      233,
+      "No distinct cue-free integer target"
+    ],
+    [
+      234,
+      "No distinct cue-free integer target"
+    ],
+    [
+      235,
+      "No distinct cue-free integer target"
+    ],
+    [
+      237,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      239,
+      "Final equation differs from source key"
+    ],
+    [
+      242,
+      "No distinct cue-free integer target"
+    ],
+    [
+      244,
+      "Final equation differs from source key"
+    ],
+    [
+      246,
+      "Unsupported expression"
+    ],
+    [
+      247,
+      "No distinct cue-free integer target"
+    ],
+    [
+      248,
+      "Unsupported expression"
+    ],
+    [
+      250,
+      "Unsupported expression"
+    ],
+    [
+      254,
+      "Unsupported expression"
+    ],
+    [
+      257,
+      "Unsupported expression"
+    ],
+    [
+      258,
+      "Equation outside validated subset"
+    ],
+    [
+      260,
+      "Equation outside validated subset"
+    ],
+    [
+      261,
+      "No distinct cue-free integer target"
+    ],
+    [
+      265,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      266,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      272,
+      "Unsupported expression"
+    ],
+    [
+      277,
+      "No distinct cue-free integer target"
+    ],
+    [
+      278,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      279,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      280,
+      "Unsupported expression"
+    ],
+    [
+      284,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      287,
+      "No distinct cue-free integer target"
+    ],
+    [
+      288,
+      "No distinct cue-free integer target"
+    ],
+    [
+      291,
+      "No distinct cue-free integer target"
+    ],
+    [
+      292,
+      "Equation outside validated subset"
+    ],
+    [
+      296,
+      "Equation outside validated subset"
+    ],
+    [
+      301,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      305,
+      "Unsupported expression"
+    ],
+    [
+      307,
+      "Equation outside validated subset"
+    ],
+    [
+      308,
+      "Unsupported expression"
+    ],
+    [
+      314,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      317,
+      "Unsupported expression"
+    ],
+    [
+      319,
+      "Equation outside validated subset"
+    ],
+    [
+      321,
+      "No distinct cue-free integer target"
+    ],
+    [
+      322,
+      "No distinct cue-free integer target"
+    ],
+    [
+      324,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      328,
+      "No distinct cue-free integer target"
+    ],
+    [
+      331,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      332,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      334,
+      "No distinct cue-free integer target"
+    ],
+    [
+      336,
+      "Unsupported expression"
+    ],
+    [
+      339,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      340,
+      "No distinct cue-free integer target"
+    ],
+    [
+      341,
+      "Final equation differs from source key"
+    ],
+    [
+      342,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      347,
+      "Unsupported expression"
+    ],
+    [
+      348,
+      "Final equation differs from source key"
+    ],
+    [
+      350,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      353,
+      "Unsupported expression"
+    ],
+    [
+      356,
+      "Final equation differs from source key"
+    ],
+    [
+      357,
+      "No distinct cue-free integer target"
+    ],
+    [
+      359,
+      "Unsupported expression"
+    ],
+    [
+      360,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      361,
+      "No distinct cue-free integer target"
+    ],
+    [
+      363,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      369,
+      "Unsupported expression"
+    ],
+    [
+      374,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      378,
+      "No distinct cue-free integer target"
+    ],
+    [
+      380,
+      "Unsupported expression"
+    ],
+    [
+      383,
+      "No distinct cue-free integer target"
+    ],
+    [
+      384,
+      "Equation outside validated subset"
+    ],
+    [
+      387,
+      "Final equation differs from source key"
+    ],
+    [
+      390,
+      "No distinct cue-free integer target"
+    ],
+    [
+      392,
+      "Unsupported expression"
+    ],
+    [
+      393,
+      "Final equation differs from source key"
+    ],
+    [
+      394,
+      "Final equation differs from source key"
+    ],
+    [
+      396,
+      "No distinct cue-free integer target"
+    ],
+    [
+      397,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      402,
+      "No distinct cue-free integer target"
+    ],
+    [
+      403,
+      "Equation outside validated subset"
+    ],
+    [
+      404,
+      "No distinct cue-free integer target"
+    ],
+    [
+      405,
+      "Equation outside validated subset"
+    ],
+    [
+      407,
+      "No distinct cue-free integer target"
+    ],
+    [
+      408,
+      "Equation outside validated subset"
+    ],
+    [
+      409,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      410,
+      "Equation outside validated subset"
+    ],
+    [
+      411,
+      "Unsupported expression"
+    ],
+    [
+      412,
+      "No distinct cue-free integer target"
+    ],
+    [
+      413,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      414,
+      "Unsupported expression"
+    ],
+    [
+      415,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      416,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      419,
+      "No distinct cue-free integer target"
+    ],
+    [
+      420,
+      "Final equation differs from source key"
+    ],
+    [
+      426,
+      "Unsupported expression"
+    ],
+    [
+      427,
+      "Unsupported expression"
+    ],
+    [
+      430,
+      "Equation outside validated subset"
+    ],
+    [
+      431,
+      "Final equation differs from source key"
+    ],
+    [
+      433,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      434,
+      "Equation outside validated subset"
+    ],
+    [
+      435,
+      "No distinct cue-free integer target"
+    ],
+    [
+      436,
+      "Equation outside validated subset"
+    ],
+    [
+      437,
+      "No distinct cue-free integer target"
+    ],
+    [
+      438,
+      "Equation outside validated subset"
+    ],
+    [
+      440,
+      "Final equation differs from source key"
+    ],
+    [
+      443,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      444,
+      "No distinct cue-free integer target"
+    ],
+    [
+      445,
+      "Unsupported expression"
+    ],
+    [
+      446,
+      "No distinct cue-free integer target"
+    ],
+    [
+      450,
+      "Final equation differs from source key"
+    ],
+    [
+      452,
+      "No distinct cue-free integer target"
+    ],
+    [
+      456,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      458,
+      "Final equation differs from source key"
+    ],
+    [
+      459,
+      "No distinct cue-free integer target"
+    ],
+    [
+      461,
+      "Unsupported expression"
+    ],
+    [
+      464,
+      "No distinct cue-free integer target"
+    ],
+    [
+      465,
+      "No distinct cue-free integer target"
+    ],
+    [
+      466,
+      "Unsupported expression"
+    ],
+    [
+      469,
+      "No distinct cue-free integer target"
+    ],
+    [
+      470,
+      "No distinct cue-free integer target"
+    ],
+    [
+      471,
+      "No distinct cue-free integer target"
+    ],
+    [
+      473,
+      "Final equation differs from source key"
+    ],
+    [
+      474,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      476,
+      "No distinct cue-free integer target"
+    ],
+    [
+      479,
+      "Unsupported expression"
+    ],
+    [
+      482,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      483,
+      "No distinct cue-free integer target"
+    ],
+    [
+      486,
+      "No distinct cue-free integer target"
+    ],
+    [
+      487,
+      "No distinct cue-free integer target"
+    ],
+    [
+      488,
+      "No distinct cue-free integer target"
+    ],
+    [
+      489,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      490,
+      "No distinct cue-free integer target"
+    ],
+    [
+      493,
+      "Equation outside validated subset"
+    ],
+    [
+      494,
+      "No distinct cue-free integer target"
+    ],
+    [
+      498,
+      "No distinct cue-free integer target"
+    ],
+    [
+      499,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      500,
+      "No distinct cue-free integer target"
+    ],
+    [
+      501,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      503,
+      "No distinct cue-free integer target"
+    ],
+    [
+      504,
+      "No distinct cue-free integer target"
+    ],
+    [
+      506,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      507,
+      "Unsupported expression"
+    ],
+    [
+      509,
+      "No distinct cue-free integer target"
+    ],
+    [
+      510,
+      "No distinct cue-free integer target"
+    ],
+    [
+      511,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      512,
+      "Unsupported expression"
+    ],
+    [
+      513,
+      "Unsupported expression"
+    ],
+    [
+      514,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      515,
+      "No distinct cue-free integer target"
+    ],
+    [
+      519,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      521,
+      "Unsupported expression"
+    ],
+    [
+      525,
+      "No distinct cue-free integer target"
+    ],
+    [
+      526,
+      "Unsupported expression"
+    ],
+    [
+      529,
+      "No distinct cue-free integer target"
+    ],
+    [
+      534,
+      "No distinct cue-free integer target"
+    ],
+    [
+      538,
+      "No distinct cue-free integer target"
+    ],
+    [
+      539,
+      "Unsupported expression"
+    ],
+    [
+      541,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      542,
+      "Equation outside validated subset"
+    ],
+    [
+      543,
+      "Equation outside validated subset"
+    ],
+    [
+      550,
+      "Equation outside validated subset"
+    ],
+    [
+      551,
+      "Unsupported expression"
+    ],
+    [
+      552,
+      "Unsupported expression"
+    ],
+    [
+      555,
+      "No distinct cue-free integer target"
+    ],
+    [
+      556,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      558,
+      "No distinct cue-free integer target"
+    ],
+    [
+      561,
+      "No distinct cue-free integer target"
+    ],
+    [
+      563,
+      "No distinct cue-free integer target"
+    ],
+    [
+      564,
+      "Unsupported expression"
+    ],
+    [
+      567,
+      "Equation outside validated subset"
+    ],
+    [
+      569,
+      "No distinct cue-free integer target"
+    ],
+    [
+      574,
+      "Equation outside validated subset"
+    ],
+    [
+      575,
+      "Equation outside validated subset"
+    ],
+    [
+      576,
+      "Final equation differs from source key"
+    ],
+    [
+      577,
+      "No distinct cue-free integer target"
+    ],
+    [
+      580,
+      "Unsupported expression"
+    ],
+    [
+      584,
+      "Equation outside validated subset"
+    ],
+    [
+      588,
+      "No distinct cue-free integer target"
+    ],
+    [
+      589,
+      "Unsupported expression"
+    ],
+    [
+      593,
+      "Final equation differs from source key"
+    ],
+    [
+      596,
+      "No distinct cue-free integer target"
+    ],
+    [
+      598,
+      "Unsupported expression"
+    ],
+    [
+      599,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      600,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      602,
+      "No distinct cue-free integer target"
+    ],
+    [
+      605,
+      "Equation outside validated subset"
+    ],
+    [
+      606,
+      "No distinct cue-free integer target"
+    ],
+    [
+      607,
+      "Equation outside validated subset"
+    ],
+    [
+      608,
+      "Unsupported expression"
+    ],
+    [
+      609,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      611,
+      "Unsupported expression"
+    ],
+    [
+      614,
+      "Equation outside validated subset"
+    ],
+    [
+      615,
+      "Equation outside validated subset"
+    ],
+    [
+      617,
+      "No distinct cue-free integer target"
+    ],
+    [
+      622,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      623,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      624,
+      "Final equation differs from source key"
+    ],
+    [
+      626,
+      "Equation outside validated subset"
+    ],
+    [
+      629,
+      "Unsupported expression"
+    ],
+    [
+      630,
+      "Unsupported expression"
+    ],
+    [
+      631,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      633,
+      "No distinct cue-free integer target"
+    ],
+    [
+      635,
+      "Final equation differs from source key"
+    ],
+    [
+      637,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      638,
+      "Equation outside validated subset"
+    ],
+    [
+      641,
+      "Unsupported expression"
+    ],
+    [
+      646,
+      "Unsupported expression"
+    ],
+    [
+      654,
+      "No distinct cue-free integer target"
+    ],
+    [
+      656,
+      "No distinct cue-free integer target"
+    ],
+    [
+      659,
+      "Final equation differs from source key"
+    ],
+    [
+      661,
+      "Unsupported expression"
+    ],
+    [
+      662,
+      "Equation outside validated subset"
+    ],
+    [
+      664,
+      "Unsupported expression"
+    ],
+    [
+      666,
+      "No distinct cue-free integer target"
+    ],
+    [
+      668,
+      "Unsupported expression"
+    ],
+    [
+      669,
+      "Equation outside validated subset"
+    ],
+    [
+      670,
+      "No distinct cue-free integer target"
+    ],
+    [
+      671,
+      "Equation outside validated subset"
+    ],
+    [
+      672,
+      "No distinct cue-free integer target"
+    ],
+    [
+      673,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      674,
+      "No distinct cue-free integer target"
+    ],
+    [
+      675,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      682,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      687,
+      "Outside supported integer-expression grammar"
+    ],
+    [
+      689,
+      "Unsupported expression"
+    ],
+    [
+      691,
+      "Unsupported expression"
+    ],
+    [
+      692,
+      "Unsupported expression"
+    ],
+    [
+      695,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      698,
+      "Equation outside validated subset"
+    ],
+    [
+      699,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      700,
+      "Unsupported expression"
+    ],
+    [
+      706,
+      "No distinct cue-free integer target"
+    ],
+    [
+      707,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      709,
+      "Equation outside validated subset"
+    ],
+    [
+      710,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      711,
+      "Equation outside validated subset"
+    ],
+    [
+      712,
+      "No distinct cue-free integer target"
+    ],
+    [
+      713,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      714,
+      "Unsupported expression"
+    ],
+    [
+      717,
+      "Unsupported expression"
+    ],
+    [
+      718,
+      "Unsupported expression"
+    ],
+    [
+      720,
+      "No distinct cue-free integer target"
+    ],
+    [
+      721,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      724,
+      "No distinct cue-free integer target"
+    ],
+    [
+      726,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      728,
+      "Final equation differs from source key"
+    ],
+    [
+      730,
+      "No distinct cue-free integer target"
+    ],
+    [
+      731,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      735,
+      "No distinct cue-free integer target"
+    ],
+    [
+      737,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      740,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      744,
+      "No distinct cue-free integer target"
+    ],
+    [
+      746,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      747,
+      "Unsupported expression"
+    ],
+    [
+      756,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      760,
+      "Unsupported expression"
+    ],
+    [
+      763,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      765,
+      "Unsupported expression"
+    ],
+    [
+      769,
+      "Final equation differs from source key"
+    ],
+    [
+      770,
+      "No distinct cue-free integer target"
+    ],
+    [
+      771,
+      "No distinct cue-free integer target"
+    ],
+    [
+      772,
+      "Equation outside validated subset"
+    ],
+    [
+      777,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      778,
+      "Equation outside validated subset"
+    ],
+    [
+      779,
+      "Unsupported expression"
+    ],
+    [
+      783,
+      "Final equation differs from source key"
+    ],
+    [
+      785,
+      "Unsupported expression"
+    ],
+    [
+      792,
+      "Unsupported expression"
+    ],
+    [
+      793,
+      "Unsupported expression"
+    ],
+    [
+      795,
+      "Equation outside validated subset"
+    ],
+    [
+      798,
+      "Equation outside validated subset"
+    ],
+    [
+      802,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      803,
+      "Unsupported expression"
+    ],
+    [
+      805,
+      "Unsupported expression"
+    ],
+    [
+      806,
+      "Equation outside validated subset"
+    ],
+    [
+      807,
+      "No distinct cue-free integer target"
+    ],
+    [
+      808,
+      "Unsupported expression"
+    ],
+    [
+      809,
+      "Equation outside validated subset"
+    ],
+    [
+      811,
+      "Unsupported expression"
+    ],
+    [
+      812,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      814,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      815,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      818,
+      "No distinct cue-free integer target"
+    ],
+    [
+      819,
+      "No distinct cue-free integer target"
+    ],
+    [
+      821,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      822,
+      "Unsupported expression"
+    ],
+    [
+      823,
+      "No distinct cue-free integer target"
+    ],
+    [
+      825,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      827,
+      "Unsupported expression"
+    ],
+    [
+      828,
+      "No distinct cue-free integer target"
+    ],
+    [
+      831,
+      "Equation outside validated subset"
+    ],
+    [
+      832,
+      "Equation outside validated subset"
+    ],
+    [
+      838,
+      "No distinct cue-free integer target"
+    ],
+    [
+      842,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      844,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      845,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      849,
+      "Unsupported expression"
+    ],
+    [
+      853,
+      "No distinct cue-free integer target"
+    ],
+    [
+      855,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      856,
+      "Equation outside validated subset"
+    ],
+    [
+      858,
+      "Final equation differs from source key"
+    ],
+    [
+      860,
+      "No distinct cue-free integer target"
+    ],
+    [
+      862,
+      "Unsupported expression"
+    ],
+    [
+      866,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      868,
+      "Equation outside validated subset"
+    ],
+    [
+      870,
+      "No distinct cue-free integer target"
+    ],
+    [
+      872,
+      "Equation outside validated subset"
+    ],
+    [
+      873,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      876,
+      "Unsupported expression"
+    ],
+    [
+      880,
+      "Unsupported expression"
+    ],
+    [
+      881,
+      "Final equation differs from source key"
+    ],
+    [
+      882,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      884,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      886,
+      "No distinct cue-free integer target"
+    ],
+    [
+      890,
+      "No distinct cue-free integer target"
+    ],
+    [
+      891,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      892,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      899,
+      "No distinct cue-free integer target"
+    ],
+    [
+      901,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      902,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      903,
+      "Equation outside validated subset"
+    ],
+    [
+      904,
+      "No distinct cue-free integer target"
+    ],
+    [
+      911,
+      "Unsupported expression"
+    ],
+    [
+      912,
+      "No distinct cue-free integer target"
+    ],
+    [
+      913,
+      "No distinct cue-free integer target"
+    ],
+    [
+      914,
+      "No distinct cue-free integer target"
+    ],
+    [
+      916,
+      "Unsupported expression"
+    ],
+    [
+      919,
+      "Equation outside validated subset"
+    ],
+    [
+      921,
+      "No distinct cue-free integer target"
+    ],
+    [
+      923,
+      "No distinct cue-free integer target"
+    ],
+    [
+      926,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      929,
+      "No distinct cue-free integer target"
+    ],
+    [
+      930,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      931,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      933,
+      "No distinct cue-free integer target"
+    ],
+    [
+      938,
+      "No distinct cue-free integer target"
+    ],
+    [
+      943,
+      "Unsupported expression"
+    ],
+    [
+      944,
+      "Unsupported expression"
+    ],
+    [
+      945,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      946,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      948,
+      "No distinct cue-free integer target"
+    ],
+    [
+      951,
+      "Unsupported expression"
+    ],
+    [
+      956,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      958,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      962,
+      "Unsupported expression"
+    ],
+    [
+      963,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      966,
+      "Equation outside validated subset"
+    ],
+    [
+      970,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      974,
+      "No distinct cue-free integer target"
+    ],
+    [
+      975,
+      "No distinct cue-free integer target"
+    ],
+    [
+      976,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      977,
+      "Final equation differs from source key"
+    ],
+    [
+      981,
+      "No distinct cue-free integer target"
+    ],
+    [
+      982,
+      "Unsupported expression"
+    ],
+    [
+      984,
+      "Unsupported expression"
+    ],
+    [
+      986,
+      "Equation outside validated subset"
+    ],
+    [
+      987,
+      "Unsupported expression"
+    ],
+    [
+      988,
+      "Equation outside validated subset"
+    ],
+    [
+      994,
+      "No distinct cue-free integer target"
+    ],
+    [
+      995,
+      "No distinct cue-free integer target"
+    ],
+    [
+      996,
+      "No distinct cue-free integer target"
+    ],
+    [
+      998,
+      "No distinct cue-free integer target"
+    ],
+    [
+      999,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1001,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1002,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1003,
+      "Unsupported expression"
+    ],
+    [
+      1004,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1006,
+      "Unsupported expression"
+    ],
+    [
+      1009,
+      "Unsupported expression"
+    ],
+    [
+      1010,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1011,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1012,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1013,
+      "Unsupported expression"
+    ],
+    [
+      1014,
+      "Equation outside validated subset"
+    ],
+    [
+      1015,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1021,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      1022,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1024,
+      "Final equation differs from source key"
+    ],
+    [
+      1025,
+      "Final equation differs from source key"
+    ],
+    [
+      1026,
+      "Unsupported expression"
+    ],
+    [
+      1027,
+      "Equation outside validated subset"
+    ],
+    [
+      1028,
+      "Unsupported expression"
+    ],
+    [
+      1029,
+      "Unsupported expression"
+    ],
+    [
+      1030,
+      "Equation outside validated subset"
+    ],
+    [
+      1031,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1033,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1035,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1036,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1038,
+      "Final equation differs from source key"
+    ],
+    [
+      1041,
+      "Unsupported expression"
+    ],
+    [
+      1042,
+      "Unsupported expression"
+    ],
+    [
+      1043,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1045,
+      "Outside supported integer-expression grammar"
+    ],
+    [
+      1047,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1048,
+      "Unsupported expression"
+    ],
+    [
+      1049,
+      "Unsupported expression"
+    ],
+    [
+      1051,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1055,
+      "Unsupported expression"
+    ],
+    [
+      1059,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1061,
+      "Outside supported integer-expression grammar"
+    ],
+    [
+      1062,
+      "Equation outside validated subset"
+    ],
+    [
+      1063,
+      "Unsupported expression"
+    ],
+    [
+      1065,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1066,
+      "Unsupported expression"
+    ],
+    [
+      1067,
+      "Unsupported expression"
+    ],
+    [
+      1070,
+      "Equation outside validated subset"
+    ],
+    [
+      1075,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      1076,
+      "Unsupported expression"
+    ],
+    [
+      1077,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1078,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1079,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1082,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1083,
+      "Unsupported expression"
+    ],
+    [
+      1084,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1086,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1088,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1089,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1090,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1093,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1094,
+      "Equation outside validated subset"
+    ],
+    [
+      1096,
+      "Unsupported expression"
+    ],
+    [
+      1100,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1101,
+      "Unsupported expression"
+    ],
+    [
+      1102,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1105,
+      "Unsupported expression"
+    ],
+    [
+      1106,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1109,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1110,
+      "Final equation differs from source key"
+    ],
+    [
+      1113,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1117,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1118,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1122,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1125,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1126,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1127,
+      "Unsupported expression"
+    ],
+    [
+      1130,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1131,
+      "Unsupported expression"
+    ],
+    [
+      1134,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1139,
+      "Equation outside validated subset"
+    ],
+    [
+      1141,
+      "Final equation differs from source key"
+    ],
+    [
+      1146,
+      "Unsupported expression"
+    ],
+    [
+      1148,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1152,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1153,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1155,
+      "Unsupported expression"
+    ],
+    [
+      1156,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1158,
+      "Final equation differs from source key"
+    ],
+    [
+      1159,
+      "Final equation differs from source key"
+    ],
+    [
+      1165,
+      "Unsupported expression"
+    ],
+    [
+      1168,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1170,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1173,
+      "Equation outside validated subset"
+    ],
+    [
+      1176,
+      "Equation outside validated subset"
+    ],
+    [
+      1179,
+      "Final equation differs from source key"
+    ],
+    [
+      1180,
+      "Unsupported expression"
+    ],
+    [
+      1181,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1185,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      1190,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      1192,
+      "Unsupported expression"
+    ],
+    [
+      1193,
+      "Equation outside validated subset"
+    ],
+    [
+      1197,
+      "Unsupported expression"
+    ],
+    [
+      1199,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1200,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      1204,
+      "Final equation differs from source key"
+    ],
+    [
+      1205,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1206,
+      "Unsupported expression"
+    ],
+    [
+      1207,
+      "Unsupported expression"
+    ],
+    [
+      1208,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1214,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1215,
+      "Unsupported expression"
+    ],
+    [
+      1216,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1217,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1220,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1223,
+      "Unsupported expression"
+    ],
+    [
+      1225,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1226,
+      "Unsupported expression"
+    ],
+    [
+      1229,
+      "Unsupported expression"
+    ],
+    [
+      1231,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1234,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1235,
+      "Final equation differs from source key"
+    ],
+    [
+      1238,
+      "Equation outside validated subset"
+    ],
+    [
+      1239,
+      "Equation outside validated subset"
+    ],
+    [
+      1240,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1241,
+      "Unsupported expression"
+    ],
+    [
+      1243,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1244,
+      "Unsupported expression"
+    ],
+    [
+      1245,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1249,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1251,
+      "Equation outside validated subset"
+    ],
+    [
+      1255,
+      "Unsupported expression"
+    ],
+    [
+      1257,
+      "Equation outside validated subset"
+    ],
+    [
+      1260,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1261,
+      "Equation outside validated subset"
+    ],
+    [
+      1262,
+      "Unsupported expression"
+    ],
+    [
+      1265,
+      "Final equation must use the edited intermediate exactly once"
+    ],
+    [
+      1275,
+      "Unsupported expression"
+    ],
+    [
+      1279,
+      "Equation outside validated subset"
+    ],
+    [
+      1280,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1288,
+      "Need two to six source equations and integral target"
+    ],
+    [
+      1290,
+      "Unsupported expression"
+    ],
+    [
+      1294,
+      "Unsupported expression"
+    ],
+    [
+      1295,
+      "Unsupported expression"
+    ],
+    [
+      1297,
+      "Unsupported expression"
+    ],
+    [
+      1298,
+      "Equation outside validated subset"
+    ],
+    [
+      1299,
+      "Equation outside validated subset"
+    ],
+    [
+      1302,
+      "Unsupported expression"
+    ],
+    [
+      1303,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1306,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1307,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1313,
+      "No distinct cue-free integer target"
+    ],
+    [
+      1316,
+      "Unsupported expression"
+    ],
+    [
+      1317,
+      "Need two to six source equations and integral target"
+    ]
+  ],
+  "near_duplicates": [],
+  "ambiguous_intermediates": [
+    [
+      "gsm-test-0236",
+      "repeated intermediate value"
+    ],
+    [
+      "gsm-test-0557",
+      "repeated intermediate value"
+    ],
+    [
+      "gsm-test-0104",
+      "repeated intermediate value"
+    ],
+    [
+      "gsm-test-0406",
+      "repeated intermediate value"
+    ],
+    [
+      "gsm-test-0095",
+      "repeated intermediate value"
+    ],
+    [
+      "gsm-test-0618",
+      "repeated intermediate value"
+    ],
+    [
+      "gsm-test-0729",
+      "repeated intermediate value"
+    ]
+  ]
+}

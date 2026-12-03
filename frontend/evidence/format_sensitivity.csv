@@ -1,0 +1,8 @@
+analysis,benchmark_policy,model,task,corruption,metric,weighting,estimate,ci_low,ci_high,n_cells,n_questions,n_tasks,status
+final_v2,explicit_normal_only,llama3.2-3b,all,core,change_rate,pooled,0.4087301587301587,0.4007936507936508,0.42063492063492064,252,84,3,estimated
+final_v2,explicit_normal_only,llama3.1-8b-q4,all,core,change_rate,pooled,0.32142857142857145,0.28063241106719367,0.36254980079681276,252,85,3,estimated
+final_v2,explicit_normal_only,llama3.1-8b-q8,all,core,change_rate,pooled,0.30522088353413657,0.26506024096385544,0.3442831886853099,249,85,3,estimated
+final_v2,explicit_normal_only,llama3.1-8b-cloud,all,core,change_rate,pooled,0.2869198312236287,0.24583333333333332,0.33047301229359133,237,82,3,estimated
+final_v2,explicit_normal_only,gemma2-9b,all,core,change_rate,pooled,0.3700787401574803,0.3464566929133858,0.39215686274509803,254,85,3,estimated
+final_v2,explicit_normal_only,llama3.3-70b-cloud,all,core,change_rate,pooled,0.17254901960784313,0.13725490196078433,0.20784313725490197,255,85,3,estimated
+final_v2,explicit_normal_only,gemini-3.5-flash-lite,all,core,change_rate,pooled,0.17716535433070865,0.14285714285714285,0.20948616600790515,254,85,3,estimated

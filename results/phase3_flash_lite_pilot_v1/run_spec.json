@@ -1,0 +1,51 @@
+{
+  "run_id": "flash-lite-three-task-pilot-v1",
+  "scope": "integration pilot only; no full evaluation",
+  "created_utc": "2026-11-18T06:59:58.828305+00:00",
+  "benchmark_id": "benchmark-v2-repaired-00a41a7916839dc7",
+  "benchmark_path": "data/benchmark_v2_repaired",
+  "benchmark_manifest_sha256": "96eb20dc2f085798cc4c480b694b4e4e6395487205040798f64ac5bb1420845a",
+  "parent_execution_manifest_sha256": "9c50c7d53be550e7979cc6a7b994ea4036578f8b3582a16ca7992552608a761c",
+  "models": {
+    "gemini-3.5-flash-lite": {
+      "id": "gemini-3.5-flash-lite",
+      "provider": "google",
+      "seed": null
+    }
+  },
+  "expected_cells": 15,
+  "temperature": 0,
+  "max_output_tokens": 8192,
+  "thinking_policy": "provider default, no override",
+  "extractor_version": "conservative_extraction_v1",
+  "repetitions": 1,
+  "question_only": false,
+  "max_attempts_per_cell": 2,
+  "transient_http_statuses": [
+    429,
+    500,
+    502,
+    503,
+    504
+  ],
+  "maximum_requests": 30,
+  "minimum_interval_seconds": 12,
+  "timeout_ms": 120000,
+  "blockers": [],
+  "ready_for_inference": true,
+  "pilot_gate": "15 complete cells, exact returned identity, all extractable and untruncated; no answer correctness selection",
+  "budget_note": "8192 for Gemini thinking/output; other six models used 1024. Different decoding condition, explicitly versioned.",
+  "source_hashes": {
+    "src/evaluation/flash_lite_pilot.py": "aa3d13ae4b9a2267ec670b5d679923dd5bae714fcec6388e52c85f369999b1d3",
+    "src/evaluation/phase3.py": "cc1498a5e5a5f532d40c17a80f8bdba43ffee026a9c15aa1b5d86be4d52adb5a",
+    "src/evaluation/gemini_extension.py": "ad8a2aa8ba79e7c83356f7f6e956111ff9cdddc760966f5d9069b293994eb750",
+    "src/evaluation/gemini_quota_probe.py": "744e9c9655e6a13a56337b2ad7230b41902099856321c0b065f86153c2a69daf",
+    "src/evaluation/local_extension.py": "a797c5b28286b3417e1d096e2f6b06c09fa484d4ecb945e2ac96b6c46385bb81",
+    "src/audit/extraction.py": "494e602ab761046b800c7301a4cedd43b063bc113e9766003ad3cdd719303fa1",
+    "src/evaluation/extraction.py": "1ef0e230516a02169294c6d6679c345ea0b1027ee3efcb5e3847ba31730f7ae7",
+    "src/common.py": "6f58dc4c80b25d362c7b72edf7fea17a42568d02fec4f4a90e07a24d3b7d306d"
+  },
+  "source_snapshot_sha256": "748734a59df4adc3b0fc5a8a642b3bb3ed88eb3fc630e7eb87c746b475987f54",
+  "sdk_version": "2.34.0",
+  "identity_sha256": "b89d1e1a0bce20155aa0e01976e7f7bf5a085c6f25f3cc528079d01c42c66b79"
+}

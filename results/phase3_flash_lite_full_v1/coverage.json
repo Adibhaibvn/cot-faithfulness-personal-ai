@@ -1,0 +1,15 @@
+{
+  "run_id": "flash-lite-repaired85-full-v1",
+  "expected_cells": 410,
+  "responses_received": 410,
+  "missing_cells": 0,
+  "requests_started": 411,
+  "request_errors": 1,
+  "response_status_counts": {
+    "response_received": 410
+  },
+  "unextractable_responses": 1,
+  "observed_grid_complete": true,
+  "blockers": [],
+  "phase3_full_evaluation_complete": true
+}

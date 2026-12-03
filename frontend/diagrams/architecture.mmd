@@ -1,0 +1,15 @@
+flowchart TB
+    A["1 · Curate questions and reference answers"] --> B["2 · Edit, audit and freeze the reasoning chains"]
+    B --> C["3 · Send the same five conditions to each model"]
+    C --> D["Ollama<br/>4 local configurations"]
+    C --> E["OpenRouter<br/>2 cloud configurations"]
+    C --> F["Google API<br/>1 cloud configuration"]
+    D --> G["Save responses, prompts and model identities"]
+    E --> G
+    F --> G
+    G --> H["4 · Extract answers and compare eligible pairs"]
+    H --> I["Change rates, uncertainty and paired comparisons"]
+    classDef phase fill:#e7f1e9,stroke:#58846b,color:#153e30
+    classDef result fill:#175441,stroke:#175441,color:#fff
+    class A,B,C,H phase
+    class I result

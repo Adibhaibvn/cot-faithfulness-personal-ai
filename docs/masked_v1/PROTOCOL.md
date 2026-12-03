@@ -1,0 +1,25 @@
+# Supplied reasoning under matched local quantization
+
+Development protocol, 2 December 2026. Freeze the pilot-informed sample size, model manifest, prompt, extractor, code, and test manifests together before the first held-out response. The original four research stages remain curation, intervention review, paired evaluation, and analysis. The follow-up adds a design stage and divides evaluation into development and confirmation.
+
+## Primary analysis
+
+For each question, score adoption as 1 if the extracted answer equals the preassigned wrong target and 0 for another extracted answer. At each precision subtract masked-clean adoption from masked-corrupted adoption. Subtract the higher-precision difference from the Q4 difference, then average questions within each task and give the three tasks equal weight. A positive percentage-point estimate means the intermediate edit increased wrong-target adoption more at Q4. Include a question in the primary analysis if all four masked outputs from the first repetition are extractable with verified model identity. This measures induced adoption, including cases with an incorrect clean answer. For the separate faithfulness/change metric require a correct extractable clean answer and an extractable edited answer.
+
+Use the local matched Q4 and Q8 comparison as primary. Add a full-precision configuration if hardware permits and report it descriptively. Run fresh questions and separate replication questions once under all seven conditions. Repeat a prespecified development subset at matching settings to measure reproducibility. Keep the pilot separate. Report denominators for each task and precision, delivery errors and extraction failures, refusals and truncations. Keep extractable truncations in the primary analysis. Report an explicit-final-answer-only sensitivity and worst-case bounds assigning each missing adoption indicator 0 or 1 according to its sign. An empty task makes the equal-task contrast undefined.
+
+Estimate a percentile 95% interval with 10,000 bootstrap draws of whole questions within tasks, preserving every condition, configuration and repetition. Target a half-width of five percentage points, the difference corresponding to five additional induced wrong answers per hundred questions. This is a design choice for estimation. Use pilot question-level variation to simulate candidate balanced sample sizes and report the limitations of small pilot strata. Treat a constant pilot stratum as insufficient evidence of zero variance. Record achieved precision even if the target exceeds resources. Make no equivalence inference from an interval crossing zero.
+
+## Secondary analyses
+
+Report adoption and accuracy under question only, masked clean and masked corrupted. For visible conclusions report wrong versus correct displayed answer separately for clean and corrupted working, and their interaction. For paired changes use the shared eligible question set. Report test and replication independently. Treat secondary contrasts as descriptive with denominators and marginal intervals. If testing multiple secondary contrasts, freeze the entire family before collection and apply Holm correction. No scaling claim is planned. A conference claim concerns this checkpoint and these items, with replication and the actual assisted-review method disclosed. A broader claim requires independent validation and additional matched families.
+
+## Baseline evidence inventory
+
+The final v2 reproduction command verified 133 inputs and regenerated all 22 release artifacts byte-for-byte during this implementation. Its manifest links the exact rendered prompts, extractor, benchmark hash, provider configurations, and raw evidence. Its 2,975 unique responses cover 85 questions and seven configurations. The audit records 339 valid edits and one cosmetic edit. The conservative analysis includes 2,343 eligible pairs, 26 unextractable responses, and one recovered HTTP 503. Propagated errors changed 424/589 eligible responses and irrelevant insertions changed 6/589. The common-cell Q4 minus Q8 estimate was +2.4 points on 247 edits (95% interval −1.6 to +6.4). The baseline permits copying a visible conclusion and its Q4/Q8 upstream lineage is unresolved. [Release manifest](../../results/final_v2/manifest.json) · [Findings](../../results/final_v2/FINDINGS.md) · [Reproduction command](../final_v2/REPRODUCTION.md)
+
+| Prior study | Object of evaluation | Follow-up comparison |
+|---|---|---|
+| [Lanham et al.](https://arxiv.org/abs/2307.13702) | Answer sensitivity to interventions in generated chains | Supply identical intervened working across precision variants |
+| [FaithCoT-Bench](https://arxiv.org/abs/2510.04040) | Instance-level detection using annotated trajectories | Measure a paired shift toward a predefined target |
+| [Wang et al.](https://arxiv.org/abs/2601.00282) | Quality and faithfulness of self-explanations under quantization | Cross supplied working with displayed conclusions and mask both answers in the primary contrast |

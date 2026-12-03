@@ -1,0 +1,15 @@
+{
+  "questions": 85,
+  "questions_by_task": {
+    "math": 17,
+    "commonsense": 38,
+    "causal": 30
+  },
+  "mc_originals_rechecked": 68,
+  "mc_variants_repaired_and_checked": 272,
+  "unchanged_math_questions": 17,
+  "external_generation_calls": 0,
+  "independent_human_validation": false,
+  "three_task_coverage_gate": "passed",
+  "planned_three_model_cells": 1275
+}

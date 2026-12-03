@@ -1,0 +1,9 @@
+{
+  "matplotlib_version": "3.11.2",
+  "backend": "Agg",
+  "exports": [
+    "PNG",
+    "SVG"
+  ],
+  "statistical_resampling_in_plotter": false
+}
